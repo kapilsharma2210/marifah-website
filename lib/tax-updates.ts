@@ -7,7 +7,7 @@
 
 import { slugify } from "./blog-data";
 
-export const LAST_REVIEWED = "2026-11-26";
+export const LAST_REVIEWED = "2026-11-30";
 
 export type UpdateCategory = "vat" | "ct" | "excise" | "customs" | "einv" | "procedures";
 
@@ -91,6 +91,28 @@ export const UPDATES: TaxUpdate[] = [
   },
 
   // ── Published changes ──
+  {
+    id: "ctp013", date: "2026-11-27", category: "ct", kind: "Public Clarification",
+    title: "Moving tax losses between group companies: the 75% ownership test (CTP013)",
+    short: "FTA explains the 75% ownership test for transferring tax losses",
+    summary: "A company can pass its unused Corporate Tax losses to another UAE company only if the same person owns at least 75% of both, directly or indirectly (Article 38(1)(c) of the Corporate Tax Law). This FTA clarification explains how that test works in practice, including who can count as the common owner and how indirect holdings are looked at. Check your group structure against it before using another company's losses.",
+    whoIsAffected: "Groups planning to use one company's tax losses against another company's profits",
+    sources: [
+      { label: "FTA – Corporate Tax guides and clarifications", url: "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.guides.references.aspx" },
+      { label: "FTA – CTP013 (PDF)", url: "https://tax.gov.ae//Datafolder/Files/Pdf/2026/Guide/CTP013.pdf" },
+    ],
+  },
+  {
+    id: "ctp014", date: "2026-11-27", category: "ct", kind: "Public Clarification",
+    title: "How long the 75% ownership must last for a tax loss transfer (CTP014)",
+    short: "FTA explains how long ownership must last for loss transfers",
+    summary: "The 75% common ownership must be in place from the start of the tax period in which the loss arose until the end of the period in which the loss is used (Article 38(1)(d) of the Corporate Tax Law). This FTA clarification explains how to apply that continuity rule, including for companies set up part-way through. If the ownership drops below 75% at any point in that window, the loss cannot be transferred.",
+    whoIsAffected: "Groups with tax losses, especially after restructurings, share sales or new incorporations",
+    sources: [
+      { label: "FTA – Corporate Tax guides and clarifications", url: "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.guides.references.aspx" },
+      { label: "FTA – CTP014 (PDF)", url: "https://tax.gov.ae//Datafolder/Files/Pdf/2026/Guide/CTP014.pdf" },
+    ],
+  },
   {
     id: "fta-directive-2026-07", date: "2026-11-19", category: "vat", kind: "FTA Directive",
     title: "VAT on registered Musataha agreements: FTA Directive No. 7 of 2026",
