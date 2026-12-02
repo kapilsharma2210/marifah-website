@@ -2286,9 +2286,10 @@ export const blogs = [
     title: "DMCC Corporate Tax — What Every Member Needs to Know",
     seoTitle: "DMCC Corporate Tax: 0% Rules, Designated Zones & Filing",
     seoDescription: "Are DMCC companies exempt from Corporate Tax? Not automatically. How the 0% free zone rules apply to DMCC members, Designated Zones and who files the return.",
-    excerpt: "DMCC companies are not automatically exempt from UAE Corporate Tax. Here is a clear, accurate guide to QFZP eligibility, DMCC-specific activities, and your 2026 filing deadline.",
+    excerpt: "DMCC companies are not automatically exempt from UAE Corporate Tax. Here is a clear, accurate guide to QFZP eligibility, DMCC-specific activities, and your filing and payment deadlines.",
     category: "Corporate Tax",
     readTime: "6 min read",
+    updated: "2026-12-02",
     sections: [
       {
         type: "text",
@@ -2320,8 +2321,8 @@ export const blogs = [
       },
       {
         type: "text",
-        heading: "2026 Filing Deadline",
-        body: "For DMCC entities with a financial year running 1 January to 31 December 2025, the Corporate Tax return deadline is 30 September 2026. The return must be filed on EmaraTax. Any Corporate Tax due must be paid by the same date — there are no instalments. Late payment of Corporate Tax carries a monthly penalty at 14% per annum under Cabinet Decision No. 75 of 2023.",
+        heading: "Filing and Payment Deadlines",
+        body: "Every DMCC company registered for Corporate Tax must file its return on EmaraTax within 9 months of the end of its financial year, and pay any tax due by the same date. There are no instalments. A Qualifying Free Zone Person must file a return too, even when all of its income is taxed at 0%. A financial year ending 31 March 2026 must be filed and paid by 31 December 2026, a year ending 30 June 2026 by 31 March 2027, and a calendar year 2026 by 30 September 2027. The deadline for calendar year 2025 was 30 September 2026. Filing late costs AED 500 for each month or part of a month for the first 12 months, then AED 1,000 a month. Paying late adds a monthly penalty at 14% a year on the unpaid tax. Both penalties come from Cabinet Decision No. 75 of 2023, as amended, and the April 2026 penalty changes did not alter them.",
       },
       {
         type: "alert",
