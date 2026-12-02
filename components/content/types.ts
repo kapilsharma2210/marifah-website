@@ -27,6 +27,9 @@ export type BlogPost = {
   title: string;
   /** Optional short URL slug; defaults to the title. */
   slug?: string;
+  /** Optional search-result title and description; the page itself keeps `title` and `excerpt`. */
+  seoTitle?: string;
+  seoDescription?: string;
   excerpt?: string;
   category?: string;
   readTime?: string;

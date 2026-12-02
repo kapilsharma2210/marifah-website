@@ -14,8 +14,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const blog = findBlog(slug);
   if (!blog) return {};
-  const title = `${blog.title} | Marifah Tax Advisory`;
-  const description = blog.excerpt ?? undefined;
+  const post = blog as BlogPost;
+  const title = post.seoTitle ?? `${blog.title} | Marifah Tax Advisory`;
+  const description = post.seoDescription ?? blog.excerpt ?? undefined;
   const cover = (blog as BlogPost).cover;
   const images = cover?.src ? [{ url: cover.src, alt: cover.alt || blog.title }] : undefined;
   return {

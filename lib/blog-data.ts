@@ -642,6 +642,8 @@ export const blogs = [
   // ── NEW UAE TAX PENALTIES 2026 (2026-11-05) ────────────────────────────
   {
     title: "UAE Tax Penalties 2026: Every FTA Fine Explained and What Changed on 14 April",
+    seoTitle: "UAE Tax Penalties 2026: FTA Fines for VAT & Corporate Tax",
+    seoDescription: "Every FTA penalty in one place: late registration, returns and payment, voluntary disclosures and e-invoicing, with worked examples and the April 2026 changes.",
     excerpt: "A plain-English guide to every FTA penalty for VAT, Corporate Tax, Excise Tax and e-invoicing, with worked examples, the 14 April 2026 changes, and practical ways to keep penalties down.",
     category: "Tax Procedures",
     readTime: "10 min read",
@@ -1264,6 +1266,8 @@ export const blogs = [
   // ── NEW VAT REFUNDS IN THE UAE (2026-11-01) ────────────────────────────
   {
     title: "VAT Refunds in the UAE: How to Claim Back Excess Input Tax",
+    seoTitle: "UAE VAT Refund: How to Claim Excess Input VAT (VAT311)",
+    seoDescription: "Input VAT higher than output VAT? How to claim a VAT refund on EmaraTax with form VAT311, the documents the FTA checks, how long it takes and the 5-year limit.",
     excerpt: "When your input VAT is higher than your output VAT, you can claim the difference back. How VAT311 works on EmaraTax, what the FTA checks, how long it takes, and the new five-year limit on old credits.",
     category: "VAT",
     readTime: "9 min read",
@@ -2280,6 +2284,8 @@ export const blogs = [
   // ── ARTICLE 5 ──────────────────────────────────────────────────
   {
     title: "DMCC Corporate Tax — What Every Member Needs to Know",
+    seoTitle: "DMCC Corporate Tax: 0% Rules, Designated Zones & Filing",
+    seoDescription: "Are DMCC companies exempt from Corporate Tax? Not automatically. How the 0% free zone rules apply to DMCC members, Designated Zones and who files the return.",
     excerpt: "DMCC companies are not automatically exempt from UAE Corporate Tax. Here is a clear, accurate guide to QFZP eligibility, DMCC-specific activities, and your 2026 filing deadline.",
     category: "Corporate Tax",
     readTime: "6 min read",
@@ -2443,6 +2449,8 @@ export const blogs = [
   // ── ARTICLE 8 ──────────────────────────────────────────────────
   {
     title: "Difference Between VAT Exempt and Zero Rated in UAE",
+    seoTitle: "VAT Exempt vs Zero-Rated in the UAE: Differences & Examples",
+    seoDescription: "Both mean no VAT on the invoice, but only zero-rated sales let you reclaim input VAT. See which supplies are exempt, zero-rated or out of scope, with examples.",
     excerpt: "Zero-rated and VAT-exempt supplies are both charged at 0% — but they are completely different in law. Getting this wrong can cost you thousands in disallowed input VAT.",
     category: "VAT",
     readTime: "5 min read",
@@ -2513,6 +2521,8 @@ export const blogs = [
   // ── ARTICLE 9 ──────────────────────────────────────────────────
   {
     title: "How to Open EmaraTax Account UAE — Step by Step",
+    seoTitle: "EmaraTax Account: How to Create & Use It (Step by Step)",
+    seoDescription: "Create your EmaraTax account with UAE Pass or email, add your business, register for VAT or Corporate Tax and avoid common set-up errors on the FTA portal.",
     excerpt: "EmaraTax is the FTA's official portal for all UAE tax registrations and filings. Here is a complete, current guide to creating your account and navigating it correctly.",
     category: "VAT",
     readTime: "5 min read",
@@ -2587,6 +2597,8 @@ export const blogs = [
   // ── ARTICLE 10 ──────────────────────────────────────────────────
   {
     title: "Corporate Tax for Freelancers UAE — Complete Guide",
+    seoTitle: "Corporate Tax for Freelancers UAE: AED 1M Rule & Registration",
+    seoDescription: "Freelancers must register for UAE Corporate Tax once business turnover tops AED 1 million in a calendar year. What counts, deductions, relief and penalties.",
     excerpt: "UAE freelancers with annual business income above AED 1 million must register for Corporate Tax. Here is exactly what applies, what doesn't, and how to stay compliant.",
     category: "Corporate Tax",
     readTime: "6 min read",
@@ -2726,6 +2738,8 @@ export const blogs = [
   // ── ARTICLE 12 ──────────────────────────────────────────────────
   {
     title: "Small Business Relief UAE — Who Qualifies and How to Elect It",
+    seoTitle: "Small Business Relief UAE: Who Qualifies & How to Elect",
+    seoDescription: "Revenue of AED 3 million or less? Who can elect Small Business Relief, how to elect it in your Corporate Tax return, the traps to avoid and the 2029 extension.",
     excerpt: "Small Business Relief lets eligible UAE businesses pay 0% Corporate Tax regardless of profit. Here is exactly who qualifies, how to elect it, and the AED 3 million revenue trap to avoid.",
     category: "Corporate Tax",
     readTime: "5 min read",

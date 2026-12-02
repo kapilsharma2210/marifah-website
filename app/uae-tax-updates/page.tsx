@@ -8,9 +8,9 @@ import { LAST_REVIEWED, UPDATES } from "@/lib/tax-updates";
 export const revalidate = 86400;
 
 const PATH = "/uae-tax-updates";
-const title = "UAE Tax Updates 2026: Latest FTA & Ministry of Finance Changes | Marifah";
+const title = "UAE Tax Updates 2026: Latest FTA & Ministry of Finance News";
 const description =
-  "Every recent change to UAE Corporate Tax, VAT, Excise Tax, Customs and e-invoicing in one place: new laws, Cabinet and Ministerial decisions, FTA decisions and clarifications, and upcoming deadlines, each with its official source.";
+  "New FTA decisions, public clarifications and Ministry of Finance changes for VAT, Corporate Tax, Excise and e-invoicing, in plain English with official sources.";
 
 export const metadata: Metadata = {
   title,

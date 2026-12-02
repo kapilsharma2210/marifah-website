@@ -4,9 +4,9 @@ import { SiteShell } from "@/components/site-app";
 import { PenaltyCalculator } from "@/components/penalties/penalty-calculator";
 import { PENALTIES, TAX_TABS } from "@/lib/penalties/rules";
 
-const title = "UAE Tax Penalty Calculator 2026 | VAT, Corporate Tax & E-Invoicing | Marifah";
+const title = "UAE Tax Penalty Calculator: VAT, Corporate Tax & E-Invoicing";
 const description =
-  "Free UAE tax penalty calculator: work out FTA penalties for late VAT and Corporate Tax registration, late returns, late payment, voluntary disclosures, deregistration and e-invoicing, to the day.";
+  "Free calculator for FTA penalties: late VAT or Corporate Tax registration, late returns, late payment, voluntary disclosures, deregistration and e-invoicing.";
 
 export const metadata: Metadata = {
   title,

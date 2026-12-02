@@ -11,9 +11,9 @@ const PATH = "/fta-contact-number-uae";
 const URL = `https://www.marifahtax.com${PATH}`;
 const UPDATED = "11 November 2026";
 
-const title = "FTA Contact Number UAE: Federal Tax Authority Phone, Email & Hours (2026)";
+const title = "FTA Contact Number UAE: 800 82923, Email & Working Hours";
 const description =
-  "Call the UAE Federal Tax Authority on 800 82923 (inside the UAE) or +971 8008 2923 (from abroad), email info@tax.gov.ae. Hours, offices, live chat, how to reach an FTA officer about your case and how to find a registered tax agent.";
+  "Call the FTA on 800 82923 (+971 8008 2923 from abroad) or email info@tax.gov.ae. Hours, offices, how to reach an officer about your case and what to have ready.";
 
 export const metadata: Metadata = {
   title,
