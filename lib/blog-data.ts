@@ -10,6 +10,147 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW UAE CORPORATE TAX LOSSES: CARRY FORWARD AND TRANSFER (2026-12-04) ─
+  {
+    title: "UAE Corporate Tax Losses: Carry Forward and Transfer Rules (2026)",
+    slug: "uae-corporate-tax-losses-carry-forward-transfer",
+    excerpt: "A Corporate Tax loss in the UAE can be carried forward with no time limit, but it can only cover 75% of a later year's taxable income. Moving it to another company needs 75% common ownership. How the rules work, with worked examples and the FTA's November 2026 clarifications.",
+    category: "Corporate Tax",
+    readTime: "9 min read",
+    updated: "2026-12-04",
+    cover: {
+      src: "/document-review.jpg",
+      alt: "Two professionals reviewing financial documents at a table",
+      credit: "Photo: Marifah Tax Advisory",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "If your business makes a tax loss under UAE Corporate Tax, you do not lose it. You can carry it forward and set it against your taxable income in later years. The law sets no time limit for this. There is one big catch: in any year, losses can only reduce your taxable income by up to 75%. The other 25% stays taxable, although the 0% band on the first AED 375,000 of taxable income often means no tax is actually due.\n\nA loss can also be moved to another UAE company in the same group, but only if one owner holds at least 75% of both companies for the whole time the rules require. On 27 November 2026 the Federal Tax Authority (FTA) published two public clarifications, CTP013 and CTP014, explaining exactly how that 75% test works. Losses can also be lost if more than 50% of your company changes hands and the business does not carry on. This guide explains all three rules in plain terms.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Law: Federal Decree-Law No. 47 of 2022 on the Taxation of Corporations and Businesses (the Corporate Tax Law), Chapter Eleven",
+          "Carry forward: Article 37, no time limit stated in the law",
+          "Yearly cap: losses can cover up to 75% of taxable income before loss relief (Article 37(2))",
+          "Losses that cannot be used: losses from before Corporate Tax applied to you, and losses from exempt income or activities (Article 37(3))",
+          "Transfer to another company: Article 38, needs 75% common ownership and four other conditions",
+          "Ownership change: Article 39, losses survive only if the same owners keep at least 50%, or the same or a similar business continues",
+          "Listed companies: the Article 39 ownership test does not apply to companies listed on a recognised stock exchange",
+          "Small Business Relief: the loss relief rules do not apply in a tax period where you elect the relief (Article 21)",
+          "FTA guidance: Public Clarifications CTP013 and CTP014, published 27 November 2026",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/corporate-tax-losses/tax-loss-rules.png",
+        alt: "Infographic of UAE Corporate Tax loss rules: 75% cap on carry forward under Article 37, 75% common ownership for transfers under Article 38, and the 50% ownership change test under Article 39",
+        caption: "The three loss rules in the Corporate Tax Law, as of 4 December 2026.",
+      },
+      {
+        type: "text",
+        heading: "Rule 1: Carrying a Loss Forward (Article 37)",
+        body: "A tax loss is what you have when your taxable income for a tax period is negative. That is your accounting result after the adjustments the law requires, such as adding back disallowed expenses and taking out exempt income. It is not simply the loss shown in your financial statements.\n\nThe loss is carried into the following tax periods and set against taxable income there. In each later year, the amount you can offset is capped at 75% of that year's taxable income before any loss relief. Anything left over carries forward again. The law does not put a time limit on this, so a loss can be used many years later as long as the other conditions, especially the ownership rule in Article 39, are still met.\n\nSome losses can never be used. Article 37(3) excludes losses incurred before Corporate Tax commenced, losses from before you became a Taxable Person, and losses from assets or activities whose income is exempt or otherwise not taken into account under the law. So an accounting loss from 2022, before Corporate Tax started, cannot be brought in.",
+      },
+      {
+        type: "checklist",
+        heading: "Worked Example: The 75% Cap",
+        items: [
+          "Year 1 tax loss: AED 600,000",
+          "Year 2 taxable income before loss relief: AED 500,000",
+          "Year 2 maximum offset (75% of AED 500,000): AED 375,000",
+          "Year 2 taxable income after relief: AED 125,000, which is inside the 0% band, so no tax is due",
+          "Loss carried into Year 3: AED 225,000 (AED 600,000 minus AED 375,000)",
+          "Year 3 taxable income before loss relief: AED 900,000; cap is AED 675,000, so the full AED 225,000 is used",
+          "Year 3 taxable income after relief: AED 675,000",
+          "Year 3 Corporate Tax: 9% of (AED 675,000 minus AED 375,000) = AED 27,000",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Rule 2: Moving a Loss to Another Company (Article 38)",
+        body: "Article 38 lets one company's tax loss be set against another company's taxable income. This is useful where one group company is still in start-up losses while a sister company is profitable. All of these conditions must be met. Both companies must be juridical persons (companies, not individuals) and UAE Resident Persons. Either one owns at least 75% of the other, directly or indirectly, or a third person owns at least 75% of each. Neither company is an Exempt Person or a Qualifying Free Zone Person. Both have the same financial year-end and prepare their financial statements under the same accounting standards.\n\nThe company receiving the loss reduces its taxable income by the amount transferred, and the company giving it reduces its own losses by the same amount. The 75% cap still applies to the receiving company: its own losses and transferred losses together cannot cover more than 75% of its taxable income for that year. Its own brought-forward losses are used before any losses transferred in.",
+      },
+      {
+        type: "text",
+        heading: "What the FTA Clarified in November 2026",
+        body: "CTP013 deals with the 75% ownership test in Article 38(1)(c). The key point is that the 75% must be held by one single person. You cannot add together the holdings of several shareholders to reach 75%. That common owner can be an individual or a company, resident or non-resident, and can even be an Exempt Person or someone not subject to Corporate Tax. So two business partners who each own 50% of two companies cannot move losses between them, because neither of them holds 75%. An individual who owns 80% of two companies can.\n\nCTP014 deals with how long the ownership must last, under Article 38(1)(d). The 75% common ownership must be in place from the first day of the tax period in which the loss arose until the last day of the tax period in which it is used. If it dips below 75% at any point in that window, the loss cannot be transferred. The other conditions, such as residence, the same year-end and the same accounting standards, are tested in the tax period in which the loss is used. For a newly set-up company, a loss it makes can be passed on if the 75% ownership exists from its incorporation. But a new company can only receive a loss from a tax period that began after it already existed.",
+      },
+      {
+        type: "checklist",
+        heading: "Worked Examples: Transfers",
+        items: [
+          "Group with 100% common owner: Company A (2025 tax loss of AED 800,000) and Company B (2025 taxable income of AED 1,000,000), both mainland, calendar year, IFRS, owned 100% by the same parent all year",
+          "Maximum transfer to B (75% of AED 1,000,000): AED 750,000",
+          "B's taxable income after transfer: AED 250,000, inside the 0% band, so no tax is due (without the transfer, B would pay 9% of AED 625,000 = AED 56,250)",
+          "A's loss left to carry forward: AED 50,000",
+          "50/50 partners: two people each own 50% of two companies. No single person holds 75%, so no transfer is possible",
+          "Mid-year purchase: a parent buys 100% of a company on 1 July 2026 (both use calendar-year tax periods). Neither company can transfer a 2026 loss to the other, because the ownership did not exist on 1 January 2026",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Rule 3: When Ownership Changes (Article 39)",
+        body: "Carried-forward losses are tied to the owners. Under Article 39, a loss can be carried forward and used only if the same person or persons continuously own at least 50% of the company from the start of the tax period in which the loss arose to the end of the tax period in which it is used. If that ownership test is not met, the loss can still be used if the company carries on the same business, or a similar business, after the change in ownership.\n\nThe law lists the factors that point to the same or a similar business: the company still uses some or all of the same assets, it has not made significant changes to its core identity or operations, and any changes come from developing or using its existing assets, services, processes, products or methods. A company bought mainly for its losses and turned to a completely new activity is the case this rule is meant to stop. The 50% test does not apply to a company whose shares are listed on a recognised stock exchange.",
+      },
+      {
+        type: "text",
+        heading: "Tax Groups, Free Zones and Small Business Relief",
+        body: "A Tax Group is different from an Article 38 transfer. If a parent and its subsidiaries form a Tax Group (which needs at least 95% ownership), the group files one return as a single taxable person, so one member's loss automatically reduces another member's profit in the same year. Under Article 42, losses a subsidiary had before it joined the group can only be used against the income that subsidiary brings into the group. The FTA updated its Tax Groups guide (CTGTGR1) in November 2026.\n\nA Qualifying Free Zone Person cannot transfer or receive losses under Article 38. Free zone companies thinking about a group transfer should first check whether they are, or want to remain, a Qualifying Free Zone Person. Our Free Zone Corporate Tax UAE guide explains that status.\n\nUnder Article 21 of the Corporate Tax Law, the loss relief rules in Chapter Eleven do not apply in a tax period for which you elect Small Business Relief. If you expect a genuine loss, compare the two options before electing. Our guide Small Business Relief UAE: Who Qualifies and How to Elect It sets out the conditions.",
+      },
+      {
+        type: "numbered",
+        heading: "How to Use a Loss Step by Step",
+        items: [
+          { title: "Work out the tax loss, not the accounting loss", body: "Start from the profit or loss in your financial statements and make the Corporate Tax adjustments. Keep the working paper, because it is the evidence for the loss." },
+          { title: "File the return for the loss year on time", body: "The loss is shown in your Corporate Tax return. A return is due within 9 months of the end of the tax period, even when you have no tax to pay." },
+          { title: "Keep a loss schedule", body: "Record each year's loss, how much was used, how much was transferred and the balance carried forward. Note the shareholding at the start of each tax period." },
+          { title: "Check ownership every year", body: "Before using a loss, confirm the 50% test in Article 39 still holds, or that the same or a similar business has continued. For a transfer, confirm the 75% single-owner test has held for the whole window." },
+          { title: "Apply the 75% cap", body: "Set off losses up to 75% of the year's taxable income before loss relief, using your own losses before any transferred ones, and carry the rest forward." },
+          { title: "Document transfers on both sides", body: "Keep a written record of the transfer, the ownership chart and the year-end and accounting standards of both companies, so both returns can be supported if the FTA asks." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Using the accounting loss in the financial statements instead of the adjusted tax loss",
+          "Offsetting a loss against 100% of the year's taxable income instead of 75%",
+          "Adding two shareholders' stakes together to reach 75% for a transfer",
+          "Transferring a loss for a year in which the group was formed or bought part-way through",
+          "Selling more than 50% of the company and changing its activity, then still claiming old losses",
+          "Trying to bring in accounting losses from before Corporate Tax applied to the business",
+          "Forgetting that companies with different year-ends or accounting standards cannot transfer losses",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "Do Corporate Tax losses expire in the UAE?", body: "The Corporate Tax Law does not set a time limit for carrying losses forward. A loss can be used in any later year, as long as the 75% yearly cap is applied and the ownership or same-business rule in Article 39 is met." },
+          { title: "Can I use losses from before I registered for Corporate Tax?", body: "No. Article 37 does not allow relief for losses incurred before Corporate Tax commenced or before your business became a Taxable Person." },
+          { title: "Can I move losses between two companies I own with a partner 50/50?", body: "No. FTA Public Clarification CTP013 confirms that the 75% must be held by one single person. Two 50% holdings cannot be added together." },
+          { title: "Can a free zone company transfer its losses to a mainland sister company?", body: "Not if either company is a Qualifying Free Zone Person. Article 38 excludes Qualifying Free Zone Persons and Exempt Persons on both sides of a transfer." },
+          { title: "What happens to my company's losses if I sell it?", body: "If the same owners no longer hold at least 50%, the losses can only be used if the company continues the same or a similar business. If the new owner changes the business significantly, the losses are lost." },
+          { title: "Do I lose my losses if I elect Small Business Relief?", body: "In a tax period where you elect Small Business Relief, the loss relief rules do not apply. Before electing, check how this affects any losses you have or expect, and get advice on your own figures." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the Corporate Tax Law (Federal Decree-Law No. 47 of 2022, as amended) and FTA Public Clarifications CTP013 and CTP014, as they stood on 4 December 2026. The Ministry of Finance and FTA publish English texts as unofficial translations of the Arabic originals. Read CTP013 and CTP014 in full on the FTA website before planning a transfer. This is general information, not advice on your particular facts, so confirm the position for your own group before you rely on it.",
+      },
+      {
+        type: "cta",
+        heading: "Make Sure Your Losses Count",
+        body: "Marifah Tax Advisory's experienced tax professionals can calculate your tax loss, build a loss schedule, test your group against the 75% and 50% ownership rules and prepare your Corporate Tax return. Ask about our Corporate Tax consultancy and Corporate Tax return filing services. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW OLD VAT CREDIT BALANCES: 31 DECEMBER 2026 DEADLINE (2026-11-26) ─
   {
     title: "Old VAT Credit Balances in the UAE: Claim or Use Them by 31 December 2026",
