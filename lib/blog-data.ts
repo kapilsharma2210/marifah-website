@@ -10,6 +10,137 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW IS THERE PERSONAL INCOME TAX IN THE UAE? (2026-12-06) ─────────
+  {
+    title: "Is There Personal Income Tax in the UAE? Salary, Rent and Investments",
+    seoTitle: "Is There Income Tax in the UAE? Salary, Rent & Investments",
+    seoDescription: "No tax on salary, rent from property in your own name or personal investments. When an individual does pay UAE Corporate Tax (over AED 1 million) and when VAT applies.",
+    slug: "is-there-personal-income-tax-in-the-uae",
+    excerpt: "The UAE does not tax individuals' salaries, rent from property held in their own name or personal investment income. Business income is different: once your business turnover passes AED 1 million in a calendar year, Corporate Tax applies. A plain guide with the FTA's own examples.",
+    category: "Corporate Tax",
+    readTime: "9 min read",
+    updated: "2026-12-06",
+    cover: {
+      src: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1400&q=80&auto=format&fit=crop",
+      alt: "A person reviewing personal finance papers with a calculator",
+      credit: "Photo: Unsplash",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "No. The UAE does not levy income tax on individuals. Your salary, the rent you earn from property held in your own name and the returns on your personal investments are not taxed, however large they are.\n\nThe exception is business income. Since 1 June 2023, the UAE Corporate Tax Law has applied to individuals who run a business in the UAE, such as freelancers, consultants, sole traders and influencers, but only once their total business turnover is more than AED 1 million in a calendar year. VAT is a separate tax with its own registration rules, and it can apply to an individual too. This guide explains each type of income using the Federal Tax Authority's (FTA) own guidance and examples.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Salary, allowances and bonuses: not taxed (they are a Wage under Cabinet Decision No. 49 of 2023)",
+          "Personal investments: not taxed if made on your own account, without a licence and not as a commercial business",
+          "Rent and property sales in your own name: not taxed if no licence is held or required, however many properties you own",
+          "Business, freelance or consulting income: Corporate Tax once total business turnover is over AED 1 million in a calendar year",
+          "Corporate Tax rates for individuals: 0% on taxable income up to AED 375,000 and 9% above it",
+          "Registration deadline for a UAE resident individual: 31 March of the following year (FTA Decision No. 3 of 2024)",
+          "Tax period and return: the calendar year, with the return and payment due within 9 months, by 30 September",
+          "VAT: separate; registration is required once taxable supplies, such as commercial rent, pass AED 375,000 in 12 months",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Salary and Employment Income",
+        body: "Cabinet Decision No. 49 of 2023 sets out which income of an individual can fall under Corporate Tax. It says a Wage is never business income, whatever the amount. A Wage covers everything an employer pays you under your employment contract, in cash or in kind, including allowances, bonuses and other benefits. So no tax is deducted from your payslip and you do not file anything for it.\n\nThe FTA's guide on the taxation of natural persons adds that fees a person receives as a company director are generally not treated as business income either. In its example, an employee who also sits on the board of his employer receives board fees that are treated like his salary and are not taxed.",
+      },
+      {
+        type: "text",
+        heading: "Investments and Personal Assets",
+        body: "Personal Investment income is also outside Corporate Tax. This is income from investments you make for your own account that are not made through a licence, do not require a licence and are not a commercial business under the Commercial Transactions Law (Federal Decree-Law No. 50 of 2022). The FTA's examples include an individual investing personal savings in listed shares, a retiree whose only income comes from a portfolio managed by a UAE asset management company, and a person who sells her own rare car at a profit of AED 200,000. None of these is taxed.\n\nThe line is crossed when investing becomes a trade. The FTA gives the example of a person who sets up an office at home and buys artworks to sell to overseas clients through a network of partners, with turnover of AED 5 million. That is a business, and Corporate Tax applies.",
+      },
+      {
+        type: "text",
+        heading: "Rental Income and Property Sales",
+        body: "Real Estate Investment income is the third type of income the law leaves out. It covers selling, leasing, sub-leasing and renting land or property, directly or indirectly, where the activity is not carried on through a licence and does not need one. The FTA's guide on real estate investment for natural persons says this applies to homes, commercial property, warehouses, parking and furnished holiday homes alike, whoever the tenant is, and whatever the number, value or income of the properties. Its examples include a person renting out several properties for AED 1,200,000 a year and a person selling his apartment at a profit of AED 500,000. Neither pays Corporate Tax.\n\nTwo points catch people out. First, registering a tenancy on Ejari in Dubai or Tawtheeq in Abu Dhabi is an administrative record, not a licence, so it does not change anything. Second, a permit from Dubai's Department of Economy and Tourism to let holiday homes does count as a licence. Letting under such a permit is a business, so the income counts towards the AED 1 million test. The same applies if a licence is required and you have not obtained one.",
+      },
+      {
+        type: "image",
+        src: "/blog/personal-income-tax-uae/income-taxed-or-not.png",
+        alt: "Infographic showing that salary, personal investments, rent and property sales in your own name are not taxed in the UAE, while business income over AED 1 million a year can be subject to Corporate Tax",
+        caption: "What an individual in the UAE pays tax on, based on Cabinet Decision No. 49 of 2023 and the FTA's guides.",
+      },
+      {
+        type: "text",
+        heading: "When an Individual Does Pay Corporate Tax",
+        body: "An individual becomes subject to Corporate Tax when they carry on a business or business activity in the UAE and the total turnover from all their businesses is more than AED 1 million within a calendar year. Turnover means gross income before any costs. Salary, personal investment income and real estate investment income are left out of this test, so they never push you over the threshold.\n\nOnce you are over it, tax is charged on your taxable income, broadly your business profit, at 0% on the first AED 375,000 and 9% on the rest. There is no tax-free allowance for the first AED 1 million of turnover; the threshold only decides whether you are in or out. If your revenue is AED 3 million or less in the current and previous tax periods, you may be able to elect Small Business Relief, which treats you as having no taxable income. It is available for tax periods ending on or before 31 December 2029 (Ministerial Decision No. 131 of 2026).",
+      },
+      {
+        type: "checklist",
+        heading: "Worked Examples from the FTA's Guides",
+        items: [
+          "Employee with a side business: salary AED 300,000, bonuses AED 150,000 and cupcake sales of AED 900,000. Only the AED 900,000 counts, so there is no Corporate Tax",
+          "Self-employed consultant: fees of AED 1,200,000 and profit of AED 900,000. Corporate Tax applies; without relief the tax would be 9% of AED 525,000, which is AED 47,250, but she can elect Small Business Relief",
+          "Retiree with a managed portfolio: investment income only, so no Corporate Tax and no registration",
+          "Landlord with several properties: AED 1,200,000 a year in rent without a licence, so no Corporate Tax",
+          "Selling your own apartment: a profit of AED 500,000, so no Corporate Tax",
+          "Social media influencer: turnover of AED 3,400,000 from brand work, so Corporate Tax applies",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "If Your Business Turnover Passes AED 1 Million",
+        items: [
+          { title: "Register on EmaraTax in time", body: "A UAE resident individual must apply by 31 March of the year after the year in which turnover passed AED 1 million. A non-resident individual has 3 months from the date they became subject to Corporate Tax. Registering late carries an AED 10,000 penalty under Cabinet Decision No. 75 of 2023, as amended." },
+          { title: "Keep proper accounts", body: "You prepare one set of financial statements covering all your businesses. You may use the cash basis if your turnover is AED 3 million or less, and IFRS for SMEs if it is AED 50 million or less. Audited financial statements are required above AED 50 million." },
+          { title: "File one return a year", body: "Your tax period is the calendar year. You file a single Corporate Tax return for all your businesses within 9 months of the year end, so by 30 September, and you hold one Tax Registration Number for everything." },
+          { title: "Pay by the same date", body: "Any Corporate Tax due is paid by the return deadline. Late payment is charged at 14% a year, calculated monthly." },
+          { title: "Consider Small Business Relief", body: "If your revenue is AED 3 million or less, check whether electing the relief in your return is right for you. It means you pay no Corporate Tax for that period, but any tax losses from that period cannot be carried forward." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "VAT Is a Separate Question",
+        body: "VAT is charged at 5% and has its own registration test, which applies to individuals as well as companies. You must register when your taxable supplies pass AED 375,000 in the previous 12 months, or are expected to pass it in the next 30 days. Renting out commercial property, such as an office, shop or warehouse, is a taxable supply at 5%, while renting out residential property is generally exempt from VAT.\n\nSo an individual who earns, say, AED 400,000 a year from renting out shops has no Corporate Tax to pay on that rent, but must still register for VAT, charge VAT to the tenants and file VAT returns. Our guides to VAT registration and VAT return filing explain the process.",
+      },
+      {
+        type: "text",
+        heading: "Your Home Country May Still Tax You",
+        body: "The UAE not taxing your income does not stop another country from doing so. Depending on your nationality and where you are treated as tax resident, your home country may still expect you to report and pay tax there. If you rely on the UAE's double tax agreements, you may need a UAE Tax Residency Certificate, which our TRC guide explains. Check your own country's rules before you assume you have nothing to declare there.",
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Assuming a freelance licence means you pay Corporate Tax straight away: you only fall in once business turnover passes AED 1 million in a calendar year",
+          "Adding your salary or rent to your business income when testing the AED 1 million threshold",
+          "Thinking the first AED 1 million of turnover is tax-free: once you are over the threshold, all business profit is assessed, with the 0% band on the first AED 375,000",
+          "Letting short-term holiday homes under a DET permit and treating the income as untaxed real estate investment",
+          "Forgetting VAT on commercial rent because no Corporate Tax is due on it",
+          "Missing the 31 March registration deadline after a strong year, which costs AED 10,000",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "Is there income tax on salaries in the UAE?", body: "No. Salaries, allowances and bonuses paid under an employment contract are not taxed, and nothing is deducted from your pay for tax." },
+          { title: "Do I pay tax on rental income in Dubai?", body: "Not if you rent out property in your own name without needing a licence. That income is outside Corporate Tax whatever the amount. It is different if you let holiday homes under a Department of Economy and Tourism permit, or if your commercial rent means you must register for VAT." },
+          { title: "Do freelancers pay tax in the UAE?", body: "Only once their total business turnover is more than AED 1 million in a calendar year. Below that, there is no Corporate Tax and no need to register. Our guide to Corporate Tax for freelancers covers this in detail." },
+          { title: "Are dividends and gains on shares taxed for individuals?", body: "Not when they come from personal investments made on your own account, without a licence, and not as a trading business. The FTA's examples confirm that income from listed shares and a managed portfolio is not taxed." },
+          { title: "Do I need to register for Corporate Tax if I only have a salary and rental income?", body: "No. Cabinet Decision No. 49 of 2023 says an individual who is not carrying on a business subject to Corporate Tax does not need to register." },
+          { title: "Is income from abroad taxed in the UAE?", body: "Not for an individual who is not in business. For someone with a UAE business over the threshold, income from overseas clients is included when it relates to the UAE business. A wholly separate business run abroad is not included, according to the FTA's examples." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the Corporate Tax Law, Cabinet Decision No. 49 of 2023, FTA Decision No. 3 of 2024 and the FTA's guides on the taxation of natural persons (CTGTNP1) and real estate investment for natural persons (CTGREI1), as they stood on 6 December 2026. The FTA's guides are not legally binding, and English versions of UAE legislation are unofficial translations. It is general information rather than advice on your own situation.",
+      },
+      {
+        type: "cta",
+        heading: "Not Sure Whether You Need to Register?",
+        body: "Marifah Tax Advisory can review your income, tell you whether you have crossed the AED 1 million threshold, register you for Corporate Tax or VAT if needed and file your returns. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW UAE CORPORATE TAX LOSSES: CARRY FORWARD AND TRANSFER (2026-12-04) ─
   {
     title: "UAE Corporate Tax Losses: Carry Forward and Transfer Rules (2026)",
