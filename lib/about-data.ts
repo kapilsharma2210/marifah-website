@@ -86,6 +86,8 @@ export const about = {
   team: [
     { name: "Aanchal", role: "Tax Consultant", photo: "/team/aanchal.jpg" },
     { name: "Pragati", role: "Tax Consultant", photo: "/team/pragati.jpg" },
+    { name: "Mohammad Zubair", role: "Tax Consultant", photo: "/team/mohammad-zubair.jpg" },
+    { name: "Mohammad Kaif", role: "Tax Consultant", photo: "/team/mohammad-kaif.jpg" },
   ] as TeamMember[],
 
   // 7. Questions about working with us

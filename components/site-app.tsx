@@ -1357,7 +1357,7 @@ export function SiteApp({
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">Meet Our Tax Consultants</h2>
             <p className="text-muted-foreground max-w-xl mx-auto">Real people who look after your Corporate Tax, VAT and accounting.</p>
           </motion.div>
-          <div className="grid grid-cols-2 gap-4 sm:gap-7 max-w-2xl mx-auto">
+          <div className={`grid grid-cols-2 gap-4 sm:gap-6 mx-auto ${about.team.length >= 4 ? "lg:grid-cols-4 max-w-5xl" : "max-w-2xl"}`}>
             {about.team.map((m, i) => (
               <motion.a
                 key={m.name}
