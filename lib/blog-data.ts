@@ -12,8 +12,8 @@ export function slugify(text: string): string {
 export const blogs = [
   // ── NEW IS THERE PERSONAL INCOME TAX IN THE UAE? (2026-12-06) ─────────
   {
-    title: "UAE Personal Income Tax 2026: Salary, Rent & Investments",
-    seoTitle: "UAE Personal Income Tax 2026: Salary, Rent & Investments",
+    title: "UAE Personal Income Tax: Salary, Rent & Investments",
+    seoTitle: "UAE Personal Income Tax: Salary, Rent & Investments",
     seoDescription: "There is no personal income tax in the UAE or Dubai on salary, rent or investment gains, for expats and nationals. When individuals pay Corporate Tax or VAT.",
     slug: "is-there-personal-income-tax-in-the-uae",
     excerpt: "Is Dubai really tax free? The UAE does not tax individuals' salaries, rent from property in their own name or gains on personal investments, for expats and UAE nationals alike. Business income over AED 1 million a year is different. A plain guide with the FTA's own examples.",
