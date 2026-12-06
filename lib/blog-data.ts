@@ -13,10 +13,10 @@ export const blogs = [
   // ── NEW IS THERE PERSONAL INCOME TAX IN THE UAE? (2026-12-06) ─────────
   {
     title: "Is There Personal Income Tax in the UAE? Salary, Rent and Investments",
-    seoTitle: "Is There Income Tax in the UAE? Salary, Rent & Investments",
-    seoDescription: "No tax on salary, rent from property in your own name or personal investments. When an individual does pay UAE Corporate Tax (over AED 1 million) and when VAT applies.",
+    seoTitle: "Is There Income Tax in UAE & Dubai? Salary, Rent, Investments",
+    seoDescription: "No. The UAE and Dubai don't tax salaries, rent or personal investment gains, for expats and nationals alike. When individuals do pay Corporate Tax or VAT.",
     slug: "is-there-personal-income-tax-in-the-uae",
-    excerpt: "The UAE does not tax individuals' salaries, rent from property held in their own name or personal investment income. Business income is different: once your business turnover passes AED 1 million in a calendar year, Corporate Tax applies. A plain guide with the FTA's own examples.",
+    excerpt: "Is Dubai really tax free? The UAE does not tax individuals' salaries, rent from property in their own name or gains on personal investments, for expats and UAE nationals alike. Business income over AED 1 million a year is different. A plain guide with the FTA's own examples.",
     category: "Corporate Tax",
     readTime: "9 min read",
     updated: "2026-12-06",
@@ -29,7 +29,7 @@ export const blogs = [
       {
         type: "text",
         heading: "The Short Answer",
-        body: "No. The UAE does not levy income tax on individuals. Your salary, the rent you earn from property held in your own name and the returns on your personal investments are not taxed, however large they are.\n\nThe exception is business income. Since 1 June 2023, the UAE Corporate Tax Law has applied to individuals who run a business in the UAE, such as freelancers, consultants, sole traders and influencers, but only once their total business turnover is more than AED 1 million in a calendar year. VAT is a separate tax with its own registration rules, and it can apply to an individual too. This guide explains each type of income using the Federal Tax Authority's (FTA) own guidance and examples.",
+        body: "No. The UAE does not levy income tax on individuals, so there is no income tax on salaries in Dubai, Abu Dhabi or anywhere else in the country, and no income tax rate to apply. Your salary, the rent you earn from property held in your own name and the returns on your personal investments are not taxed, however large they are, and the same rules apply to UAE nationals, expats and other foreigners.\n\nThe exception is business income. Since 1 June 2023, the UAE Corporate Tax Law has applied to individuals who run a business in the UAE, such as freelancers, consultants, sole traders and influencers, but only once their total business turnover is more than AED 1 million in a calendar year. VAT is a separate tax with its own registration rules, and it can apply to an individual too. This guide explains each type of income using the Federal Tax Authority's (FTA) own guidance and examples.",
       },
       {
         type: "checklist",
@@ -47,17 +47,17 @@ export const blogs = [
       },
       {
         type: "text",
-        heading: "Salary and Employment Income",
+        heading: "Tax on Salary and Employment Income",
         body: "Cabinet Decision No. 49 of 2023 sets out which income of an individual can fall under Corporate Tax. It says a Wage is never business income, whatever the amount. A Wage covers everything an employer pays you under your employment contract, in cash or in kind, including allowances, bonuses and other benefits. So no tax is deducted from your payslip and you do not file anything for it.\n\nThe FTA's guide on the taxation of natural persons adds that fees a person receives as a company director are generally not treated as business income either. In its example, an employee who also sits on the board of his employer receives board fees that are treated like his salary and are not taxed.",
       },
       {
         type: "text",
-        heading: "Investments and Personal Assets",
-        body: "Personal Investment income is also outside Corporate Tax. This is income from investments you make for your own account that are not made through a licence, do not require a licence and are not a commercial business under the Commercial Transactions Law (Federal Decree-Law No. 50 of 2022). The FTA's examples include an individual investing personal savings in listed shares, a retiree whose only income comes from a portfolio managed by a UAE asset management company, and a person who sells her own rare car at a profit of AED 200,000. None of these is taxed.\n\nThe line is crossed when investing becomes a trade. The FTA gives the example of a person who sets up an office at home and buys artworks to sell to overseas clients through a network of partners, with turnover of AED 5 million. That is a business, and Corporate Tax applies.",
+        heading: "Investments, Capital Gains and Dividends",
+        body: "Personal Investment income is also outside Corporate Tax. This is income from investments you make for your own account that are not made through a licence, do not require a licence and are not a commercial business under the Commercial Transactions Law (Federal Decree-Law No. 50 of 2022). The FTA's examples include an individual investing personal savings in listed shares, a retiree whose only income comes from a portfolio managed by a UAE asset management company, and a person who sells her own rare car at a profit of AED 200,000. None of these is taxed.\n\nThe line is crossed when investing becomes a trade. The FTA gives the example of a person who sets up an office at home and buys artworks to sell to overseas clients through a network of partners, with turnover of AED 5 million. That is a business, and Corporate Tax applies.\n\nThis is why there is, in practice, no capital gains tax or dividend tax for individuals in the UAE: gains and dividends from personal investments, and gains on property held as a real estate investment, fall outside Corporate Tax. Neither of the FTA's guides on individuals deals with crypto-assets specifically, so the general test applies to them too: investing for your own account without a licence is outside the tax, while trading as a business is not.",
       },
       {
         type: "text",
-        heading: "Rental Income and Property Sales",
+        heading: "Tax on Rental Income and Property Sales",
         body: "Real Estate Investment income is the third type of income the law leaves out. It covers selling, leasing, sub-leasing and renting land or property, directly or indirectly, where the activity is not carried on through a licence and does not need one. The FTA's guide on real estate investment for natural persons says this applies to homes, commercial property, warehouses, parking and furnished holiday homes alike, whoever the tenant is, and whatever the number, value or income of the properties. Its examples include a person renting out several properties for AED 1,200,000 a year and a person selling his apartment at a profit of AED 500,000. Neither pays Corporate Tax.\n\nTwo points catch people out. First, registering a tenancy on Ejari in Dubai or Tawtheeq in Abu Dhabi is an administrative record, not a licence, so it does not change anything. Second, a permit from Dubai's Department of Economy and Tourism to let holiday homes does count as a licence. Letting under such a permit is a business, so the income counts towards the AED 1 million test. The same applies if a licence is required and you have not obtained one.",
       },
       {
@@ -96,6 +96,11 @@ export const blogs = [
       },
       {
         type: "text",
+        heading: "Expats, Foreigners and UAE Nationals",
+        body: "The rules do not depend on your nationality or your visa. The FTA's guide on natural persons says that living in the UAE, whether as a citizen or on a residence visa, is not what decides whether Corporate Tax applies. What matters is whether you carry on a business in the UAE and whether its turnover passes AED 1 million in a calendar year. So an Indian, British, Filipino or any other expat employee pays no tax on a UAE salary, exactly like a UAE national.",
+      },
+      {
+        type: "text",
         heading: "VAT Is a Separate Question",
         body: "VAT is charged at 5% and has its own registration test, which applies to individuals as well as companies. You must register when your taxable supplies pass AED 375,000 in the previous 12 months, or are expected to pass it in the next 30 days. Renting out commercial property, such as an office, shop or warehouse, is a taxable supply at 5%, while renting out residential property is generally exempt from VAT.\n\nSo an individual who earns, say, AED 400,000 a year from renting out shops has no Corporate Tax to pay on that rent, but must still register for VAT, charge VAT to the tenants and file VAT returns. Our guides to VAT registration and VAT return filing explain the process.",
       },
@@ -126,6 +131,12 @@ export const blogs = [
           { title: "Are dividends and gains on shares taxed for individuals?", body: "Not when they come from personal investments made on your own account, without a licence, and not as a trading business. The FTA's examples confirm that income from listed shares and a managed portfolio is not taxed." },
           { title: "Do I need to register for Corporate Tax if I only have a salary and rental income?", body: "No. Cabinet Decision No. 49 of 2023 says an individual who is not carrying on a business subject to Corporate Tax does not need to register." },
           { title: "Is income from abroad taxed in the UAE?", body: "Not for an individual who is not in business. For someone with a UAE business over the threshold, income from overseas clients is included when it relates to the UAE business. A wholly separate business run abroad is not included, according to the FTA's examples." },
+          { title: "Do expats and foreigners pay income tax in Dubai?", body: "No. There is no income tax for expats in Dubai or elsewhere in the UAE, and the rules are the same for every nationality. Your home country may still tax you under its own rules, which is a separate question." },
+          { title: "Is there capital gains tax in the UAE?", body: "Not for individuals on personal investments or on property held in their own name without a licence. Those gains are outside Corporate Tax. A company, or an individual trading as a business above AED 1 million turnover, is taxed on its profits, including gains." },
+          { title: "Do I need to file a tax return or get a tax number as an individual?", body: "Not if your income is only salary, rent from property in your own name and personal investments. You receive a Tax Registration Number only when you register for a tax such as Corporate Tax or VAT. If another country asks for proof that you are UAE tax resident, you can apply to the FTA for a Tax Residency Certificate." },
+          { title: "Do I pay tax when selling online in the UAE?", body: "Selling online on a regular basis is normally a business. Corporate Tax applies once your total business turnover is more than AED 1 million in a calendar year, and you must register for VAT once your taxable sales pass AED 375,000 in 12 months." },
+          { title: "What taxes do individuals actually pay in the UAE?", body: "Mainly VAT at 5%, which is included in the price of most goods and services you buy, and Excise Tax built into the price of certain goods such as tobacco products and sweetened drinks. Individuals only deal with Corporate Tax or VAT registration themselves if they run a business above the thresholds." },
+          { title: "Will the UAE introduce personal income tax?", body: "There is no personal income tax law in the UAE today. We cannot predict future policy, but if the law changes we will update this guide." },
         ],
       },
       {
