@@ -23,6 +23,7 @@ import { BlogArticle } from "@/components/content/blog-article";
 import { ServiceDetail } from "@/components/content/service-detail";
 import { AboutPage } from "@/components/content/about-page";
 import { sitePages } from "@/lib/site-pages";
+import { about } from "@/lib/about-data";
 import { siteConfig } from "@/lib/site-config";
 import { blogs, blogSlug, findBlog } from "@/lib/blog-data";
 import { slugify } from "@/lib/blog-data";
@@ -1347,6 +1348,50 @@ export function SiteApp({
           </div>
         </div>
       </section>
+
+      {/* ── MEET THE TEAM ── (people come from lib/about-data.ts, same as the About page) */}
+      {about.team.length > 0 && (
+        <section className="pt-20 md:pt-28 pb-2 md:pb-4 px-6 max-w-7xl mx-auto">
+          <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-12">
+            <p className="text-xs font-bold tracking-widest uppercase text-gold mb-3">Our Team</p>
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">Meet Our Tax Consultants</h2>
+            <p className="text-muted-foreground max-w-xl mx-auto">Real people who look after your Corporate Tax, VAT and accounting.</p>
+          </motion.div>
+          <div className="grid grid-cols-2 gap-4 sm:gap-7 max-w-2xl mx-auto">
+            {about.team.map((m, i) => (
+              <motion.a
+                key={m.name}
+                href="/about#team"
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.08 }}
+                className="group rounded-2xl overflow-hidden border border-primary/15 bg-card hover:border-primary/40 hover:shadow-lg transition-all"
+              >
+                <div className="aspect-[4/5] bg-[#F8F5EE] overflow-hidden">
+                  {m.photo && (
+                    <img
+                      src={m.photo}
+                      alt={`${m.name}, ${m.role} at Marifah Tax Advisory`}
+                      loading="lazy"
+                      className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+                    />
+                  )}
+                </div>
+                <div className="p-4 sm:p-5 text-center">
+                  <h3 className="text-foreground font-semibold text-base sm:text-lg">{m.name}</h3>
+                  <p className="text-gold text-sm font-medium">{m.role}</p>
+                </div>
+              </motion.a>
+            ))}
+          </div>
+          <div className="text-center mt-10">
+            <Button onClick={() => setConsultancyOpen(true)} className="bg-primary text-primary-foreground rounded-full px-7 py-3 hover:bg-primary/90 text-base font-medium shadow-lg transition-all">
+              Book Free Consultation
+            </Button>
+          </div>
+        </section>
+      )}
 
       {/* ── HOW IT WORKS ── */}
       <section className="py-20 md:py-28 px-6 max-w-7xl mx-auto overflow-hidden">
