@@ -24,6 +24,7 @@ import { ServiceDetail } from "@/components/content/service-detail";
 import { AboutPage } from "@/components/content/about-page";
 import { sitePages } from "@/lib/site-pages";
 import { about } from "@/lib/about-data";
+import { TeamSlider } from "@/components/content/team-slider";
 import { siteConfig } from "@/lib/site-config";
 import { blogs, blogSlug, findBlog } from "@/lib/blog-data";
 import { slugify } from "@/lib/blog-data";
@@ -1357,33 +1358,8 @@ export function SiteApp({
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">Meet Our Tax Consultants</h2>
             <p className="text-muted-foreground max-w-xl mx-auto">Real people who look after your Corporate Tax, VAT and accounting.</p>
           </motion.div>
-          <div className={`grid grid-cols-2 gap-4 sm:gap-6 mx-auto ${about.team.length >= 4 ? "lg:grid-cols-4 max-w-5xl" : "max-w-2xl"}`}>
-            {about.team.map((m, i) => (
-              <motion.a
-                key={m.name}
-                href="/about#team"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.08 }}
-                className="group rounded-2xl overflow-hidden border border-primary/15 bg-card hover:border-primary/40 hover:shadow-lg transition-all"
-              >
-                <div className="aspect-[4/5] bg-[#F8F5EE] overflow-hidden">
-                  {m.photo && (
-                    <img
-                      src={m.photo}
-                      alt={`${m.name}, ${m.role} at Marifah Tax Advisory`}
-                      loading="lazy"
-                      className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
-                    />
-                  )}
-                </div>
-                <div className="p-4 sm:p-5 text-center">
-                  <h3 className="text-foreground font-semibold text-base sm:text-lg">{m.name}</h3>
-                  <p className="text-gold text-sm font-medium">{m.role}</p>
-                </div>
-              </motion.a>
-            ))}
+          <div className="max-w-5xl mx-auto">
+            <TeamSlider members={about.team} variant="home" linkTo="/about#team" />
           </div>
           <div className="text-center mt-10">
             <Button onClick={() => setConsultancyOpen(true)} className="bg-primary text-primary-foreground rounded-full px-7 py-3 hover:bg-primary/90 text-base font-medium shadow-lg transition-all">
