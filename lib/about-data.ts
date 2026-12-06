@@ -9,8 +9,8 @@ export type AboutFaq = { title: string; body: string };
 export type TeamMember = {
   name: string;
   role: string;
-  bio: string;
-  photo?: string; // e.g. "/images/team/your-name.jpg" (square photo, at least 400×400)
+  bio?: string; // optional: one or two sentences about experience
+  photo?: string; // e.g. "/team/your-name.jpg" (portrait 4:5, at least 640×800)
   credentials?: string[]; // e.g. ["ACCA", "CA"]
 };
 
@@ -83,7 +83,10 @@ export const about = {
   // 6. Our team — add real people here and the section appears automatically.
   // Example:
   // { name: "Your Name", role: "Founder & Tax Partner", bio: "Two or three sentences about experience.", photo: "/images/team/your-name.jpg", credentials: ["ACCA"] },
-  team: [] as TeamMember[],
+  team: [
+    { name: "Aanchal", role: "Tax Consultant", photo: "/team/aanchal.jpg" },
+    { name: "Pragati", role: "Tax Consultant", photo: "/team/pragati.jpg" },
+  ] as TeamMember[],
 
   // 7. Questions about working with us
   faq: [

@@ -217,30 +217,35 @@ export function AboutPage({
                 <Section id="team" eyebrow="Our team" heading="The people behind your filings">
                   <div className="grid sm:grid-cols-2 gap-5">
                     {about.team.map((m) => (
-                      <div key={m.name} className="rounded-xl border border-border p-5">
-                        <div className="flex items-center gap-4 mb-3">
-                          {m.photo ? (
-                            <img src={m.photo} alt={m.name} className="w-16 h-16 rounded-full object-cover border border-border" />
-                          ) : (
-                            <div className="w-16 h-16 rounded-full bg-primary text-primary-foreground flex items-center justify-center text-lg font-bold">
-                              {m.name.split(" ").map((p) => p[0]).slice(0, 2).join("")}
-                            </div>
-                          )}
-                          <div>
-                            <h3 className="font-semibold text-foreground">{m.name}</h3>
-                            <p className="text-sm text-muted-foreground">{m.role}</p>
+                      <div key={m.name} className="rounded-xl border border-border overflow-hidden bg-card">
+                        {m.photo ? (
+                          <div className="aspect-[4/5] bg-[#F8F5EE]">
+                            <img
+                              src={m.photo}
+                              alt={`${m.name}, ${m.role} at Marifah Tax Advisory`}
+                              loading="lazy"
+                              className="w-full h-full object-cover object-top"
+                            />
                           </div>
-                        </div>
-                        {m.credentials && m.credentials.length > 0 && (
-                          <div className="flex flex-wrap gap-1.5 mb-3">
-                            {m.credentials.map((c) => (
-                              <span key={c} className="text-[11px] font-semibold text-gold bg-gold/10 border border-gold/25 px-2 py-0.5 rounded-full">
-                                {c}
-                              </span>
-                            ))}
+                        ) : (
+                          <div className="aspect-[4/5] bg-primary text-primary-foreground flex items-center justify-center text-3xl font-bold">
+                            {m.name.split(" ").map((p) => p[0]).slice(0, 2).join("")}
                           </div>
                         )}
-                        <p className="text-sm leading-6 text-muted-foreground">{m.bio}</p>
+                        <div className="p-5">
+                          <h3 className="font-semibold text-foreground text-lg">{m.name}</h3>
+                          <p className="text-sm font-medium text-gold">{m.role}</p>
+                          {m.credentials && m.credentials.length > 0 && (
+                            <div className="flex flex-wrap gap-1.5 mt-3">
+                              {m.credentials.map((c) => (
+                                <span key={c} className="text-[11px] font-semibold text-gold bg-gold/10 border border-gold/25 px-2 py-0.5 rounded-full">
+                                  {c}
+                                </span>
+                              ))}
+                            </div>
+                          )}
+                          {m.bio && <p className="text-sm leading-6 text-muted-foreground mt-3">{m.bio}</p>}
+                        </div>
                       </div>
                     ))}
                   </div>
