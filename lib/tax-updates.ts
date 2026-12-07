@@ -7,7 +7,7 @@
 
 import { slugify } from "./blog-data";
 
-export const LAST_REVIEWED = "2026-11-30";
+export const LAST_REVIEWED = "2026-12-07";
 
 export type UpdateCategory = "vat" | "ct" | "excise" | "customs" | "einv" | "procedures";
 
@@ -155,6 +155,17 @@ export const UPDATES: TaxUpdate[] = [
     sources: [{ label: "FTA – VAT legislation (Directive 2026-06)", url: FTA_VAT }],
   },
   {
+    id: "customs-eata-carnet", date: "2026-11-09", category: "customs", kind: "Customs Notice",
+    title: "Digital ATA Carnets accepted at the border (Dubai Customs Notice No. 20 of 2026)",
+    short: "UAE starts accepting digital ATA Carnets for temporary imports",
+    summary: "From 9 November 2026, businesses can use a digital ATA Carnet (eATA Carnet) instead of a paper one to bring goods into the UAE temporarily, such as exhibition stands, commercial samples and professional equipment. At the border you show a QR code or the digital carnet number. Digital carnets work only with countries that have joined the ICC's digital system, so paper carnets are still needed elsewhere. They are issued through Dubai Chambers. The usual carnet rules, including the deadline to re-export the goods, do not change.",
+    whoIsAffected: "Businesses that temporarily import goods for exhibitions, demos or projects",
+    sources: [
+      { label: "Deloitte – Dubai Customs Notice No. 20/2026", url: "https://www.deloitte.com/middle-east/en/services/tax/perspectives/dubai-customs-notice-no-20-2026-digitalization-of-ata-carnets.html" },
+      { label: "Khaleej Times (WAM)", url: "https://www.khaleejtimes.com/uae-rolls-out-eata-carnet-system" },
+    ],
+  },
+  {
     id: "cd-173-2026", date: "2026-10-30", category: "einv", kind: "Cabinet Decision",
     title: "New e-invoicing penalties: Cabinet Decision No. 173 of 2026 replaces No. 106 of 2025",
     short: "New e-invoicing penalties under Cabinet Decision No. 173 of 2026",
@@ -212,6 +223,16 @@ export const UPDATES: TaxUpdate[] = [
     summary: "From 1 January 2026, businesses no longer need to issue a self-invoice for imports of Concerned Goods under the reverse charge. Supporting documents are still needed to recover the input tax.",
     whoIsAffected: "Importers of Concerned Goods (such as gold and electronics)",
     sources: [{ label: "FTA – VAT legislation", url: FTA_VAT }],
+  },
+  {
+    id: "md-133-2026", date: "2026-08-25", effective: "2025-01-01", category: "ct", kind: "Ministerial Decision",
+    title: "Who must file the Pillar Two Information Return: Ministerial Decision No. 133 of 2026",
+    summary: "This decision lists which members of large multinational groups must file a Pillar Two Information Return with the FTA under the Top-up Tax rules (Cabinet Decision No. 142 of 2024). It covers UAE constituent entities (except investment entities), UAE joint ventures and their subsidiaries, and certain reverse hybrid entities set up under UAE law. A designated local entity can file for the group. A local filing is not needed if the parent or a designated filing entity files in a country that has a qualifying exchange agreement with the UAE. It applies to financial years starting on or after 1 January 2025. It does not create a new tax.",
+    whoIsAffected: "Members of multinational groups with revenue of EUR 750 million or more",
+    sources: [
+      { label: "Ministry of Finance announcement", url: "https://mof.gov.ae/en/news/ministry-of-finance-issues-ministerial-decision-on-requirements-for-filing-pillar-two-information-return/" },
+      { label: "Gulf News", url: "https://gulfnews.com/business/corporate-tax/uae-sets-new-tax-reporting-rules-for-multinational-companies-1.500652772" },
+    ],
   },
   {
     id: "fta-13-2026", date: "2026-08-20", effective: "2026-10-01", category: "vat", kind: "FTA Decision",
