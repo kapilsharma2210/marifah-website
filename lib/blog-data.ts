@@ -10,6 +10,135 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW INPUT VAT ON EMPLOYEE EXPENSES (2026-12-07) ─────────────────────
+  {
+    title: "Input VAT on Employee Expenses in the UAE: FTA Decision No. 17 of 2026",
+    seoTitle: "Input VAT on Employee Expenses UAE: FTA Decision 17/2026",
+    seoDescription: "From 1 October 2026, UAE employers can recover VAT on staff benefits under a contract or policy only in six cases: transport, food, housing, phones, parking.",
+    slug: "input-vat-employee-expenses-uae-fta-decision-17-2026",
+    excerpt: "Can your company claim back VAT on staff transport, accommodation, phones or parking? Since 1 October 2026, benefits given under a contract or HR policy qualify only in the six cases set by FTA Decision No. 17 of 2026, each with strict conditions. Here is what changed and what to do.",
+    category: "VAT",
+    readTime: "9 min read",
+    updated: "2026-12-07",
+    cover: {
+      src: "/office-workspace.jpg",
+      alt: "Small office with a desk, phone and printer where staff expense claims are processed",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "Yes, a VAT-registered business in the UAE can still recover input VAT on some employee expenses, but the rules became much stricter on 1 October 2026. Cabinet Decision No. 149 of 2026 changed Article 53(1)(c) of the VAT Executive Regulation, which deals with goods and services an employer gives to its staff free of charge. Before, a clause in the employment contract or a written company policy was usually enough. Now, a benefit given under a contract or documented policy only qualifies if it fits one of the cases and conditions set by the Federal Tax Authority (FTA).\n\nThe FTA set those cases in FTA Decision No. 17 of 2026 on the cases and conditions for recovering input tax on employee expenses. It covers six types of expense: work-related transport, food and drinks in remote locations, work-related accommodation, temporary accommodation for new joiners, mobile phones and internet, and business parking. Each one has its own conditions. A separate route remains for goods and services that labour law requires you to provide.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Main rule: Article 53(1)(c) of the VAT Executive Regulation (Cabinet Decision No. 52 of 2017), as amended by Cabinet Decision No. 149 of 2026",
+          "In force: 1 October 2026",
+          "FTA Decision No. 17 of 2026: issued 9 September 2026, published 28 September 2026, applies from 1 October 2026",
+          "Route 1, labour law: VAT can be recovered where providing the goods or services is mandatory under UAE or free zone labour law",
+          "Accommodation under route 1: only if it is mandatory under decisions or directives of the Ministry of Human Resources and Emiratisation (MOHRE)",
+          "Route 2, contract or policy: only in the cases and conditions set by the FTA",
+          "The six FTA cases: transport, food and drinks, work accommodation, new joiner housing (up to 30 days), phones and internet, parking",
+          "What you recover: only the VAT included in the cost, not the cost itself",
+        ],
+      },
+      {
+        type: "text",
+        heading: "What Changed on 1 October 2026",
+        body: "Under the VAT rules, input VAT on goods and services an employer provides to staff for free is a restricted area, and recovery depends on fitting one of the exceptions in Article 53(1)(c). Cabinet Decision No. 149 of 2026 rewrote two of those exceptions.\n\nThe first is the labour law exception. VAT is recoverable where providing the goods or services is mandatory under the labour legislation that applies in the UAE or in any free zone, including financial free zones. There is one carve-out: accommodation an employer provides to its staff does not count under this route unless it is mandatory under decisions or directives issued by MOHRE.\n\nThe second is the contract or policy exception. Under the new wording, a contractual obligation or documented policy now supports recovery only in the cases and under the conditions the FTA sets. In other words, writing a benefit into an employment contract or HR manual no longer makes the VAT recoverable by itself.\n\nThe same Cabinet Decision also changed other parts of the VAT Executive Regulation, including the input tax apportionment rules, which apply from the first tax year starting after 1 October 2027.",
+      },
+      {
+        type: "numbered",
+        heading: "The Six Cases in FTA Decision No. 17 of 2026",
+        items: [
+          { title: "Employee transport", body: "VAT on transport you provide is recoverable where it is used only for travel between home and the workplace, to client premises, or for other trips directly related to the employee's duties. It must not give the employee a personal benefit, and staff must not have the option of a cash allowance or other payment instead." },
+          { title: "Food and drinks", body: "Only where employees live in remote or isolated areas with no suitable food preparation facilities at their accommodation or workplace, and no nearby restaurants or shops where they could easily get meals. The food must be linked to the period of work or residence the job requires, and there must be no cash alternative. Ordinary daily meals in a normal office setting are not covered." },
+          { title: "Work-related accommodation", body: "The housing must be provided because the work requires it, for example because the job means living near the workplace, a project site or client premises. It must not be part of the employee's regular pay or benefits package, and there must be no option to take a cash housing allowance. It must be for the employee, not family members or other personal use, unless the job requires the employee to live permanently near the workplace so that it becomes their usual home. The accommodation must be in line with the job and basic living needs, without recreational or personal extras." },
+          { title: "Temporary accommodation for new employees", body: "VAT on temporary housing for newly hired staff is recoverable for up to 30 days. The accommodation must be suitable for the job and the employee's basic living needs." },
+          { title: "Mobile phones and internet", body: "This covers phones, calls, data packages and home internet through a router, where they are needed for the job, including remote work and work calls outside office hours. Use must be mainly for business. Limited, occasional personal use is allowed. You need a written internal policy on permitted use and the consequences of misuse, reasonable monitoring, and records that support the claim." },
+          { title: "Parking fees", body: "Recoverable where the company pays the parking only for business purposes and it relates directly to the employee's duties, such as visits and meetings outside the office. You need a written policy on when parking is reimbursed and how claims are approved, and receipts showing the date and time, the amount charged and the VAT paid." },
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/vat-employee-expenses/employee-expenses-vat-six-cases.png",
+        alt: "Infographic of the six cases where UAE employers can recover input VAT on employee expenses under FTA Decision No. 17 of 2026: transport, food and drinks, work accommodation, new joiner housing, phones and internet, and parking",
+        caption: "The six cases in FTA Decision No. 17 of 2026, in force from 1 October 2026.",
+      },
+      {
+        type: "text",
+        heading: "Conditions That Run Through All Six Cases",
+        body: "A few themes repeat across the decision. The benefit must be given free of charge under a contract or documented policy, and you must be able to show a direct link to your business and its operational needs. For transport, food and accommodation, offering staff a cash allowance as an alternative breaks the condition. Personal benefit must be minimal. And for phones and parking in particular, the FTA expects written policies, monitoring and proper records.\n\nMeeting one of the six cases does not switch off the normal VAT rules. You still need a valid tax invoice or other required document, the expense must relate to making taxable supplies, and the supplier checks in FTA Decision No. 13 of 2026 still apply. If your business also makes exempt supplies, the usual apportionment rules decide how much of the VAT you can recover. Our guide to supplier verification before claiming input VAT explains those checks.",
+      },
+      {
+        type: "checklist",
+        heading: "Worked Examples",
+        items: [
+          "Staff bus from accommodation to site: monthly cost AED 21,000 including AED 1,000 VAT. If the bus runs only between home and work and no cash allowance is offered, the AED 1,000 VAT can be claimed",
+          "Same bus, but staff may choose AED 500 a month in cash instead: the no-cash-alternative condition is not met, so the VAT should not be claimed under this case",
+          "New hire in a serviced apartment for 30 nights at AED 420 a night including AED 20 VAT: VAT of AED 600 (30 x AED 20) falls within the new joiner case",
+          "Same hire stays 40 nights: the decision covers up to 30 days and does not say how to treat a longer stay, so the VAT on the extra 10 nights (AED 200) needs careful review",
+          "Sales manager's mobile plan of AED 315 a month including AED 15 VAT: recoverable if the phone is needed for the job, use is mainly business, and you have a written policy, monitoring and records",
+          "Lunch for office staff in central Dubai with restaurants nearby: not covered by the food and drinks case",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "What to Do Now",
+        items: [
+          { title: "List every staff benefit you pay for", body: "Go through your payroll, HR policies and expense ledger. Note each free benefit: buses, taxis, hotel stays, rented flats, meals, phones, internet, parking and anything else." },
+          { title: "Sort each benefit into a route", body: "Is it mandatory under labour law? Does it fit one of the six FTA cases? Or is it outside both? Benefits outside both routes generally do not give a right to recover the VAT under the contract or policy exception." },
+          { title: "Remove cash alternatives where you want to recover VAT", body: "For transport, food and accommodation, letting staff choose cash instead defeats the claim. Decide which benefits you will provide in kind only." },
+          { title: "Write or update your policies", body: "Put a phone and internet use policy and a parking reimbursement policy in writing, with approval steps and monitoring. Document why work accommodation or remote-site meals are operationally necessary." },
+          { title: "Keep the evidence", body: "Hold tax invoices, parking receipts with date, time and VAT, approvals, and records showing business use. Keep them for the period the VAT law requires." },
+          { title: "Check VAT returns from October 2026", body: "Review input VAT claimed on staff costs in returns covering periods from 1 October 2026. If you over-claimed in a return already filed, a voluntary disclosure may be needed. Our voluntary disclosure guide explains when." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Relying on the employment contract alone: since 1 October 2026 a contract clause or HR policy is not enough on its own",
+          "Claiming VAT on transport, food or housing while offering staff a cash allowance as an option",
+          "Claiming VAT on ordinary office lunches, team meals or snacks under the food and drinks case",
+          "Treating new joiner hotel stays of more than 30 days as fully covered",
+          "Claiming VAT on accommodation through the labour law route when MOHRE does not require it",
+          "Claiming phone and parking VAT with no written policy, monitoring or receipts",
+          "Claiming the full cost instead of only the VAT included in it",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "Can a company claim VAT on employee benefits in the UAE?", body: "Yes, in limited cases. Input VAT is recoverable where the benefit is mandatory under UAE or free zone labour law, or where it is given under a contract or documented policy and fits one of the six cases in FTA Decision No. 17 of 2026." },
+          { title: "What is FTA Decision No. 17 of 2026?", body: "It is the FTA decision that sets the cases and conditions for recovering input tax on employee expenses given under a contract or documented policy. It was issued on 9 September 2026, published on 28 September 2026 and applies from 1 October 2026." },
+          { title: "Can I recover VAT on staff accommodation?", body: "Under the labour law route, only if accommodation is mandatory under MOHRE decisions or directives. Under the contract or policy route, only if it meets the work-related accommodation conditions or is temporary housing for a new employee for up to 30 days." },
+          { title: "Is VAT on employee transport recoverable?", body: "Yes, if the transport is used only for home-to-work travel, trips to client premises or other duty-related travel, gives no personal benefit, and staff cannot take a cash allowance instead." },
+          { title: "Can I claim input VAT on staff meals or food?", body: "Only in the remote location case: employees must live somewhere isolated without suitable food facilities or nearby food outlets, the food must be linked to the work or residence the job requires, and there must be no cash option." },
+          { title: "Can I recover VAT on employees' mobile phones and home internet?", body: "Yes, if they are needed for the job, use is mainly for business with only limited personal use, and you have a written use policy, reasonable monitoring and supporting records." },
+          { title: "Is VAT on parking fees recoverable?", body: "Yes, when the company pays parking only for business purposes linked to the employee's duties, has a written reimbursement and approval policy, and keeps receipts showing the date, time, amount and VAT." },
+          { title: "When did the new rules start?", body: "On 1 October 2026, the date Cabinet Decision No. 149 of 2026 and FTA Decision No. 17 of 2026 took effect." },
+          { title: "Is a contract clause or HR policy still enough?", body: "No. A contractual obligation or documented policy now supports recovery only where the benefit also fits one of the FTA's cases and meets its conditions." },
+          { title: "What about staff benefits that are not in the six cases?", body: "Unless the benefit is mandatory under labour law, the contract or policy exception does not cover it, so the VAT is generally not recoverable. Take advice before claiming VAT on any benefit outside the listed cases." },
+          { title: "Does this apply to free zone companies?", body: "Yes. The rules apply to VAT-registered businesses, and the labour law route expressly refers to labour legislation in the UAE or any free zone, including financial free zones." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects Cabinet Decision No. 149 of 2026 and FTA Decision No. 17 of 2026 as they stood on 7 December 2026. The English texts of UAE legislation are unofficial translations, and the Arabic text prevails. Some points, such as stays longer than 30 days or how apportionment interacts with these cases, are not spelled out in the decision, so check your position against the current FTA publications or take advice before you file. This is general information rather than advice on your own situation.",
+      },
+      {
+        type: "cta",
+        heading: "Not Sure Which Staff Costs Still Qualify?",
+        body: "Marifah Tax Advisory's experienced tax professionals can review your employee benefits against the new rules, help you draft phone, parking and accommodation policies, check the input VAT in your VAT returns and prepare a voluntary disclosure if one is needed. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW IS THERE PERSONAL INCOME TAX IN THE UAE? (2026-12-06) ─────────
   {
     title: "UAE Personal Income Tax: Salary, Rent & Investments",
