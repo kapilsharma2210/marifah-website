@@ -10,6 +10,129 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW CT RETURN DEADLINE 31 DECEMBER 2026 CHECKLIST (2026-12-08) ──────
+  {
+    title: "Corporate Tax Return Deadline 31 December 2026: March Year-End Checklist",
+    seoTitle: "Corporate Tax Deadline 31 Dec 2026: March Year-End Checklist",
+    seoDescription: "Year ending 31 March 2026? File your UAE Corporate Tax return and pay by 31 December 2026. Checklist, audit rules, payment steps, penalties and FAQs.",
+    slug: "corporate-tax-return-deadline-31-december-2026-checklist",
+    excerpt: "If your financial year ended on 31 March 2026, your UAE Corporate Tax return and payment are due by Thursday 31 December 2026. Here is a plain checklist of what to prepare, who needs audited accounts, how to pay on EmaraTax and what a late return costs.",
+    category: "Corporate Tax",
+    readTime: "9 min read",
+    updated: "2026-12-08",
+    cover: {
+      src: "/document-review.jpg",
+      alt: "Financial statements and documents being reviewed before filing a UAE Corporate Tax return",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "If your company's financial year ended on 31 March 2026, your Corporate Tax return for that year must be filed with the Federal Tax Authority (FTA) by 31 December 2026, and any Corporate Tax due must be paid by the same date. That date is a Thursday. The rule comes from the Corporate Tax Law, which gives every taxable person nine months from the end of its tax period to file the return (Article 53) and to pay the tax (Article 48).\n\nThe return is due even if you made a loss, owe no tax, or are electing Small Business Relief. If you file late, a penalty of AED 500 applies for the first month or part of a month, even if you are only one day late. This checklist is for companies with a 31 March year-end, but the same steps work for any year-end. You only need to change the dates.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Who: taxable persons whose tax period ended on 31 March 2026",
+          "Return deadline: 31 December 2026 (Article 53, Federal Decree-Law No. 47 of 2022)",
+          "Payment deadline: 31 December 2026, the same date (Article 48)",
+          "Where to file: the EmaraTax portal, online only",
+          "Return needed if no tax is due: yes, including loss-making companies and Small Business Relief claims",
+          "Tax rates: 0% on taxable income up to AED 375,000 and 9% above it (Cabinet Decision No. 116 of 2022)",
+          "Audited accounts: required if revenue exceeds AED 50 million, or if you are a Qualifying Free Zone Person (Ministerial Decision No. 84 of 2025)",
+          "Late return penalty: AED 500 a month for the first 12 months, then AED 1,000 a month (Cabinet Decision No. 75 of 2023, as amended)",
+          "Late payment penalty: 14% a year on the unpaid tax, charged monthly",
+          "Record keeping: 7 years after the end of the tax period (Article 56)",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Who Must File by 31 December 2026?",
+        body: "Your Corporate Tax period normally follows your financial year. So if your accounts run from 1 April 2025 to 31 March 2026, that is the tax period, and the nine-month window ends on 31 December 2026. This applies to mainland companies, free zone companies (including Qualifying Free Zone Persons whose income is taxed at 0%), branches and other taxable persons with that year-end. It also applies to a newly formed company whose first tax period ended on 31 March 2026.\n\nFor a Tax Group, the parent company files one return for the whole group. Exempt persons that had to register for Corporate Tax do not file a normal return, but the FTA requires them to submit an annual declaration within nine months of the end of their financial year.\n\nThe law lets the FTA set a different date. There is no automatic extension, so do not plan around one unless the FTA itself has published it.",
+      },
+      {
+        type: "image",
+        src: "/blog/ct-deadline-31-dec-2026/ct-return-deadline-31-december-2026.png",
+        alt: "Infographic of the UAE Corporate Tax return deadline of 31 December 2026 for financial years ending 31 March 2026, showing the filing checklist, audited financial statement rules, payment methods and late filing penalties",
+        caption: "Corporate Tax return and payment deadline for a 31 March 2026 year-end, with the key rules.",
+      },
+      {
+        type: "numbered",
+        heading: "Corporate Tax Return Checklist: What to Prepare",
+        items: [
+          { title: "Close your books for the year", body: "Finish bookkeeping for 1 April 2025 to 31 March 2026: bank reconciliations, sales and purchase ledgers, accruals and the trial balance. The Corporate Tax return starts from the accounting profit or loss in your financial statements, so they need to be final first." },
+          { title: "Prepare financial statements, audited if required", body: "The FTA's tax return guide says financial statements must be submitted with the return. They must be audited if your revenue for the period exceeded AED 50 million or you are a Qualifying Free Zone Person. Tax Groups prepare audited special purpose financial statements. Ministerial Decision No. 84 of 2025 sets these rules for tax periods starting on or after 1 January 2025, which includes a year starting 1 April 2025. If an audit is needed, book your auditor now." },
+          { title: "Check your EmaraTax registration details", body: "The return form shows different sections depending on your registration details, such as your tax period, free zone status and Tax Group membership. Fix any wrong details before you start the return." },
+          { title: "Work out the tax adjustments", body: "Go from accounting profit to taxable income. Common adjustments include: only 50% of client entertainment costs is deductible (Article 32); fines, penalties and recoverable input VAT are not deductible (Article 33); net interest expense may be limited to 30% of EBITDA (Article 30); and exempt income such as qualifying dividends is taken out. Our guide to Corporate Tax losses explains the 75% limit on using brought-forward losses." },
+          { title: "Decide on elections and reliefs", body: "If your revenue for this period and every earlier period was AED 3 million or less, you may elect Small Business Relief in the return. It is available for tax periods ending on or before 31 December 2029 (Ministerial Decision No. 131 of 2026), but not to Qualifying Free Zone Persons or members of large multinational groups. Free zone companies must confirm their qualifying status and split qualifying and non-qualifying income." },
+          { title: "List related party and connected person transactions", body: "According to the FTA's tax return guide, a transfer pricing disclosure form is needed when transactions with related parties exceed AED 40 million in total for the period. Payments or benefits to a connected person, such as an owner or director, are reported when they exceed AED 500,000. Our transfer pricing guide for SMEs explains who counts as a related party." },
+          { title: "File the return on EmaraTax", body: "Log in, open the Corporate Tax return for the period ending 31 March 2026, complete the sections, attach the financial statements and submit. Filing early gives you time to fix mistakes: an incorrect return corrected before the deadline attracts no penalty." },
+          { title: "Pay the tax before 31 December 2026", body: "Pay through EmaraTax by bank transfer using your GIBAN with the payment reference number, or by card. The FTA warns that bank transfers can take time to arrive, so do not leave payment to the last day." },
+          { title: "Keep your records for seven years", body: "Keep the financial statements, ledgers, invoices, contracts and working papers that support the return for seven years after the end of the tax period (Article 56). The FTA uses them to check your revenue, taxable income and any relief you claim." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Worked Examples",
+        items: [
+          "Mainland trading company, taxable income AED 615,000: 0% on the first AED 375,000 and 9% on the remaining AED 240,000 gives Corporate Tax of AED 21,600, payable by 31 December 2026",
+          "Consultancy electing Small Business Relief: revenue of AED 2.4 million in this and every earlier period, so no tax to pay, but the return must still be filed by 31 December 2026",
+          "Company that files on 20 January 2027: one month or part of a month late, so the late filing penalty is AED 500",
+          "Company that files on 10 March 2027: the penalty is charged on 1 January, 1 February and 1 March, so it is AED 1,500",
+          "Company that owes AED 60,000 and pays on 10 March 2027: the late payment penalty is 14% a year, about AED 700 for each month or part of a month, so roughly AED 2,100 for three months, on top of any late filing penalty",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Corporate Tax Late Filing and Late Payment Penalties",
+        body: "Corporate Tax penalties are set by Cabinet Decision No. 75 of 2023, as amended by Cabinet Decision No. 10 of 2024. They were not changed by the VAT and Excise penalty reform of April 2026.\n\nA late return costs AED 500 for each month or part of a month for the first 12 months, then AED 1,000 for each month or part of a month after that. The penalty starts the day after the deadline, so for this deadline it starts on 1 January 2027. Late payment adds a separate penalty of 14% a year on the unpaid tax, which works out at about 1.17% for each month or part of a month. The two penalties can apply at the same time. Not keeping the required records can cost AED 10,000, or AED 20,000 for a repeat within 24 months. Our UAE tax penalties guide and penalty calculator show the full list.\n\nIf you find an error after the deadline that changes the tax, you correct it with a voluntary disclosure. A disclosure made before any FTA audit notice costs 1% of the tax difference for each month or part of a month since the return was due.",
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Not filing because no tax is due: a loss or a Small Business Relief claim still needs a return",
+          "Mixing up dates: 31 December 2026 is for years ending 31 March 2026, not calendar-year companies",
+          "Starting the audit too late when revenue is over AED 50 million or the company is a Qualifying Free Zone Person",
+          "Paying by bank transfer on the last day without the payment reference number, so the money is late or not allocated",
+          "Claiming 100% of client entertainment or deducting fines and penalties",
+          "Claiming Small Business Relief after revenue went over AED 3 million in an earlier period",
+          "Missing the related party or connected person disclosures",
+          "Waiting for an extension that the FTA has not announced",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "What is the Corporate Tax return deadline in the UAE?", body: "Nine months from the end of your tax period, for both filing the return and paying the tax. For a year ending 31 March 2026 that is 31 December 2026. For a calendar year 2025 it was 30 September 2026." },
+          { title: "Is the 31 December 2026 deadline only for March year-end companies?", body: "Yes. It is the deadline for tax periods ending on 31 March 2026. Other year-ends have their own date, nine months after the period ends. For example, a year ending 30 June 2026 is due by 31 March 2027." },
+          { title: "Do I need to file a Corporate Tax return if I made a loss or no profit?", body: "Yes. Every taxable person must file a return for each tax period. Filing a loss year also records the tax loss so it can be carried forward." },
+          { title: "Do I still file if I claim Small Business Relief?", body: "Yes. The FTA has confirmed that businesses eligible for Small Business Relief must still file their return within nine months of the end of the tax period. You elect the relief inside the return." },
+          { title: "Do I need audited financial statements for Corporate Tax?", body: "Only in some cases. Under Ministerial Decision No. 84 of 2025, audited statements are required where revenue for the period exceeds AED 50 million or where the company is a Qualifying Free Zone Person. Tax Groups need audited special purpose financial statements. Other companies still submit financial statements with the return, but Corporate Tax rules do not require them to be audited. Your free zone authority or other rules may still ask for an audit." },
+          { title: "Can I get an extension for my Corporate Tax return?", body: "There is no automatic extension. The Corporate Tax Law allows the FTA to set a different date, so only rely on an extension if the FTA has announced it." },
+          { title: "What is the penalty for filing a Corporate Tax return late?", body: "AED 500 for each month or part of a month for the first 12 months, then AED 1,000 a month. Filing one day late still costs AED 500. Late payment adds 14% a year on the unpaid tax, charged monthly." },
+          { title: "How do I pay Corporate Tax in the UAE?", body: "Through EmaraTax, either by bank transfer to your GIBAN with the payment reference number or by card. Payment is due by the same date as the return." },
+          { title: "Can I file the return now and pay later?", body: "Filing and paying are separate steps and do not have to happen at the same moment, but both must be completed by 31 December 2026 to avoid penalties." },
+          { title: "Do free zone companies have to file by 31 December 2026?", body: "Yes, if their tax period ended on 31 March 2026. A Qualifying Free Zone Person must file a return even when all its income is taxed at 0%, and it needs audited financial statements." },
+          { title: "What if I find a mistake after I file?", body: "If you correct an incorrect return before the deadline, no penalty applies for the error. After the deadline, an error that changes the tax is corrected with a voluntary disclosure, which carries a penalty of 1% of the tax difference a month." },
+          { title: "How long must I keep records for Corporate Tax?", body: "Seven years after the end of the tax period. For the year ending 31 March 2026, that means until at least 31 March 2033." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the Corporate Tax Law and the related decisions and FTA guidance as they stood on 8 December 2026. The English texts of UAE legislation are unofficial translations, and the Arabic text prevails. The FTA can change dates or forms, so check EmaraTax and the FTA website before you file. This is general information rather than advice on your own situation.",
+      },
+      {
+        type: "cta",
+        heading: "Need Your Return Filed Before 31 December?",
+        body: "Marifah Tax Advisory's experienced tax professionals can prepare your financial statements, work out the tax adjustments, check Small Business Relief or free zone status, and prepare and file your Corporate Tax return on EmaraTax before the deadline. See our Corporate Tax return filing and accounting and bookkeeping services, or contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW INPUT VAT ON EMPLOYEE EXPENSES (2026-12-07) ─────────────────────
   {
     title: "Input VAT on Employee Expenses in the UAE: FTA Decision No. 17 of 2026",
