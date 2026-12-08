@@ -514,21 +514,6 @@ function Footer({ onNav }: { onNav: (p: PageKey | null) => void }) {
   );
 }
 
-function FloatingWhatsApp() {
-  return (
-    <a
-      href={`https://wa.me/${content.whatsapp}?text=Hello%20Marifah%20Tax%20Advisory%2C%20I%20need%20assistance%20with%20UAE%20tax%20services.`}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="fixed bottom-6 right-6 z-50 flex items-center gap-2 bg-primary text-primary-foreground pl-4 pr-5 py-3 rounded-full shadow-lg hover:bg-primary/90 hover:scale-105 transition-all duration-300 group"
-      aria-label="Chat on WhatsApp"
-    >
-      <MessageCircle className="w-5 h-5" />
-      <span className="text-sm font-medium">WhatsApp Us</span>
-    </a>
-  );
-}
-
 // ─── INNER PAGE LAYOUT ───────────────────────────────────────────
 
 function InnerPage({ pageKey, onBack, onNav, onConsultancy, onBlog, onService }: {
@@ -908,7 +893,6 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
       <Footer onNav={go} />
       {/* Hidden on phones so it doesn't cover the checkout form */}
       <div className="hidden md:block">
-        <FloatingWhatsApp />
       </div>
       <ConsultancyForm open={consultancyOpen} onOpenChange={setConsultancyOpen} />
     </div>
@@ -1071,7 +1055,6 @@ export function SiteApp({
           whatsapp={content.whatsapp}
         />
         <Footer onNav={navigate} />
-        <FloatingWhatsApp />
         <ConsultancyForm open={consultancyOpen} onOpenChange={setConsultancyOpen} />
       </div>
     );
@@ -1083,7 +1066,6 @@ export function SiteApp({
       <>
         <InnerPage pageKey={activePage} onBack={goBack} onNav={navigate} onConsultancy={() => setConsultancyOpen(true)} onBlog={openBlog} onService={openService} />
         <Footer onNav={navigate} />
-        <FloatingWhatsApp />
         <ConsultancyForm open={consultancyOpen} onOpenChange={setConsultancyOpen} />
       </>
     );
@@ -1115,7 +1097,6 @@ export function SiteApp({
           whatsapp={content.whatsapp}
         />
         <Footer onNav={navigate} />
-        <FloatingWhatsApp />
         <ConsultancyForm open={consultancyOpen} onOpenChange={setConsultancyOpen} />
       </div>
     );
@@ -1137,7 +1118,6 @@ export function SiteApp({
           whatsapp={content.whatsapp}
         />
         <Footer onNav={navigate} />
-        <FloatingWhatsApp />
         <ConsultancyForm open={consultancyOpen} onOpenChange={setConsultancyOpen} />
       </div>
     );
@@ -1806,7 +1786,6 @@ export function SiteApp({
       </section>
 
       <Footer onNav={navigate} />
-      <FloatingWhatsApp />
       <ConsultancyForm open={consultancyOpen} onOpenChange={setConsultancyOpen} />
     </div>
   );

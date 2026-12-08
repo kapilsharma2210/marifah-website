@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { Geist, Geist_Mono } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import { ConsultationPrompt } from '@/components/consultation-prompt'
+import { FloatingWhatsApp } from '@/components/floating-whatsapp'
 import './globals.css'
 import { siteConfig } from '@/lib/site-config'
 
@@ -145,6 +146,7 @@ export default function RootLayout({
       <body className="font-sans antialiased">
         {children}
         <ConsultationPrompt />
+        <FloatingWhatsApp />
         <Analytics />
       </body>
     </html>
