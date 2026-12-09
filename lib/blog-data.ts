@@ -12,11 +12,11 @@ export function slugify(text: string): string {
 export const blogs = [
   // ── NEW AUDITED FINANCIAL STATEMENTS FOR CORPORATE TAX (2026-12-09) ─────
   {
-    title: "Do I Need Audited Financial Statements for UAE Corporate Tax? (2026)",
-    seoTitle: "Audited Financial Statements for UAE Corporate Tax (2026)",
-    seoDescription: "Audit is needed if revenue is over AED 50m, for every Qualifying Free Zone Person and for Tax Groups (MD 84 of 2025). Examples, rules and FAQs.",
+    title: "Audited Financial Statements for Corporate Tax in the UAE",
+    seoTitle: "Audited Financial Statements UAE: Corporate Tax Audit Rules",
+    seoDescription: "Is audit mandatory in the UAE for Corporate Tax? Only if revenue is over AED 50m, for Qualifying Free Zone Persons and Tax Groups. Rules, examples, FAQs.",
     slug: "audited-financial-statements-corporate-tax-uae",
-    excerpt: "Audited financial statements for UAE Corporate Tax are only required in three cases: revenue over AED 50 million, Qualifying Free Zone Persons of any size, and Tax Groups. Who needs an audit under Ministerial Decision No. 84 of 2025, with examples and FAQs.",
+    excerpt: "Is audit mandatory in the UAE? For Corporate Tax, audited financial statements are only required in three cases: revenue over AED 50 million, Qualifying Free Zone Persons of any size, and Tax Groups. Rules, examples and FAQs.",
     category: "Corporate Tax",
     readTime: "9 min read",
     updated: "2026-12-09",
@@ -48,18 +48,18 @@ export const blogs = [
       },
       {
         type: "text",
-        heading: "Who Needs an Audit for Corporate Tax in the UAE?",
-        body: "The Corporate Tax Law itself does not require every company to be audited. Article 54 says the FTA can ask any taxable person for the financial statements used to work out its taxable income, and it lets the Minister of Finance name the categories of taxable persons that must prepare and keep audited statements. The Minister did this first in Ministerial Decision No. 82 of 2023, and then replaced it with Ministerial Decision No. 84 of 2025, issued on 25 March 2025.\n\nUnder Decision No. 84 of 2025, a taxable person that is not a Tax Group must prepare and keep audited financial statements if its revenue in the tax period is more than AED 50 million. Every Qualifying Free Zone Person must do the same, even if its revenue is small. The Corporate Tax Law defines revenue as the gross amount of income earned during the tax period, so the test looks at your total income, not your profit.\n\nThe threshold is checked each tax period. A company with revenue of AED 48 million this year and AED 53 million next year needs an audit only for the second year. Revenue of exactly AED 50 million does not trigger the audit, because the rule says more than AED 50 million.",
+        heading: "Audit Requirements in the UAE: Who Needs an Audit for Corporate Tax?",
+        body: "The Corporate Tax Law itself does not require every company to be audited. Article 54 says the FTA can ask any taxable person for the financial statements used to work out its taxable income, and it lets the Minister of Finance name the categories of taxable persons that must prepare and keep audited statements. The Minister did this first in Ministerial Decision No. 82 of 2023, and then replaced it with Ministerial Decision No. 84 of 2025, issued on 25 March 2025.\n\nUnder Decision No. 84 of 2025, a taxable person that is not a Tax Group must prepare and keep audited financial statements if its revenue in the tax period is more than AED 50 million. Every Qualifying Free Zone Person must do the same, even if its revenue is small. The Corporate Tax Law defines revenue as the gross amount of income earned during the tax period, so the test looks at your total income, not your profit. These are federal rules, so they apply in the same way to companies in Dubai, Abu Dhabi and every other emirate, on the mainland and in free zones.\n\nThe threshold is checked each tax period. A company with revenue of AED 48 million this year and AED 53 million next year needs an audit only for the second year. Revenue of exactly AED 50 million does not trigger the audit, because the rule says more than AED 50 million.",
       },
       {
         type: "image",
         src: "/blog/audited-financial-statements-ct/audited-financial-statements-corporate-tax-uae.png",
-        alt: "Infographic showing who needs audited financial statements for UAE Corporate Tax: revenue over AED 50 million, Qualifying Free Zone Persons, Tax Groups, and everyone else who prepares financial statements without a Corporate Tax audit",
+        alt: "Infographic on audit requirements in the UAE, showing who needs audited financial statements for Corporate Tax: revenue over AED 50 million, Qualifying Free Zone Persons, Tax Groups, and everyone else who prepares financial statements without a Corporate Tax audit",
         caption: "Who needs audited financial statements for UAE Corporate Tax under Ministerial Decision No. 84 of 2025.",
       },
       {
         type: "text",
-        heading: "Audit Requirement for Free Zone Companies",
+        heading: "Audit Requirement for Free Zone Companies (QFZP)",
         body: "If your free zone company wants the 0% Corporate Tax rate on its qualifying income as a Qualifying Free Zone Person, it must have audited financial statements. There is no revenue threshold for this. A small free zone trading company with revenue of AED 900,000 is in the same position as a large one. Qualifying Free Zone Persons also cannot use Small Business Relief, so the size of the business does not change the answer.\n\nFree zone companies that distribute goods in or from a Designated Zone have one more step. Under FTA Decision No. 6 of 2026, for tax periods starting on or after 1 January 2026, they need an agreed-upon procedures report from an independent UAE-licensed auditor. The report checks that customers are resellers and that imported goods came in through a Designated Zone. It is due 30 days after the Corporate Tax return deadline for the period. If you are not sure whether your company counts as a Qualifying Free Zone Person, our Free Zone Corporate Tax guide explains the conditions. Many free zone authorities also ask for audited accounts at licence renewal, as our IFZA financial report guide shows.",
       },
       {
@@ -74,7 +74,7 @@ export const blogs = [
       },
       {
         type: "text",
-        heading: "If You Do Not Need an Audit: What You Still Need",
+        heading: "No Audit Needed? Financial Statements You Still Need",
         body: "Not needing an audit does not mean you can file from bank statements. The Corporate Tax Law works out taxable income from financial statements prepared under accepted accounting standards (Article 20). Under Ministerial Decision No. 114 of 2023, businesses use IFRS, and those with revenue of AED 50 million or less may use IFRS for SMEs instead. Businesses with revenue below AED 3 million may prepare their statements on a cash basis.\n\nThe FTA's tax return guidance makes the financial statements a required attachment to the Corporate Tax return for companies and Tax Groups. If the statements are audited, the return also asks for the auditor's details and the audit opinion. You must keep the statements and the records behind them for seven years after the end of the tax period (Article 56). Good bookkeeping through the year makes the year-end statements quicker and cheaper to prepare.",
       },
       {
@@ -129,6 +129,10 @@ export const blogs = [
           { title: "Which accounting standard should I use?", body: "IFRS. Businesses with revenue of AED 50 million or less may use IFRS for SMEs, and businesses with revenue below AED 3 million may use the cash basis (Ministerial Decision No. 114 of 2023)." },
           { title: "When did Ministerial Decision No. 84 of 2025 start to apply?", body: "It applies to tax periods starting on or after 1 January 2025. For tax periods that started earlier, Ministerial Decision No. 82 of 2023 still applies." },
           { title: "Does a non-resident company count its worldwide revenue?", body: "No. For the AED 50 million test, a non-resident counts only revenue earned through its UAE permanent establishment or UAE nexus." },
+          { title: "Do mainland companies in Dubai need audited accounts for Corporate Tax?", body: "Only if their revenue in the tax period is more than AED 50 million or they are in a Tax Group. A mainland LLC below that level does not need a Corporate Tax audit, but company law or your bank may still ask for audited accounts, so check those separately." },
+          { title: "Do the audit rules differ between Dubai, Abu Dhabi and other emirates?", body: "No. Corporate Tax is a federal tax, so Ministerial Decision No. 84 of 2025 applies in the same way across the UAE. Local licensing or free zone rules on audits can differ." },
+          { title: "What is the deadline for audited financial statements for Corporate Tax?", body: "Corporate Tax rules do not set a separate audit deadline. Because the financial statements are attached to the return, the audit has to be finished before you file, and the return is due within nine months after the end of the tax period." },
+          { title: "Is an external audit the same as an FTA tax audit?", body: "No. An external audit is an independent auditor's opinion on your financial statements. An FTA tax audit is the FTA itself examining your records and returns under the Tax Procedures Law. Having audited accounts does not stop the FTA from carrying out a tax audit." },
           { title: "How long must I keep audited financial statements and records?", body: "Seven years after the end of the tax period they relate to (Article 56 of the Corporate Tax Law)." },
         ],
       },
