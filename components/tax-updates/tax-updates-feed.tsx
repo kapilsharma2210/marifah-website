@@ -50,7 +50,7 @@ export function UpcomingDeadlines({ today }: { today: string }) {
             <p className="text-xs text-muted-foreground leading-relaxed mt-2 flex-grow">{u.summary}</p>
             <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs">
               {u.related ? (
-                <a href={u.related.href} className="font-semibold text-primary hover:underline inline-flex items-center gap-1">{u.related.label} <ArrowRight className="w-3 h-3" /></a>
+                <a href={u.related.href} {...(u.related.href.startsWith("/blog/") ? { target: "_blank", rel: "noopener" } : {})} className="font-semibold text-primary hover:underline inline-flex items-center gap-1">{u.related.label} <ArrowRight className="w-3 h-3" /></a>
               ) : (
                 <a href={u.sources[0].url} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary inline-flex items-center gap-1"><ExternalLink className="w-3 h-3" />{u.sources[0].label}</a>
               )}
@@ -167,7 +167,7 @@ export function TaxUpdatesFeed({ today }: { today: string }) {
                             </a>
                           ))}
                           {u.related && (
-                            <a href={u.related.href} className="inline-flex items-center gap-1.5 font-semibold text-primary hover:underline">
+                            <a href={u.related.href} {...(u.related.href.startsWith("/blog/") ? { target: "_blank", rel: "noopener" } : {})} className="inline-flex items-center gap-1.5 font-semibold text-primary hover:underline">
                               {u.related.label} <ArrowRight className="w-3.5 h-3.5" />
                             </a>
                           )}

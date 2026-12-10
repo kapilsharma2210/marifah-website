@@ -1562,14 +1562,9 @@ export function SiteApp({
             <motion.div key={i} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.1 }}>
               <a
                 href={`/blog/${blogSlug(b)}`}
+                target="_blank"
+                rel="noopener"
                 className="block h-full"
-                onClick={(e) => {
-                  if (isModifiedClick(e)) return;
-                  e.preventDefault();
-                  setScrollPosition(window.scrollY);
-                  setSelectedBlog(b);
-                  window.history.pushState({ type: "blog", title: b.title }, "", `/blog/${blogSlug(b)}`);
-                }}
               >
               <Card className="rounded-2xl bg-card border border-border hover:border-primary transition-all group h-full cursor-pointer overflow-hidden p-0">
                 <div className="relative overflow-hidden shrink-0 -mt-px">

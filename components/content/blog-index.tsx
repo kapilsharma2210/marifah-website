@@ -27,15 +27,13 @@ export function categoryIcon(category?: string) {
 export const isModifiedClick = (e: React.MouseEvent) =>
   e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey;
 
-// Every article card is a real link to its own /blog/<slug> page, so "Open in new tab",
-// Ctrl/Cmd-click and middle-click all work. A plain click opens it in place without a reload.
-export const linkProps = (b: BlogPost, onBlog: (b: BlogPost) => void) => ({
+// Every article card is a real link to its own /blog/<slug> page and opens in a new tab,
+// so readers keep the page they came from (Kapil's request, 10 Dec 2026).
+// onBlog is kept in the signature so callers don't change.
+export const linkProps = (b: BlogPost, _onBlog?: (b: BlogPost) => void) => ({
   href: `/blog/${blogSlug(b)}`,
-  onClick: (e: React.MouseEvent) => {
-    if (isModifiedClick(e)) return;
-    e.preventDefault();
-    onBlog(b);
-  },
+  target: "_blank",
+  rel: "noopener",
 });
 
 /** Article card used on the blog page and in "Related articles". */
