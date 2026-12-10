@@ -9,8 +9,8 @@
 // Vercel Web Analytics (already on the site) sets no cookies, so it runs without the banner.
 
 export const analyticsConfig = {
-  GA4_ID: process.env.NEXT_PUBLIC_GA4_ID ?? "",
-  CLARITY_ID: process.env.NEXT_PUBLIC_CLARITY_ID ?? "",
+  GA4_ID: process.env.NEXT_PUBLIC_GA4_ID ?? "G-Q54HLQ92QY",
+  CLARITY_ID: process.env.NEXT_PUBLIC_CLARITY_ID ?? "zqv31txptq",
 };
 
 export const hasOptionalAnalytics = Boolean(analyticsConfig.GA4_ID || analyticsConfig.CLARITY_ID);
