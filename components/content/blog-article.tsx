@@ -178,9 +178,9 @@ export function BlogArticle({
             ))}
           </article>
 
-          <aside className="hidden lg:flex lg:flex-col gap-6 sticky top-28 max-h-[calc(100vh-8rem)] overflow-y-auto">
+          <aside className="hidden lg:block sticky top-28 space-y-6">
             {toc.length > 0 && (
-              <div className={`rounded-2xl border border-border bg-card p-5 flex flex-col shrink ${toc.length > 8 ? "min-h-[45vh]" : "min-h-0"}`}>
+              <div className="rounded-2xl border border-border bg-card p-5 flex flex-col max-h-[calc(100vh-8rem)]">
                 <p className="text-xs font-bold tracking-widest uppercase text-gold mb-3 shrink-0">On this page</p>
                 <div ref={tocScrollRef} className="relative min-h-0 overflow-y-auto overscroll-contain -mr-2 pr-2">
                   {tocList}
