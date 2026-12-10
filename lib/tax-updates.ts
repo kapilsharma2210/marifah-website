@@ -7,7 +7,7 @@
 
 import { slugify } from "./blog-data";
 
-export const LAST_REVIEWED = "2026-11-30";
+export const LAST_REVIEWED = "2026-12-10";
 
 export type UpdateCategory = "vat" | "ct" | "excise" | "customs" | "einv" | "procedures";
 
@@ -92,6 +92,18 @@ export const UPDATES: TaxUpdate[] = [
 
   // ── Published changes ──
   {
+    id: "md-256-2026", date: "2026-12-09", effective: "2027-01-01", category: "vat", kind: "Ministerial Decision",
+    title: "Cash payments and input VAT: Ministerial Decision No. 256 of 2026",
+    short: "Input VAT limited on cash purchases over AED 100,000 from 2027",
+    summary: "From 1 January 2027, you cannot recover input VAT on a purchase paid (or meant to be paid) in cash if that purchase is over AED 100,000, or if your cash-paid purchases go over AED 1 million in any 12 months in a row. Cash means banknotes, coins and any payment that cannot be traced through a licensed bank or financial institution. Splitting a purchase, invoice or payment to stay under the limits is not allowed, and you must show the FTA how you paid if asked. Cash is not banned; the rule only affects VAT recovery. It applies to supplies made on or after 1 January 2027.",
+    whoIsAffected: "VAT-registered businesses that pay suppliers in cash",
+    sources: [
+      { label: "Ministry of Finance – legislation (Ministerial Decision No. 256 of 2026)", url: "https://mof.gov.ae/en/financial-legislation/" },
+      { label: "WAM", url: "https://www.wam.ae/en/article/c3nydub-ministry-finance-issues-decision-setting-out" },
+      { label: "Gulf News", url: "https://gulfnews.com/business/tax-news/uae-sets-dh100000-cash-payment-limit-for-vat-recovery-for-businesses-1.500777234" },
+    ],
+  },
+  {
     id: "ctp013", date: "2026-11-27", category: "ct", kind: "Public Clarification",
     title: "Moving tax losses between group companies: the 75% ownership test (CTP013)",
     short: "FTA explains the 75% ownership test for transferring tax losses",
@@ -112,6 +124,18 @@ export const UPDATES: TaxUpdate[] = [
       { label: "FTA – Corporate Tax guides and clarifications", url: "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.guides.references.aspx" },
       { label: "FTA – CTP014 (PDF)", url: "https://tax.gov.ae//Datafolder/Files/Pdf/2026/Guide/CTP014.pdf" },
     ],
+  },
+  {
+    id: "einv-guidelines-v2-1", date: "2026-11-25", category: "einv", kind: "Announcement",
+    title: "E-invoicing Guidelines updated to version 2.1",
+    short: "Ministry of Finance updates e-invoicing guidelines (v2.1)",
+    summary: "The Ministry of Finance has published version 2.1 of the Electronic Invoicing Guidelines. Main changes: invoices made up only of exempt or out-of-scope supplies now use code 480 (and their credit notes code 81); buyer identification rules are clearer, and foreign buyers can use their home-country registration number; a foreign buyer alone no longer makes a sale an export; new guidance on retention credit notes; and every reverse-charge invoice line must carry a product code (GTIN). The go-live date of 1 January 2027 for large businesses is unchanged. Ask your service provider to confirm their system follows v2.1.",
+    whoIsAffected: "Businesses preparing for e-invoicing, and their service providers",
+    sources: [
+      { label: "Alvarez & Marsal tax alert", url: "https://www.alvarezandmarsal.com/thought-leadership/middle-east-tax-alert-uae-e-invoicing-guidelines-v2-1-the-changes-that-matter-for-business" },
+      { label: "Comarch summary", url: "https://www.comarch.com/trade-and-services/data-management/legal-regulation-changes/united-arab-emirates-updates-e-invoicing-guidelines-ahead-of-2027-mandate/" },
+    ],
+    related: EINV_GUIDE,
   },
   {
     id: "fta-directive-2026-07", date: "2026-11-19", category: "vat", kind: "FTA Directive",
