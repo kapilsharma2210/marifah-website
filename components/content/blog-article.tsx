@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { ArrowRight, ChevronDown, ChevronRight, Clock, MessageCircle } from "lucide-react";
 import { AddToCartButton } from "@/components/cart/add-to-cart-button";
 import { BlogCard } from "./blog-index";
@@ -61,12 +61,27 @@ export function BlogArticle({
   };
   const isCorporateTax = (blog.category || "").toLowerCase().includes("corporate");
 
+  // The sidebar "On this page" list scrolls on its own when it is taller than the screen.
+  // Keep the highlighted section visible in it as the reader scrolls the article.
+  const tocScrollRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const box = tocScrollRef.current;
+    const item = box?.querySelector<HTMLElement>(`[data-toc-id="${active}"]`);
+    if (!box || !item) return;
+    const top = item.offsetTop;
+    const bottom = top + item.offsetHeight;
+    if (top < box.scrollTop + 8 || bottom > box.scrollTop + box.clientHeight - 8) {
+      box.scrollTo({ top: Math.max(0, top - box.clientHeight / 3), behavior: "smooth" });
+    }
+  }, [active]);
+
   const tocList = (
     <ul className="space-y-1">
       {toc.map((t) => (
         <li key={t.id}>
           <a
             href={`#${t.id}`}
+            data-toc-id={t.id}
             onClick={(e) => {
               e.preventDefault();
               document.getElementById(t.id)?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -163,14 +178,16 @@ export function BlogArticle({
             ))}
           </article>
 
-          <aside className="hidden lg:block sticky top-28 space-y-6">
+          <aside className="hidden lg:flex lg:flex-col gap-6 sticky top-28 max-h-[calc(100vh-8rem)] overflow-y-auto">
             {toc.length > 0 && (
-              <div className="rounded-2xl border border-border bg-card p-5">
-                <p className="text-xs font-bold tracking-widest uppercase text-gold mb-3">On this page</p>
-                {tocList}
+              <div className={`rounded-2xl border border-border bg-card p-5 flex flex-col shrink ${toc.length > 8 ? "min-h-[45vh]" : "min-h-0"}`}>
+                <p className="text-xs font-bold tracking-widest uppercase text-gold mb-3 shrink-0">On this page</p>
+                <div ref={tocScrollRef} className="relative min-h-0 overflow-y-auto overscroll-contain -mr-2 pr-2">
+                  {tocList}
+                </div>
               </div>
             )}
-            <div className="dark rounded-2xl bg-background border border-primary/20 p-6">
+            <div className="dark rounded-2xl bg-background border border-primary/20 p-6 shrink-0">
               <p className="text-xs font-bold tracking-widest uppercase text-gold mb-2">Need expert help?</p>
               <p className="text-foreground font-semibold mb-2">Talk to a UAE tax advisor</p>
               <p className="text-sm text-muted-foreground leading-relaxed mb-5">Book a free 30-minute consultation — no obligation.</p>
@@ -193,7 +210,7 @@ export function BlogArticle({
               </div>
             </div>
             {isCorporateTax && (
-              <div className="rounded-2xl border-2 border-primary bg-card p-6">
+              <div className="rounded-2xl border-2 border-primary bg-card p-6 shrink-0">
                 <p className="text-xs font-bold tracking-widest uppercase text-gold mb-2">Register online</p>
                 <p className="text-foreground font-semibold mb-1">Corporate Tax Registration</p>
                 <p className="text-sm text-muted-foreground mb-4">AED 499 · pay by card in minutes</p>

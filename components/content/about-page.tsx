@@ -252,7 +252,7 @@ export function AboutPage({
           </div>
 
           {/* Sidebar */}
-          <aside className="lg:sticky lg:top-28 space-y-6">
+          <aside className="lg:sticky lg:top-28 space-y-6 lg:max-h-[calc(100vh-8rem)] lg:overflow-y-auto lg:overscroll-contain">
             <div className="hidden lg:block rounded-2xl border border-border bg-card p-5 shadow-sm">
               <p className="text-xs font-bold tracking-widest uppercase text-gold mb-3">On this page</p>
               <ul className="space-y-1">

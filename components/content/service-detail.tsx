@@ -113,7 +113,7 @@ export function ServiceDetail({
           </div>
 
           {/* Pricing sidebar */}
-          <aside className="lg:sticky lg:top-28 space-y-6">
+          <aside className="lg:sticky lg:top-28 space-y-6 lg:max-h-[calc(100vh-8rem)] lg:overflow-y-auto lg:overscroll-contain">
             {svc.pricing && (
               <div className="rounded-2xl border border-border bg-card shadow-sm overflow-hidden">
                 <div className="px-6 pt-6 pb-4">
