@@ -4,7 +4,7 @@
 // The choice is kept in the visitor's own browser. "Cookie settings" in the footer reopens this banner.
 
 import { useEffect, useState } from "react";
-import { analyticsConfig, hasOptionalAnalytics, CONSENT_KEY, OPEN_COOKIE_SETTINGS } from "@/lib/analytics-config";
+import { analyticsConfig, hasOptionalAnalytics, CONSENT_KEY, OPEN_COOKIE_SETTINGS, COOKIE_CHOICE_MADE } from "@/lib/analytics-config";
 
 type Choice = "accepted" | "declined";
 
@@ -104,6 +104,7 @@ export function CookieConsent() {
     saveChoice("accepted");
     setCurrent("accepted");
     setOpen(false);
+    window.dispatchEvent(new Event(COOKIE_CHOICE_MADE));
     loadAnalytics();
   };
 
@@ -112,6 +113,7 @@ export function CookieConsent() {
     saveChoice("declined");
     setCurrent("declined");
     setOpen(false);
+    window.dispatchEvent(new Event(COOKIE_CHOICE_MADE));
     if (wasAccepted) {
       if (analyticsConfig.GA4_ID) window[`ga-disable-${analyticsConfig.GA4_ID}`] = true;
       try { window.clarity?.("consent", false); } catch { /* ignore */ }
@@ -123,6 +125,7 @@ export function CookieConsent() {
   return (
     <div
       role="dialog"
+      data-cookie-banner=""
       aria-live="polite"
       aria-label="Your privacy choices"
       className="fixed inset-x-3 bottom-3 sm:inset-x-auto sm:left-5 sm:bottom-5 sm:max-w-md z-[60] rounded-2xl border border-primary/20 bg-card text-foreground shadow-2xl p-5"

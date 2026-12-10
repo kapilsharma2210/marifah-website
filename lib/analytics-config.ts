@@ -18,3 +18,5 @@ export const hasOptionalAnalytics = Boolean(analyticsConfig.GA4_ID || analyticsC
 // Bump the version if the cookie notice changes in a way that needs visitors to choose again.
 export const CONSENT_KEY = "marifah-cookie-consent-v1";
 export const OPEN_COOKIE_SETTINGS = "marifah:open-cookie-settings";
+// Fired when a visitor clicks Accept or Decline, so other pop-ups can wait for the cookie banner.
+export const COOKIE_CHOICE_MADE = "marifah:cookie-choice-made";

@@ -6,14 +6,17 @@
 //      heads for the browser's tab bar / close button. Phones have no such signal.
 // Every new visit (new tab, or coming back later) starts again. It never appears once the
 // visitor has sent an enquiry, and never on the cart or checkout pages.
+// It also waits while the cookie banner is on screen, and for a few seconds after the visitor answers it.
 
 import { useEffect, useRef, useState } from 'react';
 import { ConsultancyForm } from '@/components/consultancy-form';
 import { hasFlag, remember } from '@/lib/contact';
+import { COOKIE_CHOICE_MADE } from '@/lib/analytics-config';
 
 const WELCOME_DELAY_DESKTOP_MS = 8000; // computers
 const WELCOME_DELAY_MOBILE_MS = 15000; // phones and tablets
 const EXIT_MIN_TIME_ON_SITE_MS = 4000; // ignore accidental mouse moves right after arriving
+const AFTER_COOKIE_CHOICE_MS = 5000; // breathing room after the visitor answers the cookie banner
 const SKIP_PATHS = [/^\/cart/, /^\/checkout/];
 
 const EXIT_TEXT = {
@@ -31,8 +34,13 @@ export function ConsultationPrompt() {
 
   useEffect(() => {
     const arrived = Date.now();
+    let cookieChoiceAt = 0;
+    const onCookieChoice = () => { cookieChoiceAt = Date.now(); };
+    window.addEventListener(COOKIE_CHOICE_MADE, onCookieChoice);
     const blocked = () =>
       openRef.current ||
+      !!document.querySelector('[data-cookie-banner]') || // cookie banner still waiting for an answer
+      Date.now() - cookieChoiceAt < AFTER_COOKIE_CHOICE_MS ||
       hasFlag('enquiry_sent') ||
       SKIP_PATHS.some((p) => p.test(window.location.pathname)) ||
       !!document.querySelector('[role="dialog"][data-state="open"]'); // another pop-up is already open
@@ -69,6 +77,7 @@ export function ConsultationPrompt() {
       window.clearTimeout(timer);
       window.clearInterval(poll);
       document.removeEventListener('mouseout', onMouseOut);
+      window.removeEventListener(COOKIE_CHOICE_MADE, onCookieChoice);
     };
   }, []);
 
