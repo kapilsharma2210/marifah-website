@@ -10,6 +10,137 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW TAX GROUPS IN THE UAE: VAT AND CORPORATE TAX (2026-12-10) ───────
+  {
+    title: "Tax Groups in the UAE: VAT Group vs Corporate Tax Group",
+    seoTitle: "Tax Group UAE: VAT Group and Corporate Tax Group Rules",
+    seoDescription: "A VAT group needs 50% control; a Corporate Tax group needs 95% ownership. Conditions, how to apply, pros and cons, examples and FAQs for UAE groups.",
+    slug: "tax-groups-uae-vat-corporate-tax",
+    excerpt: "Tax groups in the UAE work differently for VAT and Corporate Tax. A VAT group is based on 50% control, while a Corporate Tax group needs 95% ownership and audited group accounts. Here are the conditions, deadlines, worked examples and when grouping makes sense.",
+    category: "Corporate Tax",
+    readTime: "9 min read",
+    updated: "2026-12-10",
+    cover: {
+      src: "/team-discussion.jpg",
+      alt: "Finance team discussing whether to form a VAT group or Corporate Tax group in the UAE",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "The UAE has two separate kinds of tax group. A VAT Tax Group lets related companies register for VAT as one person: one member (the representative member) accounts for VAT for all of them, and supplies between members may be ignored. A Corporate Tax Group lets a UAE parent company and its 95%-owned UAE subsidiaries be treated as one taxable person that files one Corporate Tax return.\n\nThe two are not linked. The ownership tests differ (broadly 50% control for VAT, 95% ownership for Corporate Tax), and you can be in one without the other. Grouping can save tax and paperwork, but every member becomes liable for the group's tax.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "VAT group legal basis: Article 14 of the VAT Decree-Law; Articles 9 to 15 of the VAT Executive Regulation",
+          "VAT group control test: 50% or more of voting or market value interest, or control by other means",
+          "VAT group members: related legal persons with a place of establishment or fixed establishment in the UAE",
+          "VAT group start date: first day of the tax period after the FTA receives the application, or a date the FTA sets",
+          "Corporate Tax group legal basis: Articles 40 to 42 of the Corporate Tax Law; Ministerial Decision No. 301 of 2024",
+          "Corporate Tax group ownership test: at least 95% of share capital, voting rights, and profits and net assets",
+          "Cannot join a Corporate Tax group: Exempt Persons and Qualifying Free Zone Persons",
+          "Corporate Tax group application deadline: before the end of the tax period in which the group should start",
+          "Liability: every member is liable for the group's tax, for VAT and for Corporate Tax",
+          "Corporate Tax group accounts: audited special purpose aggregated financial statements, at any revenue",
+        ],
+      },
+      {
+        type: "text",
+        heading: "VAT Group in the UAE: Who Can Join",
+        body: "Under Article 14 of the VAT Decree-Law, two or more persons conducting business can register as a Tax Group if each has a place of establishment or fixed establishment in the UAE, they are related parties, and one or more of them control the others. Article 9 of the VAT Executive Regulation treats two legal persons as related where the same person or persons hold 50% or more of the voting interests or market value interest in each, or control each by any other means.\n\nOnly legal persons can be members, so an individual or a sole establishment cannot join in its own right. The FTA's Tax Group registration page adds that each member must make taxable supplies or import Concerned Goods or Services, and that the members' combined taxable supplies and imports must exceed the mandatory registration threshold of AED 375,000.\n\nThe FTA can refuse a group that it believes would allow tax evasion or significantly reduce tax revenue. It can also register related businesses as a Tax Group on its own initiative, after looking at links such as common management, shared staff or common owners (Article 14(4) of the Decree-Law and Article 10 of the Executive Regulation).",
+      },
+      {
+        type: "text",
+        heading: "How a VAT Tax Group Works",
+        body: "Once registered, every member's business is treated as carried on by the representative member, and supplies between members may be disregarded. Supplies to outside customers, imports, output tax and input tax are all treated as the representative member's (Executive Regulation, Article 12), which files the VAT return for the group.\n\nThe price is shared liability. Every member remains personally and jointly liable for the tax payable by the representative member (Article 12(2)). If one member under-declares VAT, the FTA can collect it from any member.\n\nFor e-invoicing, the FTA says the Tax Group number cannot be used, and each member must comply using its own number. Ministerial Decision No. 197 of 2026 treats business transactions between members of the same Tax Group as excluded from e-invoicing for 24 months from 1 January 2027.",
+      },
+      {
+        type: "text",
+        heading: "Corporate Tax Group in the UAE: The 95% Test",
+        body: "Article 40 of the Corporate Tax Law lets a resident parent company form a Tax Group with resident subsidiaries if all these conditions are met. Both are juridical persons, so an individual cannot be the parent. The parent owns at least 95% of the subsidiary's share capital, holds at least 95% of its voting rights, and is entitled to at least 95% of its profits and net assets, directly or through other subsidiaries. Neither is an Exempt Person or a Qualifying Free Zone Person. Both have the same financial year and use the same accounting standards.\n\nMinisterial Decision No. 301 of 2024, which applies to tax periods starting on or after 1 January 2025, adds that the conditions must be met throughout the tax period and that members must not be treated as tax resident in another country under a tax treaty. If a condition stops being met, the group must tell the FTA within 20 business days.\n\nA Qualifying Free Zone Person, which enjoys the 0% rate on qualifying income, cannot join. A free zone company that is not a Qualifying Free Zone Person is not excluded on that ground. Our Free Zone Corporate Tax UAE guide explains the qualifying status.",
+      },
+      {
+        type: "image",
+        src: "/blog/tax-groups-uae/tax-groups-uae-vat-corporate-tax.png",
+        alt: "Infographic comparing a VAT group and a Corporate Tax group in the UAE: 50% control versus 95% ownership, who can join, when the group starts, liability and audited aggregated financial statements",
+        caption: "VAT Tax Group vs Corporate Tax Group in the UAE: the main differences (law as of 10 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "How a Corporate Tax Group Works",
+        body: "The group is one taxable person, represented by the parent, which files one return and pays the group's tax within the normal nine-month deadline. The parent combines the results of every member and removes transactions between members (Article 42), so one member's loss reduces another member's profit in the same year.\n\nEvery member is jointly and severally liable for the group's Corporate Tax for the periods it was a member, unless the FTA approves limiting this to one or more members (Article 40). A subsidiary's losses from before it joined can only be used against the group income that comes from that subsidiary, and a new member cannot use losses the group built up before it joined.\n\nFor tax periods starting on or after 1 January 2025, every Corporate Tax Group must prepare audited special purpose aggregated financial statements and submit them with the return. Members do not need their own audited statements for Corporate Tax, as our guide Audited Financial Statements for Corporate Tax in the UAE explains. The FTA updated its Tax Groups guide (CTGTGR1) on 11 November 2026.",
+      },
+      {
+        type: "text",
+        heading: "Tax Group Registration: When Each Group Starts",
+        body: "For VAT, the representative member applies through its EmaraTax account. There is no fee, and the FTA aims to decide within 20 business days. Registration normally takes effect from the first day of the tax period after the one in which the FTA received the application, unless the FTA sets another date. Adding or removing VAT group members follows the same timing (Articles 10 and 11 of the Executive Regulation).\n\nFor Corporate Tax, the parent and each subsidiary apply to the FTA. The application to form or join must be made before the end of the tax period in which the group should start, and the group then applies from the beginning of that tax period (Ministerial Decision No. 301 of 2024, Article 5, and Article 41 of the Corporate Tax Law). A group with a calendar financial year that wants to be taxed as a group for 2026 must apply by 31 December 2026. A newly incorporated subsidiary can join an existing group from its date of incorporation.",
+      },
+      {
+        type: "checklist",
+        heading: "Worked Examples: Does Grouping Save Corporate Tax?",
+        items: [
+          "Example 1: Parent A has taxable income of AED 2,000,000; 100%-owned subsidiary B has a tax loss of AED 500,000 in the same year",
+          "Example 1, filing separately: A pays (2,000,000 − 375,000) × 9% = AED 146,250; B pays nothing and carries its loss forward",
+          "Example 1, as a Tax Group: (1,500,000 − 375,000) × 9% = AED 101,250, which is AED 45,000 less this year",
+          "Example 2: A has taxable income of AED 1,000,000; B has taxable income of AED 300,000",
+          "Example 2, filing separately: A pays (1,000,000 − 375,000) × 9% = AED 56,250; B pays nothing (within the 0% band)",
+          "Example 2, as a Tax Group: (1,300,000 − 375,000) × 9% = AED 83,250, which is AED 27,000 more",
+          "Assumptions: no other adjustments, no Small Business Relief and no loss transfer under Article 38",
+        ],
+      },
+      {
+        type: "text",
+        heading: "What the Examples Show",
+        body: "The 0% rate covers the first AED 375,000 of taxable income of each taxable person. A Corporate Tax Group is one taxable person, so it gets one 0% band, not one per company. Grouping helps most when one company's losses can be used against another's profits in the same year, and it can cost more when several small companies are each profitable.\n\nGrouping is not the only way to use a sister company's losses: Article 38 allows loss transfers between resident companies with at least 75% common ownership, within limits, as our guide UAE Corporate Tax Losses: Carry Forward and Transfer Rules explains.\n\nFor VAT, the gain is usually cash flow and less paperwork: if subsidiary B charges parent A AED 100,000 a month in management fees, B normally adds AED 5,000 VAT. If A recovers all its input tax, that VAT is not a final cost, just paperwork. If A makes exempt supplies and cannot recover it all, part becomes a real cost that grouping may remove, though recovery is then looked at for the group as a whole.",
+      },
+      {
+        type: "numbered",
+        heading: "When a Tax Group Makes Sense",
+        items: [
+          { title: "Profits and losses sit in different companies", body: "A Corporate Tax Group sets them off in the same year." },
+          { title: "There are many internal charges", body: "Management fees and recharges are eliminated for Corporate Tax and may be disregarded for VAT, which cuts invoicing work between members." },
+          { title: "When it may not make sense", body: "When the companies are small and each profitable, a member is (or wants to be) a Qualifying Free Zone Person, you do not want each company exposed to the others' tax debts, or the audit of aggregated financial statements costs more than the saving." },
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "How to Form a Tax Group: Step by Step",
+        items: [
+          { title: "Map your ownership", body: "List every company and its direct and indirect shareholders. Check the 50% test for VAT and the three 95% tests for Corporate Tax." },
+          { title: "Check the exclusions", body: "For Corporate Tax, confirm no member is an Exempt Person or Qualifying Free Zone Person, and all share the same financial year and accounting standards." },
+          { title: "Prepare the documents", body: "For a VAT group, the FTA asks for each member's trade licence, signatory IDs, proof of authority, a 12-month turnover declaration, a signed group structure chart and a no-objection letter from each member, in PDF." },
+          { title: "Apply on time", body: "Apply for a VAT group through the representative member's EmaraTax account, and for a Corporate Tax Group before the end of the tax period it should cover." },
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "What is a tax group in the UAE?", body: "A set of related companies treated as one person for a tax. For VAT, the group registers through a representative member. For Corporate Tax, a parent and its 95%-owned resident subsidiaries file one return as one taxable person." },
+          { title: "What is the difference between a VAT group and a Corporate Tax group?", body: "A VAT group is based on related parties with 50% or more control and a UAE establishment. A Corporate Tax Group needs a resident parent with at least 95% of each subsidiary's capital, votes, and profits and net assets, and excludes Exempt Persons and Qualifying Free Zone Persons. You apply for each separately." },
+          { title: "Is VAT grouping mandatory in the UAE?", body: "No, businesses normally choose to apply, but the FTA can register closely linked related businesses as a Tax Group itself." },
+          { title: "When does a VAT group registration take effect?", body: "From the first day of the tax period after the FTA receives the application, or another date the FTA decides." },
+          { title: "Can a free zone company join a tax group?", body: "For Corporate Tax, not if it is a Qualifying Free Zone Person; other free zone companies are not excluded on that ground. For VAT, each member needs a place of establishment or fixed establishment in the UAE and must meet the related-party test." },
+          { title: "What is the deadline to form a Corporate Tax group?", body: "Before the end of the tax period in which you want the group to start. For a 2026 calendar year, that is 31 December 2026." },
+          { title: "Does a Corporate Tax group need audited financial statements?", body: "Yes. For tax periods starting on or after 1 January 2025, it needs audited special purpose aggregated financial statements at any revenue level. Members do not need their own audited statements for Corporate Tax." },
+          { title: "What happens when a company leaves a VAT group?", body: "It receives a new Tax Registration Number or its old one is reactivated, and it is treated as a registrant from the time it leaves." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the VAT Decree-Law and its Executive Regulation (as amended up to Cabinet Decision No. 149 of 2026), the Corporate Tax Law, Ministerial Decision No. 301 of 2024 and FTA guidance as they stood on 10 December 2026. The English texts of UAE legislation are unofficial translations, and the Arabic text prevails. Whether grouping suits you depends on your full ownership structure and numbers. This is general information, not advice on your own situation.",
+      },
+      {
+        type: "cta",
+        heading: "Thinking About a Tax Group?",
+        body: "Marifah Tax Advisory's experienced tax professionals can map your group structure, model the VAT and Corporate Tax effect of grouping, prepare the VAT group application on EmaraTax, and coordinate the aggregated financial statements and Corporate Tax return. See our VAT consultancy, Corporate Tax registration and Corporate Tax return filing services, or contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW AUDITED FINANCIAL STATEMENTS FOR CORPORATE TAX (2026-12-09) ─────
   {
     title: "Audited Financial Statements for Corporate Tax in the UAE",
