@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { Geist, Geist_Mono } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import { ConsultationPrompt } from '@/components/consultation-prompt'
+import { CookieConsent } from '@/components/cookie-consent'
 import './globals.css'
 import { siteConfig } from '@/lib/site-config'
 
@@ -146,6 +147,7 @@ export default function RootLayout({
         {children}
         <ConsultationPrompt />
         <Analytics />
+        <CookieConsent />
       </body>
     </html>
   )

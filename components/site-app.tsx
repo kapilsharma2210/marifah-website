@@ -25,6 +25,7 @@ import { AboutPage } from "@/components/content/about-page";
 import { sitePages } from "@/lib/site-pages";
 import { about } from "@/lib/about-data";
 import { TeamSlider } from "@/components/content/team-slider";
+import { CookieSettingsLink } from "@/components/cookie-consent";
 import { siteConfig } from "@/lib/site-config";
 import { blogs, blogSlug, findBlog } from "@/lib/blog-data";
 import { slugify } from "@/lib/blog-data";
@@ -509,6 +510,10 @@ function Footer({ onNav }: { onNav: (p: PageKey | null) => void }) {
 
       <div className="border-t border-primary/10 py-5 px-6 flex flex-col md:flex-row justify-between items-center gap-2 max-w-7xl mx-auto">
         <p className="text-xs text-muted-foreground">© {new Date().getFullYear()} Marifah Tax Advisory. All Rights Reserved.</p>
+        <div className="flex items-center gap-4 text-xs text-muted-foreground">
+          <a href="/cookie-policy" className="hover:text-primary transition-colors">Cookie Policy</a>
+          <CookieSettingsLink className="hover:text-primary transition-colors" />
+        </div>
       </div>
     </footer >
   );
