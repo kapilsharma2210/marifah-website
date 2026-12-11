@@ -28,19 +28,19 @@ export const blogs = [
       {
         type: "text",
         heading: "The Short Answer",
-        body: "From 1 January 2027, a VAT-registered business in the UAE cannot recover input VAT on a purchase paid, or meant to be paid, in cash if the value of that supply is more than AED 100,000. There is also a second limit: the total value of supplies you pay for in cash must not go over AED 1 million in any 12 consecutive months.\n\nThe rule comes from Ministerial Decision No. 256 of 2026, which the Ministry of Finance announced on 9 December 2026. It sets the threshold and controls for a new clause added to the VAT Executive Regulation by Cabinet Decision No. 149 of 2026. Cash is not banned. You can still pay in cash, but on a large cash purchase the VAT becomes a cost to your business instead of something you claim back in your VAT return.",
+        body: "From 1 January 2027, a VAT-registered business in the UAE cannot recover input VAT on a purchase paid, or meant to be paid, in cash if the value of that supply is more than AED 100,000. There is also a second limit: the total value of supplies you pay for in cash must not go over AED 1 million in any 12 consecutive months.\n\nThe rule comes from Ministerial Decision No. 256 of 2026, issued on 25 November 2026 and announced by the Ministry of Finance on 9 December 2026. It sets the threshold and controls for a new clause added to the VAT Executive Regulation by Cabinet Decision No. 149 of 2026. Cash is not banned. You can still pay in cash, but on a large cash purchase the VAT becomes a cost to your business instead of something you claim back in your VAT return.",
       },
       {
         type: "checklist",
         heading: "The Rules at a Glance",
         items: [
           "Main rule: Article 54(3) of the VAT Executive Regulation (Cabinet Decision No. 52 of 2017), added by Cabinet Decision No. 149 of 2026",
-          "Threshold and controls: Ministerial Decision No. 256 of 2026, announced by the Ministry of Finance on 9 December 2026",
+          "Threshold and controls: Ministerial Decision No. 256 of 2026, issued 25 November 2026 and announced by the Ministry of Finance on 9 December 2026",
           "Applies to: supplies with a date of supply on or after 1 January 2027 (a Friday)",
           "Limit per supply: AED 100,000 where the consideration is paid, or intended to be paid, in cash",
           "Limit over time: AED 1,000,000 for all cash-paid supplies in any 12 consecutive months",
           "What counts as cash: banknotes, coins and any payment method where the transfer cannot be verified through a licensed financial institution",
-          "Splitting: not allowed (splitting the price or the supply, several invoices or several payments to stay under the limit)",
+          "Splitting: not allowed (splitting the price or the supply, several invoices or several payments with the intent of avoiding the limit)",
           "Evidence: you must show the FTA how you paid if it asks",
           "Scope: tax purposes only; cash is not prohibited and other authorities' cash rules still apply",
         ],
@@ -53,7 +53,7 @@ export const blogs = [
       {
         type: "text",
         heading: "The AED 100,000 Cash Limit Per Supply",
-        body: "The first limit looks at each supply on its own. If the value of a single supply is more than AED 100,000 and you pay for it in cash, or plan to, you cannot recover the input VAT on that supply. Under the wording of Article 54(3), the restriction applies to the supply as a whole, so you lose the VAT on the whole purchase, not just on the part above AED 100,000.\n\nThe words \"intended to be paid\" matter. The test is not only how you actually paid. If an invoice is still unpaid but you plan to settle it in cash, the restriction can already apply. The English text we have seen does not say whether the AED 100,000 is measured before or after VAT. Until the FTA publishes guidance, plan on the cautious side and do not pay any large invoice in cash.",
+        body: "The first limit looks at each supply on its own. If the value of a single supply is more than AED 100,000 and you pay for it in cash, or plan to, you cannot recover the input VAT on that supply. Under the wording of Article 54(3), the restriction applies to the supply as a whole, so you lose the VAT on the whole purchase, not just on the part above AED 100,000.\n\nThe words \"intended to be paid\" matter. The test is not only how you actually paid. If an invoice is still unpaid but you plan to settle it in cash, the restriction can already apply. The decision does not say whether the AED 100,000 is measured before or after VAT. Until the FTA publishes guidance, plan on the cautious side and do not pay any large invoice in cash.",
       },
       {
         type: "text",
@@ -119,12 +119,12 @@ export const blogs = [
         items: [
           { title: "What is the VAT cash payment limit in the UAE?", body: "From 1 January 2027, input VAT cannot be recovered on a supply over AED 100,000 paid, or intended to be paid, in cash. Cash-paid supplies must also not exceed AED 1 million in any 12 consecutive months." },
           { title: "Can I claim input VAT if I pay my supplier in cash?", body: "Yes, for smaller purchases, if all the normal conditions are met and you stay within both limits. Above AED 100,000 per supply, or above AED 1 million in cash purchases over 12 months, the input VAT is not recoverable under the new rule." },
-          { title: "What is Ministerial Decision No. 256 of 2026?", body: "It is the Ministry of Finance decision that sets the financial threshold and controls for disallowing input VAT recovery where the price is paid, or meant to be paid, in cash. It applies to supplies with a date of supply on or after 1 January 2027." },
+          { title: "What is Ministerial Decision No. 256 of 2026?", body: "It is the Ministry of Finance decision, issued on 25 November 2026, that sets the financial threshold and controls for disallowing input VAT recovery where the price is paid, or meant to be paid, in cash. It applies to supplies with a date of supply on or after 1 January 2027." },
           { title: "Is cash payment banned for businesses in the UAE?", body: "No. The Ministry of Finance has said the decision does not prohibit cash in commercial transactions. It only affects whether you can recover VAT, and it does not change limits set by other authorities." },
           { title: "What counts as cash under the new VAT rule?", body: "Banknotes, coins and any payment method where the transfer cannot be verified through a licensed financial institution. A bank transfer from your business account is the clearest way to stay outside the rule." },
           { title: "When does the AED 100,000 cash rule start?", body: "It applies to supplies with a date of supply on or after 1 January 2027. Supplies whose date of supply falls before that are not covered by the decision." },
           { title: "Do I lose all the VAT or only the part above AED 100,000?", body: "Article 54(3) restricts recovery on a supply whose value exceeds the threshold, so on its wording the input VAT on the whole supply is lost, not just the excess." },
-          { title: "Can I split an invoice to stay under AED 100,000?", body: "No. The decision expressly does not allow splitting the price or the supply, issuing several invoices or making several payments to get around the threshold." },
+          { title: "Can I split an invoice to stay under AED 100,000?", body: "No. The decision expressly does not allow splitting the price or the supply, issuing several invoices or making several payments with the intent of avoiding the threshold." },
           { title: "How does the AED 1 million 12-month limit work?", body: "The total value of supplies you pay for in cash must not exceed AED 1 million in any 12 consecutive months, on top of the AED 100,000 per-supply limit. FTA guidance on the detailed calculation had not been published when we wrote this, so keep cash purchases well below it." },
           { title: "Does the rule apply to free zone companies?", body: "It applies to VAT-registered businesses that recover input VAT under the UAE VAT Law, including VAT-registered companies in free zones." },
           { title: "What proof of payment does the FTA need?", body: "The decision requires you to provide evidence of the payment method when the FTA asks. Keep bank statements, transfer confirmations or other records that link each payment to the tax invoice." },
