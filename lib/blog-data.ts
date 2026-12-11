@@ -10,6 +10,139 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW CASH PAYMENTS AND INPUT VAT: MINISTERIAL DECISION No. 256 OF 2026 (2026-12-11) ──
+  {
+    title: "UAE VAT Cash Payment Limit: AED 100,000 Rule for Input VAT from 2027",
+    seoTitle: "UAE VAT Cash Payment Limit: AED 100,000 Input VAT Rule",
+    seoDescription: "From 1 January 2027, UAE businesses cannot recover input VAT on a cash-paid supply over AED 100,000 or on cash purchases over AED 1 million in 12 months.",
+    slug: "uae-vat-cash-payment-limit-input-vat-ministerial-decision-256-2026",
+    excerpt: "Paying suppliers in cash? From 1 January 2027, UAE VAT rules stop you recovering input VAT on a cash-paid supply over AED 100,000, and set an AED 1 million limit on cash purchases over any 12 months. Here is what Ministerial Decision No. 256 of 2026 says and what to change now.",
+    category: "VAT",
+    readTime: "9 min read",
+    updated: "2026-12-11",
+    cover: {
+      src: "/office-desk.jpg",
+      alt: "Office desk where supplier invoices and payment records are checked for input VAT recovery",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "From 1 January 2027, a VAT-registered business in the UAE cannot recover input VAT on a purchase paid, or meant to be paid, in cash if the value of that supply is more than AED 100,000. There is also a second limit: the total value of supplies you pay for in cash must not go over AED 1 million in any 12 consecutive months.\n\nThe rule comes from Ministerial Decision No. 256 of 2026, which the Ministry of Finance announced on 9 December 2026. It sets the threshold and controls for a new clause added to the VAT Executive Regulation by Cabinet Decision No. 149 of 2026. Cash is not banned. You can still pay in cash, but on a large cash purchase the VAT becomes a cost to your business instead of something you claim back in your VAT return.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Main rule: Article 54(3) of the VAT Executive Regulation (Cabinet Decision No. 52 of 2017), added by Cabinet Decision No. 149 of 2026",
+          "Threshold and controls: Ministerial Decision No. 256 of 2026, announced by the Ministry of Finance on 9 December 2026",
+          "Applies to: supplies with a date of supply on or after 1 January 2027 (a Friday)",
+          "Limit per supply: AED 100,000 where the consideration is paid, or intended to be paid, in cash",
+          "Limit over time: AED 1,000,000 for all cash-paid supplies in any 12 consecutive months",
+          "What counts as cash: banknotes, coins and any payment method where the transfer cannot be verified through a licensed financial institution",
+          "Splitting: not allowed (splitting the price or the supply, several invoices or several payments to stay under the limit)",
+          "Evidence: you must show the FTA how you paid if it asks",
+          "Scope: tax purposes only; cash is not prohibited and other authorities' cash rules still apply",
+        ],
+      },
+      {
+        type: "text",
+        heading: "What Changed and Why",
+        body: "Until now, how you paid a supplier did not affect your right to claim input VAT. If you held a valid tax invoice, the purchase related to your taxable business, and you had paid or intended to pay within the time the rules allow, you could claim the VAT whether you paid by bank transfer or in cash.\n\nCabinet Decision No. 149 of 2026 amended the VAT Executive Regulation and added a new Clause 3 to Article 54. It says input VAT cannot be recovered on a supply above a value set by a decision of the Minister, where the consideration is paid or intended to be paid in cash, and subject to the controls in that decision. Cabinet Decision No. 149 of 2026 took effect on 1 October 2026, but the clause could not work until the Minister set the amount.\n\nMinisterial Decision No. 256 of 2026 now sets it. The Ministry of Finance says the aim is to strengthen tax compliance and reduce the risk of tax evasion and fraud. Cash payments are hard to trace, so a large cash purchase with a VAT claim attached is a higher-risk transaction for the Federal Tax Authority (FTA).",
+      },
+      {
+        type: "text",
+        heading: "The AED 100,000 Cash Limit Per Supply",
+        body: "The first limit looks at each supply on its own. If the value of a single supply is more than AED 100,000 and you pay for it in cash, or plan to, you cannot recover the input VAT on that supply. Under the wording of Article 54(3), the restriction applies to the supply as a whole, so you lose the VAT on the whole purchase, not just on the part above AED 100,000.\n\nThe words \"intended to be paid\" matter. The test is not only how you actually paid. If an invoice is still unpaid but you plan to settle it in cash, the restriction can already apply. The English text we have seen does not say whether the AED 100,000 is measured before or after VAT. Until the FTA publishes guidance, plan on the cautious side and do not pay any large invoice in cash.",
+      },
+      {
+        type: "text",
+        heading: "The AED 1 Million Limit Over 12 Months",
+        body: "The second limit applies in addition to the first one. Even if every cash purchase is below AED 100,000, the total value of all the supplies you pay for in cash must not go over AED 1 million in any 12 consecutive months.\n\nThis is a rolling period. It is not tied to the calendar year or your VAT return periods, so any run of 12 months counts. A business that pays many mid-sized suppliers in cash, such as a contractor paying for materials or a trader buying stock, can cross this limit without any single invoice being large.\n\nAs of 11 December 2026 we have not seen FTA guidance on exactly how input VAT is disallowed once the AED 1 million total is crossed, for example whether it affects only the purchases after the limit is reached. Until that guidance exists, treat cash purchases that would take your 12-month total above AED 1 million as purchases on which the VAT may not be recoverable, and move those suppliers to bank payments.",
+      },
+      {
+        type: "image",
+        src: "/blog/vat-cash-payments/vat-cash-payment-limit-2027.png",
+        alt: "Infographic of the UAE VAT cash payment limit from 1 January 2027 under Ministerial Decision No. 256 of 2026: AED 100,000 per cash-paid supply, AED 1 million over 12 consecutive months, what counts as cash, no splitting, and proof of payment",
+        caption: "The two cash limits for input VAT recovery under Ministerial Decision No. 256 of 2026, from 1 January 2027.",
+      },
+      {
+        type: "text",
+        heading: "What Counts as Cash for VAT",
+        body: "The decision defines cash widely. It includes banknotes and coins, and also any means of payment that does not allow the transfer of the money through a licensed financial institution to be verified. So the real question is whether the payment can be traced through a licensed bank or other licensed financial institution.\n\nA bank transfer from your business account to the supplier's account leaves a clear record and is the safest method. The decision does not list other payment methods one by one, and we have not seen FTA guidance on them yet. Whatever method you use, keep the record that shows the money leaving your account and reaching the supplier, because the FTA can ask you to prove how you paid. Payments made through a third party, handed over in cash to a driver or agent, or settled by informal transfer arrangements are the ones most likely to be treated as cash.",
+      },
+      {
+        type: "checklist",
+        heading: "Worked Examples",
+        items: [
+          "Machinery bought for AED 150,000 plus AED 7,500 VAT, paid in cash in February 2027: the supply is over AED 100,000, so the AED 7,500 VAT cannot be recovered and becomes a cost",
+          "Same machine paid by bank transfer: the cash rule does not apply, and the AED 7,500 VAT can be claimed if the normal input VAT conditions are met",
+          "Building materials of AED 60,000 plus AED 3,000 VAT, paid in cash: below the AED 100,000 limit, so this purchase on its own is not caught, but it counts towards the AED 1 million 12-month total",
+          "Stock bought in cash at AED 90,000 a month from March 2027: after 12 months the cash total is AED 1,080,000, which is over AED 1 million, so some or all of the related VAT is at risk",
+          "A AED 240,000 order split into three AED 80,000 invoices so each can be paid in cash: splitting to avoid the threshold is not allowed, so the VAT on the order should not be claimed",
+          "Goods delivered and invoiced in December 2026, paid in cash in January 2027: the date of supply falls before 1 January 2027, so on the decision's wording the new limit does not apply to that supply",
+        ],
+      },
+      {
+        type: "text",
+        heading: "When the Rule Starts: Date of Supply",
+        body: "The decision applies to any supply whose date of supply is on or after 1 January 2027. Date of supply is a VAT term. Under Article 25 of the VAT Law, it is generally the earliest of these events: the goods are delivered or made available to you, the services are completed, the payment is received, or the tax invoice is issued. There are special rules for some supplies, such as continuous supplies of services.\n\nSo it is the date of supply, not the payment date alone, that decides whether a purchase falls under the new rule. Do not try to bring dates forward artificially to escape it; the FTA looks at the real facts of a transaction.",
+      },
+      {
+        type: "numbered",
+        heading: "What to Do Before 1 January 2027",
+        items: [
+          { title: "List the suppliers you pay in cash", body: "Pull twelve months of cash and petty cash payments from your books. Note each supplier, the amounts and how often you pay them. This shows where you would hit either limit." },
+          { title: "Move large payments to the bank", body: "Pay any supply over AED 100,000 by bank transfer or another method traceable through a licensed financial institution. For regular cash suppliers, set up bank details now so the switch is ready from January." },
+          { title: "Track your 12-month cash total", body: "Keep a simple running total of cash-paid supplies for each rolling 12-month period, so you can see before the AED 1 million limit is reached, not after." },
+          { title: "Update your payment policy", body: "Put a written rule in place: who can approve cash payments, the maximum amount, and that invoices must never be split to fit under a limit. Train your purchasing and accounts staff on it." },
+          { title: "Keep proof of payment with every invoice", body: "File the bank statement line, transfer confirmation or other record with each tax invoice. The FTA can ask you to show the payment method, and it already expects you to check suppliers under FTA Decision No. 13 of 2026." },
+          { title: "Review VAT returns from 2027", body: "Before each return, check that no input VAT has been claimed on cash purchases caught by the limits. If you find a past error, a voluntary disclosure may be needed to correct it." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Thinking cash is now banned: it is not, but on large cash purchases the VAT cannot be claimed back",
+          "Only checking single invoices and forgetting the AED 1 million limit over 12 months",
+          "Using the calendar year or VAT quarters instead of any 12 consecutive months",
+          "Splitting one purchase into several invoices or payments to stay under AED 100,000",
+          "Assuming an unpaid invoice is safe: the rule also covers amounts intended to be paid in cash",
+          "Paying through a staff member, driver or agent in cash and losing the payment trail",
+          "Not keeping proof of payment with the tax invoice",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "What is the VAT cash payment limit in the UAE?", body: "From 1 January 2027, input VAT cannot be recovered on a supply over AED 100,000 paid, or intended to be paid, in cash. Cash-paid supplies must also not exceed AED 1 million in any 12 consecutive months." },
+          { title: "Can I claim input VAT if I pay my supplier in cash?", body: "Yes, for smaller purchases, if all the normal conditions are met and you stay within both limits. Above AED 100,000 per supply, or above AED 1 million in cash purchases over 12 months, the input VAT is not recoverable under the new rule." },
+          { title: "What is Ministerial Decision No. 256 of 2026?", body: "It is the Ministry of Finance decision that sets the financial threshold and controls for disallowing input VAT recovery where the price is paid, or meant to be paid, in cash. It applies to supplies with a date of supply on or after 1 January 2027." },
+          { title: "Is cash payment banned for businesses in the UAE?", body: "No. The Ministry of Finance has said the decision does not prohibit cash in commercial transactions. It only affects whether you can recover VAT, and it does not change limits set by other authorities." },
+          { title: "What counts as cash under the new VAT rule?", body: "Banknotes, coins and any payment method where the transfer cannot be verified through a licensed financial institution. A bank transfer from your business account is the clearest way to stay outside the rule." },
+          { title: "When does the AED 100,000 cash rule start?", body: "It applies to supplies with a date of supply on or after 1 January 2027. Supplies whose date of supply falls before that are not covered by the decision." },
+          { title: "Do I lose all the VAT or only the part above AED 100,000?", body: "Article 54(3) restricts recovery on a supply whose value exceeds the threshold, so on its wording the input VAT on the whole supply is lost, not just the excess." },
+          { title: "Can I split an invoice to stay under AED 100,000?", body: "No. The decision expressly does not allow splitting the price or the supply, issuing several invoices or making several payments to get around the threshold." },
+          { title: "How does the AED 1 million 12-month limit work?", body: "The total value of supplies you pay for in cash must not exceed AED 1 million in any 12 consecutive months, on top of the AED 100,000 per-supply limit. FTA guidance on the detailed calculation had not been published when we wrote this, so keep cash purchases well below it." },
+          { title: "Does the rule apply to free zone companies?", body: "It applies to VAT-registered businesses that recover input VAT under the UAE VAT Law, including VAT-registered companies in free zones." },
+          { title: "What proof of payment does the FTA need?", body: "The decision requires you to provide evidence of the payment method when the FTA asks. Keep bank statements, transfer confirmations or other records that link each payment to the tax invoice." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects Cabinet Decision No. 149 of 2026 and Ministerial Decision No. 256 of 2026 as published by the Ministry of Finance and as we understood them on 11 December 2026. The English texts of UAE legislation are unofficial translations, and the Arabic text prevails. The FTA may publish guidance on points the decision does not spell out, such as how the AED 1 million total is applied and which payment methods count as cash, so check the latest FTA and Ministry of Finance publications or take advice before you file. This is general information rather than advice on your own situation.",
+      },
+      {
+        type: "cta",
+        heading: "Still Paying Suppliers in Cash?",
+        body: "Marifah Tax Advisory's experienced tax professionals can review your cash payments against the new limits, set up a simple tracker for the 12-month total, update your purchasing and payment policy, and check the input VAT in your VAT returns. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW AML COMPLIANCE IN THE UAE: goAML, DNFBPs AND PENALTIES (2026-12-10) ──
   {
     title: "AML Compliance in the UAE: goAML Registration, DNFBPs and Penalties",
