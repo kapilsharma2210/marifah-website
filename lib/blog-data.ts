@@ -10,6 +10,173 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW MISSED INVOICE IN A VAT RETURN: NEXT RETURN OR VOLUNTARY DISCLOSURE (2026-12-12) ──
+  {
+    title: "Missed an Invoice in Your UAE VAT Return? Can It Go in the Next Quarter?",
+    seoTitle: "Missed Invoice in VAT Return UAE: Next Quarter or VD?",
+    seoDescription: "Missed purchase invoice: claim it in the next return. Missed sales invoice: next return only if the VAT is AED 10,000 or less, otherwise voluntary disclosure.",
+    slug: "missed-invoice-vat-return-uae-next-quarter",
+    excerpt: "Forgot to include a sales or purchase invoice in your UAE VAT return? A missed purchase invoice can usually be claimed in the next return. A missed sales invoice can go in the next return only if the VAT is AED 10,000 or less. Here are the rules, penalties and what happens if you do not disclose.",
+    category: "VAT",
+    readTime: "11 min read",
+    updated: "2026-12-12",
+    cover: {
+      src: "/document-review.jpg",
+      alt: "Accountant reviewing sales and purchase invoices to correct a UAE VAT return",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "It depends on whether the missed invoice is a purchase (expense) invoice or a sales invoice.\n\nA missed purchase invoice means you claimed less input VAT than you could have. The VAT Law lets you claim input VAT in the tax period in which the conditions are met, or in the next tax period. So if you forgot it once, you can usually add it to the next return with no penalty. If you miss both of those returns, you need a voluntary disclosure to claim it.\n\nA missed sales invoice means you declared less output VAT than you owed, so the earlier return was wrong. You cannot simply move the sale to whichever quarter you like. If the VAT you under-declared is AED 10,000 or less, the rules let you correct it in a later return. If it is more than AED 10,000, you must file a voluntary disclosure within 20 business days of finding the error, and a penalty of 1% of the unpaid VAT for each month or part month applies, counted from the day after the original return was due. If you do not disclose and the FTA finds the error in an audit, a fixed 15% penalty is added.\n\nOne trap: a missed zero-rated sale (such as an export) or a missed exempt sale has no VAT effect, but the FTA still requires a voluntary disclosure for it.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Missed purchase invoice, first time: claim it in the next tax period's return (VAT Law Article 55(2); FTA Public Clarification VATP017)",
+          "Missed purchase invoice, missed again: voluntary disclosure to correct one of those two returns (VATP017); optional, because you overpaid (Tax Procedures Law Article 10(3))",
+          "Missed sales invoice, VAT of AED 10,000 or less: correct it in the return for the period in which you found the error, or an earlier return not yet due, whichever comes first (Article 10 of Cabinet Decision No. 74 of 2023)",
+          "Missed sales invoice, VAT over AED 10,000: voluntary disclosure within 20 business days of becoming aware of the error (Article 10 of Cabinet Decision No. 74 of 2023)",
+          "Missed zero-rated or exempt sale, or sale put under the wrong emirate: voluntary disclosure even with no tax difference (FTA Decision No. 8 of 2024)",
+          "Disclosure penalty: 1% of the tax difference per month or part month from the day after the return was due (Cabinet Decision No. 40 of 2017, as amended by Cabinet Decision No. 129 of 2025, Table 1 Item 11)",
+          "Incorrect return penalty: AED 500 (Item 10), not charged if corrected by the return's due date or by a disclosure that does not change the tax due",
+          "No disclosure before an FTA audit notice: fixed 15% of the tax difference plus 1% per month (Item 12)",
+          "Paying the extra VAT: due 20 business days after you submit the disclosure; after that, late payment penalty at 14% a year, charged monthly (Item 9)",
+          "Time limit: generally no voluntary disclosure more than five years after the end of the tax period (Tax Procedures Law Article 46)",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Missed a Purchase Invoice? You Can Usually Claim It in the Next Return",
+        body: "Article 55(1) of the VAT Law (Federal Decree-Law No. 8 of 2017, as amended) says you deduct input VAT in the first tax period in which the conditions are met. The main conditions are that you hold the tax invoice and that you pay, or intend to pay, the supplier as the Executive Regulation sets out. Article 55(2) then says that if you did not recover it in that period, you may include it in the return for the subsequent tax period.\n\nThe FTA's Public Clarification VATP017 (Time-frame for recovering Input Tax) explains the same rule. You recover the input VAT in the first period in which you have both received the tax invoice and formed the intention to pay. If you miss that period, you can recover it in the immediately following period. If you miss both, you must submit a voluntary disclosure that corrects the input VAT in the return for one of those two periods.\n\nNote that the period starts when you receive the invoice, not when it is dated. A supplier invoice dated 30 March that reaches you on 5 April belongs, at the earliest, to the period that includes April.\n\nA voluntary disclosure that only increases your input VAT is not compulsory. Article 10(3) of the Tax Procedures Law (Federal Decree-Law No. 28 of 2022) says a taxpayer may file a disclosure where a return overstated the tax payable. It is simply the only way to get that VAT back once both periods have passed. The 1% monthly penalty in Item 11 is tied to disclosures under Article 10(1) and (2), which cover tax underpaid and refunds overstated, so it is not designed for this case. The AED 500 penalty for an incorrect return in Item 10 lists only two exceptions, so check how EmaraTax treats your disclosure before you submit it.\n\nFrom 2027, businesses inside the e-invoicing system also need to keep the electronic invoice to recover input VAT (Article 55(1)(c)). Our guide to e-invoicing in the UAE explains who is covered and when.",
+      },
+      {
+        type: "image",
+        src: "/blog/missed-invoice-vat-return/missed-invoice-vat-return-uae.png",
+        alt: "Infographic on missed invoices in a UAE VAT return: missed purchase invoice claimed in the next return, missed sales invoice of AED 10,000 or less corrected in a later return, over AED 10,000 voluntary disclosure within 20 business days, penalties of 1% a month, 15% after an audit notice and AED 500",
+        caption: "What to do when an invoice was left out of a UAE VAT return (law as of 12 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "Missed a Sales Invoice? The AED 10,000 Rule",
+        body: "Output VAT is due in the tax period in which the date of supply falls. Under Article 25 of the VAT Law, that is the earliest of events such as delivery of the goods, completion of the services, receipt of payment or issue of the tax invoice. If you issued a sales invoice in March and left it out of your January to March return, the VAT belonged in that return, which therefore under-declared the tax.\n\nArticle 10 of the Executive Regulation of the Tax Procedures Law (Cabinet Decision No. 74 of 2023, amended by Cabinet Decision No. 17 of 2026 with effect from 1 April 2026) sets out how to fix this:\n\nIf the error means the tax payable was lower than it should have been and the difference is more than AED 10,000, you must submit a voluntary disclosure within 20 business days of becoming aware of the error.\n\nIf the difference is AED 10,000 or less, you correct the error in a tax return instead. The correction goes in the return for the tax period in which you discovered the error, or in the return for an earlier period whose due date has not yet passed, whichever comes first. If no return is available to carry the correction, for example after deregistration, you file a voluntary disclosure within 20 business days.\n\nSo the answer to \"can I show it in the next quarter's return?\" is yes for a missed sales invoice only where the VAT is AED 10,000 or less, and only in the right return. Above AED 10,000, the next return is not the correct route.",
+      },
+      {
+        type: "text",
+        heading: "Which Return Do You Correct It In?",
+        body: "The Executive Regulation looks at when you found the error. The examples below assume calendar quarters with returns due on the 28th day after the quarter ends. Many businesses have different quarters, so use your own tax periods from EmaraTax. The AED 10,000 test is applied to the tax difference in the return that was wrong. If the difference is above AED 10,000, it does not matter which return comes next: a voluntary disclosure is required.",
+      },
+      {
+        type: "numbered",
+        heading: "Two Examples",
+        items: [
+          { title: "Example A: error found after the return was due", body: "You left out a sales invoice with VAT of AED 4,000 from your January to March 2026 return and find the mistake on 20 May 2026, during the April to June quarter. The January to March return was already due on 28 April 2026, so you correct the AED 4,000 in the April to June 2026 return." },
+          { title: "Example B: an earlier return is not yet due", body: "You find an AED 3,000 omission from the October to December 2025 return on 10 April 2026. The January to March 2026 return is not due until Tuesday 28 April 2026, and it comes before the April to June return. So the correction goes in the January to March 2026 return." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Missed Invoice Scenarios and What to Do",
+        items: [
+          "Purchase invoice missed in the period it was received: add it to the next tax period's return",
+          "Purchase invoice missed in that period and the next: voluntary disclosure to claim it, within the five-year limit",
+          "Standard-rated sales invoice, VAT AED 10,000 or less: correct it in the return for the period you found it, or an earlier return not yet due",
+          "Standard-rated sales invoice, VAT over AED 10,000: voluntary disclosure within 20 business days",
+          "Zero-rated sale (for example an export) left out: voluntary disclosure, even though the VAT does not change",
+          "Exempt sale left out: voluntary disclosure, even though the VAT does not change",
+          "Sale reported under the wrong emirate: voluntary disclosure",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Errors With No VAT Effect: Zero-Rated, Exempt and Emirate Errors",
+        body: "Some missed invoices do not change the VAT payable at all. A zero-rated export or an exempt supply carries no output VAT, so leaving it out does not reduce your tax. Before 2026, Article 10(5) of the Tax Procedures Law required a voluntary disclosure for every such error. Federal Decree-Law No. 17 of 2025 changed this from 1 January 2026, so these errors are generally corrected through a return, except in the cases the FTA specifies.\n\nFTA Decision No. 8 of 2024, in force since 1 January 2025, specifies three cases that must be corrected by voluntary disclosure even though there is no tax difference: standard-rated supplies reported in the box of the wrong emirate, zero-rated supplies reported incorrectly (understated or overstated), and exempt supplies reported incorrectly (understated or overstated). So if the invoice you missed was an export or an exempt supply, plan for a voluntary disclosure. Under Item 10 of the penalty table, the AED 500 incorrect return penalty does not apply to a disclosure that corrects a return without changing the tax due.",
+      },
+      {
+        type: "checklist",
+        heading: "Penalties for Missed Sales Invoices (in Force Since 14 April 2026)",
+        items: [
+          "Voluntary disclosure (Item 11): 1% of the tax difference for each month or part month, from the day after the return's due date until you submit the disclosure",
+          "No disclosure before an FTA audit notice (Item 12): fixed 15% of the tax difference, plus 1% a month until you disclose or, if you never do, until the FTA issues its tax assessment",
+          "Incorrect return (Item 10): AED 500, unless corrected by the return's due date or by a disclosure that does not change the tax due",
+          "Late payment (Item 9): 14% a year, charged monthly on VAT left unpaid; tax shown in a disclosure is due 20 business days after you submit it",
+          "Corrected before the original due date: no error penalty, because the original return can be corrected within its filing deadline",
+          "Legal basis: Cabinet Decision No. 40 of 2017, as amended by Cabinet Decision No. 129 of 2025, from 14 April 2026",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Worked Example: Missed Sales Invoice With VAT Over AED 10,000",
+        body: "A company left out a sales invoice of AED 300,000 plus VAT of AED 15,000 from its April to June 2026 return, which was due on Tuesday 28 July 2026. Its accountant finds the error on Tuesday 1 December 2026. Because AED 15,000 is more than AED 10,000, the company must file a voluntary disclosure within 20 business days.\n\nIt submits the disclosure on Thursday 10 December 2026. The 1% monthly penalty runs from 29 July 2026. On our count that covers four full months to 28 November and part of a fifth month, so five months: 5% of AED 15,000 = AED 750. The AED 500 incorrect return penalty can also apply, because this disclosure changes the tax due. That makes AED 1,250 in penalties, on top of the AED 15,000 of VAT, which must be paid within 20 business days of the disclosure to avoid the 14% a year late payment penalty. EmaraTax calculates the exact figures.\n\nNow suppose the company does nothing and later receives an FTA tax audit notice. The fixed 15% penalty (AED 2,250) applies, and the 1% monthly penalty keeps running until the company files a disclosure or the FTA issues its assessment. Disclosing as soon as you find the error is clearly cheaper.",
+      },
+      {
+        type: "text",
+        heading: "What If You Do Not File a Voluntary Disclosure?",
+        body: "For a sales error above AED 10,000, the voluntary disclosure is a legal obligation under Article 10(1) of the Tax Procedures Law, not a choice. If you put the correction into a later return instead, the earlier return stays wrong and the correct procedure was not followed, so in an audit the FTA can treat the error as not disclosed.\n\nIf the FTA notifies you of a tax audit before you disclose, Item 12 of the penalty table applies: a fixed 15% of the tax difference, plus 1% a month. The monthly penalty runs from the day after the return was due until you submit the disclosure or, if you never submit one, until the FTA issues a tax assessment. Once you receive an assessment, the tax in it is due within 20 business days, after which the late payment penalty applies. You can still file a disclosure after an audit notice; it stops the monthly penalty running, but it does not remove the fixed 15%.\n\nFor a missed purchase invoice, nothing is penalised if you do not disclose. You simply lose the input VAT you could have claimed.",
+      },
+      {
+        type: "text",
+        heading: "Is There a Penalty for Correcting in the Next Return?",
+        body: "If you correct a missed purchase invoice in the next return under Article 55(2), you are using a route the VAT Law allows, and the earlier return understated nothing that you owed.\n\nFor a missed sales invoice of AED 10,000 or less corrected in a later return, the Executive Regulation allows the correction, and you are not filing a voluntary disclosure, so the 1% monthly disclosure penalty in Item 11 is not triggered by its wording. However, the penalty table does not deal with this situation expressly. The two exceptions listed for the AED 500 incorrect return penalty in Item 10 are correcting by the original due date and a disclosure that does not change the tax due, and a later-return correction is not one of them. We have not found published FTA guidance on whether the AED 500 is charged in this case, so treat it as a possible cost and keep a note of the correction.",
+      },
+      {
+        type: "numbered",
+        heading: "Step-by-Step: Fixing a Missed Invoice",
+        items: [
+          { title: "Identify the invoice and the original tax period", body: "Note the invoice date, the date of supply for a sale or the date you received it for a purchase, and the return it should have been in." },
+          { title: "Write down the date you found the error", body: "The 20 business days and the choice of return both run from the date you became aware of the error. The disclosure form asks for it." },
+          { title: "Work out the tax difference", body: "Calculate the VAT on the missed invoice and the effect on the box totals of the original return." },
+          { title: "Choose the route", body: "Purchase invoice: the next period's return, or a disclosure if both periods have passed. Sales invoice: a later return if AED 10,000 or less, a voluntary disclosure if more. Zero-rated, exempt or emirate errors: a voluntary disclosure." },
+          { title: "File on EmaraTax", body: "For a disclosure, open the filed return for the affected period, start the voluntary disclosure and enter the corrected box totals with a short letter and the invoice. For a return correction, include the amount in the right return and keep your workings." },
+          { title: "Pay on time", body: "Pay any extra VAT within 20 business days of the disclosure to avoid the late payment penalty." },
+          { title: "Fix the cause", body: "Reconcile your sales ledger, purchase ledger and VAT returns every quarter before filing so the same gap does not recur." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Putting a missed sales invoice with VAT over AED 10,000 into the next return instead of filing a voluntary disclosure",
+          "Correcting a small error in the wrong return, when an earlier return that is not yet due should carry it",
+          "Leaving a purchase invoice for more than two periods and then adding it to a current return",
+          "Assuming a missed export or exempt sale does not matter because the VAT is zero",
+          "Using the invoice date instead of the date the purchase invoice was received",
+          "Filing the disclosure on time but paying the VAT after the 20 business days",
+          "Waiting for the FTA to find the error, which adds the fixed 15%",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "Can I show a missed invoice in the next quarter's VAT return in the UAE?", body: "For a purchase invoice, usually yes: Article 55(2) of the VAT Law lets you claim it in the next tax period. For a sales invoice, only if the VAT under-declared is AED 10,000 or less, in the return for the period you found the error or an earlier return not yet due. Above AED 10,000, file a voluntary disclosure." },
+          { title: "I forgot to claim input VAT. Can I claim it later?", body: "Yes, in the return for the tax period after the one in which you could first claim it. If you miss that too, you need a voluntary disclosure for one of those two periods, within the five-year limit." },
+          { title: "Can I claim input VAT on old invoices?", body: "Only through the routes above. An invoice received more than one period ago cannot simply go into the current return; it needs a voluntary disclosure, and disclosures are generally not possible more than five years after the end of the tax period." },
+          { title: "Is there a penalty for a missed purchase invoice?", body: "No penalty applies if you claim it in the next period's return as the law allows. If you never claim it, you just lose the input VAT." },
+          { title: "What is the penalty for a missed sales invoice in a VAT return?", body: "If you file a voluntary disclosure: 1% of the unpaid VAT for each month or part month from the day after the original return was due, and the AED 500 incorrect return penalty can apply. If the FTA notifies an audit first: a fixed 15% plus 1% a month." },
+          { title: "When is a voluntary disclosure mandatory in the UAE?", body: "When an error made your tax payable too low by more than AED 10,000, when a refund application overstated your refund, and for the no-tax-difference cases in FTA Decision No. 8 of 2024 (wrong emirate, zero-rated or exempt supplies misreported)." },
+          { title: "What happens if I do not file a voluntary disclosure?", body: "For sales errors above AED 10,000, you breach Article 10 of the Tax Procedures Law. If the FTA notifies an audit first, you face a fixed 15% penalty plus 1% a month until you disclose or the FTA assesses the tax, and late payment penalties if the tax is then not paid." },
+          { title: "How long do I have to file a voluntary disclosure?", body: "20 business days from the date you became aware of the error, where a disclosure is mandatory. The tax shown in it is due 20 business days after you submit it." },
+          { title: "Is the AED 10,000 limit per invoice or per return?", body: "The test in the Executive Regulation is the difference in the tax payable caused by the error in the return, not the value of the invoice. If the only error in a return is a missed invoice of AED 150,000 with VAT of AED 7,500, the difference is within the AED 10,000 limit." },
+          { title: "Do I need a voluntary disclosure for a missed export invoice?", body: "Yes. FTA Decision No. 8 of 2024 requires a voluntary disclosure where zero-rated supplies were understated or overstated, even though there is no VAT difference." },
+          { title: "Can the FTA waive the penalty?", body: "There is no automatic waiver. You can apply through the FTA's service for instalments, waiver or refund of administrative penalties, and each request is decided on its own facts." },
+          { title: "What if I find the mistake before the return's due date?", body: "Correct the return before its due date. Under Item 10 of the penalty table, the AED 500 incorrect return penalty does not apply where the return is corrected within its filing deadline, and the monthly disclosure penalty only starts the day after the due date." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the VAT Law, the Tax Procedures Law as amended by Federal Decree-Law No. 17 of 2025, Cabinet Decision No. 74 of 2023 as amended by Cabinet Decision No. 17 of 2026, Cabinet Decision No. 40 of 2017 as amended by Cabinet Decision No. 129 of 2025, FTA Decision No. 8 of 2024 and FTA Public Clarification VATP017, as we understood them on 12 December 2026. The English texts of UAE legislation published by the FTA and the Ministry of Finance are unofficial translations, and the Arabic text prevails. Penalties are calculated by the FTA on EmaraTax, and the figures in our examples are estimates.",
+      },
+      {
+        type: "cta",
+        heading: "Found a Missing Invoice?",
+        body: "Marifah Tax Advisory's experienced tax professionals can check whether your missed invoice goes in a later return or needs a voluntary disclosure, calculate the tax difference and likely penalty, prepare the disclosure and supporting letter on EmaraTax, and set up a quarterly VAT reconciliation so it does not happen again. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW REVERSE CHARGE VAT ON IMPORTED SERVICES (2026-12-12) ──
   {
     title: "Reverse Charge VAT in the UAE: Imported Services Guide for SMEs",
