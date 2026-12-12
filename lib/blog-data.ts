@@ -38,7 +38,7 @@ export const blogs = [
           "Missed purchase invoice, missed again: voluntary disclosure to correct one of those two returns (VATP017); optional, because you overpaid (Tax Procedures Law Article 10(3))",
           "Missed sales invoice, VAT of AED 10,000 or less: correct it in the return for the period in which you found the error, or an earlier return not yet due, whichever comes first (Article 10 of Cabinet Decision No. 74 of 2023)",
           "Missed sales invoice, VAT over AED 10,000: voluntary disclosure within 20 business days of becoming aware of the error (Article 10 of Cabinet Decision No. 74 of 2023)",
-          "Missed zero-rated or exempt sale, or sale put under the wrong emirate: voluntary disclosure even with no tax difference (FTA Decision No. 8 of 2024)",
+          "Missed zero-rated, exempt or wrong-emirate sale: voluntary disclosure even with no tax difference (FTA Decision No. 8 of 2024)",
           "Disclosure penalty: 1% of the tax difference per month or part month from the day after the return was due (Cabinet Decision No. 40 of 2017, as amended by Cabinet Decision No. 129 of 2025, Table 1 Item 11)",
           "Incorrect return penalty: AED 500 (Item 10), not charged if corrected by the return's due date or by a disclosure that does not change the tax due",
           "No disclosure before an FTA audit notice: fixed 15% of the tax difference plus 1% per month (Item 12)",
