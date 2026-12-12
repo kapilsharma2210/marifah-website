@@ -10,6 +10,156 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW REVERSE CHARGE VAT ON IMPORTED SERVICES (2026-12-12) ──
+  {
+    title: "Reverse Charge VAT in the UAE: Imported Services Guide for SMEs (2026)",
+    seoTitle: "Reverse Charge VAT UAE: Imported Services Guide 2026",
+    seoDescription: "Bought services from abroad? A VAT-registered UAE business pays 5% VAT itself under the reverse charge and usually recovers it. No self-invoice since 2026.",
+    slug: "uae-vat-reverse-charge-imported-services",
+    excerpt: "Paying a foreign supplier for software, advertising or consulting? Under the UAE reverse charge mechanism, your business accounts for the 5% VAT itself. Here is when it applies, how to report it in Box 3 and Box 10, and what changed on 1 January 2026.",
+    category: "VAT",
+    readTime: "10 min read",
+    updated: "2026-12-12",
+    cover: {
+      src: "/office-workspace.jpg",
+      alt: "Office workspace where a UAE business reviews foreign supplier invoices for reverse charge VAT",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "When a VAT-registered business in the UAE buys services from a supplier outside the UAE, the foreign supplier normally does not charge UAE VAT. Instead, your business works out the 5% VAT itself and reports it in its own VAT return. This is called the reverse charge mechanism (often shortened to RCM).\n\nIn the same return, you can usually claim the same amount back as input VAT, so for a business that only makes taxable sales the net cost is zero. The reverse charge still has to be reported, because leaving it out makes the return wrong.\n\nSince 1 January 2026, you no longer have to issue a tax invoice to yourself for these imports. Federal Decree-Law No. 16 of 2025 changed Article 48 of the VAT Law to remove that step. You must still account for the VAT and keep the supporting documents, such as the supplier's invoice.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Main rule: Article 48(1) of Federal Decree-Law No. 8 of 2017 on VAT (the VAT Law), as amended by Federal Decree-Law No. 16 of 2025",
+          "Detailed rules: Article 48 of the VAT Executive Regulation (Cabinet Decision No. 52 of 2017 and its amendments)",
+          "Who accounts for the VAT: the UAE business that receives the service, not the foreign supplier",
+          "What is covered: Concerned Services, meaning imported services whose place of supply is in the UAE and that would not be exempt if supplied in the UAE",
+          "Rate: the rate that would apply to the same supply made in the UAE, normally 5%",
+          "Which return: the return for the tax period in which the date of supply falls",
+          "VAT return: output side in Box 3 and recoverable input side in Box 10, both labelled \"Supplies subject to the reverse charge provisions\"",
+          "Self-invoice: not required for imports from 1 January 2026 (VAT Law Article 48(1), explained in FTA Public Clarification VATP046)",
+          "Documents: keep the supplier's invoice showing the details of the service and the price paid (Executive Regulation Article 48(5))",
+          "Not yet registered: imported Concerned Services count towards the AED 375,000 mandatory registration threshold (VAT Law Article 19)",
+        ],
+      },
+      {
+        type: "text",
+        heading: "What Is the Reverse Charge Mechanism in UAE VAT?",
+        body: "Normally the seller charges VAT and pays it to the Federal Tax Authority (FTA). A foreign company with no business in the UAE is not set up to do that for each UAE customer. The reverse charge solves this by moving the job to the buyer.\n\nArticle 48(1) of the VAT Law says that a Taxable Person who imports Concerned Goods or Concerned Services for its business is treated as making the supply to itself. That business must account for the VAT and meet the related obligations. Since 1 January 2026, the article expressly says this does not include issuing a tax invoice to itself.\n\nArticle 48(3) of the Executive Regulation adds the everyday case: a person resident in the UAE who receives services with a place of supply in the UAE from a supplier that is not resident in the UAE, where the supplier does not charge VAT, is treated as receiving Concerned Services. In plain terms, if the foreign supplier's invoice has no UAE VAT on it and the service counts as supplied in the UAE, you account for the VAT yourself.\n\nThis guide focuses on imported services. Imported goods and the domestic reverse charge on items such as gold and hydrocarbons follow their own conditions, which we will cover separately.",
+      },
+      {
+        type: "text",
+        heading: "When Does VAT on Imported Services Apply? The Place of Supply Test",
+        body: "The reverse charge only applies to services whose place of supply is in the UAE. The general rule in Article 29 of the VAT Law is that services are supplied where the supplier is resident, which for a foreign supplier would be outside the UAE. But Article 30(2) makes an exception for business customers: where a supplier not resident in the UAE supplies services to a person resident in the UAE who is carrying on business, the place of supply is the UAE. That is why most business-to-business services bought from abroad fall under the reverse charge.\n\nArticle 31 has a separate rule for telecommunication and electronic services: the place of supply is where the service is actually used and enjoyed. Online software, cloud services and similar services used by your UAE business are therefore usually in scope.\n\nSome services follow special rules in Article 30 that can put the place of supply outside the UAE. Services related to real estate are supplied where the property is located. Hotel, restaurant and catering services are supplied where they are actually performed. Cultural, artistic, sporting, educational and similar services are supplied where they are performed. Transport services are supplied where the transport starts. So a hotel room in London or a training course held in Mumbai is not an imported service for UAE VAT, even if a UAE company pays for it.\n\nFinally, the service must be one that would not be exempt if it were supplied in the UAE. If the same service would be exempt in the UAE, it is not a Concerned Service and there is no reverse charge. Our guide on the difference between VAT exempt and zero rated supplies explains which supplies are exempt.",
+      },
+      {
+        type: "image",
+        src: "/blog/vat-reverse-charge/uae-vat-reverse-charge-imported-services.png",
+        alt: "Infographic on reverse charge VAT on imported services in the UAE: when it applies, Box 3 and Box 10 of the VAT return, no self-invoice from 1 January 2026, documents to keep and the AED 375,000 registration threshold",
+        caption: "How the UAE reverse charge works for services bought from abroad (law as of 12 December 2026).",
+      },
+      {
+        type: "checklist",
+        heading: "Common Imported Services and Whether the Reverse Charge Usually Applies",
+        items: [
+          "Software subscriptions and cloud hosting from a foreign provider, used by your UAE business: usually yes (electronic services, used and enjoyed in the UAE)",
+          "Online advertising billed by a foreign company with no UAE VAT on the invoice: usually yes",
+          "Consulting, legal, design or IT services from a foreign firm: usually yes (business customer rule)",
+          "Freelancers or agencies abroad paid for work for your business: usually yes",
+          "Hotel stays and restaurant meals abroad: no (supplied where performed)",
+          "Training, conferences and events held abroad: generally no (supplied where performed)",
+          "Services related to property outside the UAE: no (supplied where the property is)",
+          "Services that would be exempt in the UAE: no (not Concerned Services)",
+          "Services from a supplier in a UAE free zone or mainland: no, this is a local purchase, not an import",
+        ],
+      },
+      {
+        type: "text",
+        heading: "How to Report Reverse Charge in the UAE VAT Return",
+        body: "Article 48(4) of the Executive Regulation says you calculate the VAT on the value of the Concerned Services at the rate that would apply to the same supply in the UAE, and declare and pay it in the return for the tax period in which the date of supply falls.\n\nIn the VAT return on EmaraTax, the reverse charge is reported twice. Box 3, \"Supplies subject to the reverse charge provisions\", on the output side, holds the value of the imported services and the VAT due on them. Box 10, which has the same label, on the input side, holds the value and the VAT you are entitled to recover. If you can recover all of it, the amounts in Box 3 and Box 10 match and the net VAT payable does not change. If your recovery is restricted, Box 10 shows only the part you can recover.\n\nInput VAT on imported services is claimed under the normal rules. Article 55 of the VAT Law lets you deduct it in the first tax period in which the conditions are met, which for imported services include holding the invoices for the import on which you declared the VAT and paying all or part of the price, as the Executive Regulation sets out. You can only recover VAT on services used, or intended to be used, for taxable supplies (Article 54).\n\nOur step-by-step guide on how to file a VAT return in the UAE covers the other boxes.",
+      },
+      {
+        type: "text",
+        heading: "Worked Examples",
+        body: "Example 1, a fully taxable business. A Dubai trading company that only makes standard-rated sales pays a foreign consultancy AED 20,000 for a market study. The invoice has no UAE VAT. The company reports AED 20,000 and VAT of AED 1,000 (5% of AED 20,000) in Box 3, and AED 20,000 and recoverable VAT of AED 1,000 in Box 10. The net VAT effect is zero.\n\nExample 2, a business with partial recovery. A company that makes both taxable and exempt supplies, such as a landlord with commercial and residential tenants, buys property management software from abroad for AED 40,000. It reports VAT of AED 2,000 in Box 3. If its input VAT recovery rate under the apportionment rules is 60%, it can only claim AED 1,200 in Box 10 (60% of AED 2,000). The remaining AED 800 is a real cost. This is why the reverse charge matters for businesses with exempt income.\n\nExample 3, a business not yet registered. A new Abu Dhabi company is not registered for VAT. Over the last 12 months it made taxable sales of AED 300,000 and paid AED 90,000 to foreign providers for software and online advertising that count as Concerned Services. Under Article 19 of the VAT Law, both amounts count towards the mandatory threshold: AED 300,000 + AED 90,000 = AED 390,000, which is more than AED 375,000. The company must register for VAT, even though its sales alone are below the threshold. Our guide on VAT registration requirements in the UAE explains the next steps.",
+      },
+      {
+        type: "text",
+        heading: "No Self-Invoice From 1 January 2026: What Changed",
+        body: "Before 2026, a business importing services under the reverse charge was generally expected to issue a tax invoice to itself. The FTA's Public Clarification VATP044 (issued in 2025) dealt with when that self-invoice could be dispensed with.\n\nFederal Decree-Law No. 16 of 2025, which took effect on 1 January 2026, amended Article 48(1) of the VAT Law so that a Taxable Person importing Concerned Goods or Concerned Services does not have to issue a tax invoice to itself. The Ministry of Finance announced the change on 3 December 2025, saying businesses must still keep the supporting documents for these transactions. The FTA's Public Clarification VATP046, issued on 4 September 2026, confirms that from 1 January 2026 the self-invoice is no longer required, that you must still account for the VAT and keep the supporting documents, and refers businesses to VATP044 for services imported before 1 January 2026.\n\nWhat has not changed: you must still identify imported services, calculate the VAT, report it in Box 3 and Box 10, and keep the documents. Removing the self-invoice removes paperwork, not the tax.",
+      },
+      {
+        type: "checklist",
+        heading: "Documents to Keep for Imported Services",
+        items: [
+          "Supplier's invoice: showing the details of the service and the price paid (Executive Regulation Article 48(5))",
+          "Contract or order: the agreement or terms that describe what you bought",
+          "Proof of payment: the bank transfer or card statement that links to the invoice",
+          "Workings: your calculation of the VAT, the AED value used and the tax period it was reported in",
+          "Business use: a short note of what the service was used for, especially if your business has exempt income",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Step-by-Step: Handling a Foreign Supplier Invoice",
+        items: [
+          { title: "Check where the supplier is based", body: "If the supplier is in the UAE, including a free zone, it is a local purchase. If it is outside the UAE and not resident here, continue." },
+          { title: "Check whether UAE VAT was charged", body: "If the invoice shows no UAE VAT, the reverse charge is likely. If the supplier has charged UAE VAT and shows a UAE Tax Registration Number, treat it as a normal purchase and check the usual tax invoice rules." },
+          { title: "Check the place of supply", body: "Most business services and electronic services used in the UAE are in scope. Hotels, meals, events abroad and services related to property abroad are usually not." },
+          { title: "Check that the service is not exempt", body: "If the same service would be exempt in the UAE, it is not a Concerned Service and there is no reverse charge." },
+          { title: "Convert the amount and calculate the VAT", body: "Convert a foreign currency invoice to AED and apply the rate that would apply in the UAE, normally 5%." },
+          { title: "Report it in the right return", body: "Enter the value and VAT in Box 3, and the recoverable amount in Box 10, in the return for the tax period in which the date of supply falls." },
+          { title: "File the documents", body: "Keep the supplier invoice, contract, proof of payment and your workings together so you can show them if the FTA asks." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Leaving foreign software, subscriptions and online advertising out of the return because the net VAT is zero",
+          "Thinking the 2026 change removed the reverse charge: only the self-invoice was removed",
+          "Applying the reverse charge to hotels, meals or events abroad, which are supplied where performed",
+          "Treating a purchase from a UAE free zone supplier as an import",
+          "Claiming the full amount in Box 10 when the business has exempt income and recovery is restricted",
+          "Ignoring imported services when checking the AED 375,000 registration threshold",
+          "Not keeping the supplier's invoice and proof of payment",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "What is reverse charge VAT in the UAE?", body: "It is the rule under Article 48 of the VAT Law where a UAE business buying goods or services from abroad accounts for the VAT itself, instead of the foreign supplier charging it." },
+          { title: "Who pays reverse charge VAT in the UAE?", body: "The UAE business that receives the service. It declares the VAT in its own return and, where the conditions are met, recovers it as input VAT in the same return." },
+          { title: "Is VAT applicable on imported services in the UAE?", body: "Yes, where the place of supply is in the UAE and the service would not be exempt if supplied in the UAE. For a VAT-registered business, the VAT is accounted for under the reverse charge." },
+          { title: "Do I need to issue a self-invoice for reverse charge in 2026?", body: "No. Since 1 January 2026, Article 48(1) of the VAT Law says a business importing Concerned Goods or Concerned Services does not have to issue a tax invoice to itself. You must still account for the VAT and keep the supporting documents." },
+          { title: "Which boxes of the VAT return are used for reverse charge?", body: "Box 3 on the output side and Box 10 on the input side. Both are labelled \"Supplies subject to the reverse charge provisions\"." },
+          { title: "Can I recover reverse charge VAT?", body: "Yes, to the extent the service is used for taxable supplies and the normal input VAT conditions are met. A business with exempt income can only recover part of it." },
+          { title: "Is there VAT on foreign software subscriptions and online ads?", body: "Usually yes for a UAE business. If the provider is outside the UAE and does not charge UAE VAT, the business accounts for 5% VAT under the reverse charge. If the provider charges UAE VAT with a UAE Tax Registration Number, treat it as a normal purchase." },
+          { title: "Do I have to apply the reverse charge if I am not VAT registered?", body: "The reverse charge applies to Taxable Persons. But if you are not registered, the value of imported Concerned Services counts towards the AED 375,000 mandatory registration threshold, so imports can make you liable to register." },
+          { title: "Does the reverse charge apply to hotel stays or training abroad?", body: "Generally no. Hotel, restaurant and catering services, and cultural, educational and similar services, are supplied where they are performed, so when they happen outside the UAE they are not imported services for UAE VAT." },
+          { title: "Does a purchase from a UAE free zone company count as an import?", body: "No. A service bought from a supplier in a UAE free zone or on the mainland is a local purchase. The reverse charge for imported services applies to suppliers that are not resident in the UAE." },
+          { title: "What documents do I need for reverse charge VAT?", body: "Keep the supplier's invoice showing the service and the price paid, as Article 48(5) of the Executive Regulation requires, plus the contract, proof of payment and your VAT workings." },
+          { title: "What happens if I forgot to report reverse charge in an earlier return?", body: "The earlier return needs to be corrected. Whether you file a voluntary disclosure or can correct it in a later return depends on the tax effect. Our guide on voluntary disclosure in the UAE explains the rules." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the VAT Law as amended by Federal Decree-Law No. 16 of 2025, the VAT Executive Regulation and FTA Public Clarification VATP046, as we understood them on 12 December 2026. The English texts of UAE legislation published by the FTA and the Ministry of Finance are unofficial translations, and the Arabic text prevails. Place of supply and exemption questions depend on the facts, so check unusual services, mixed contracts and businesses with exempt income before filing.",
+      },
+      {
+        type: "cta",
+        heading: "Paying Foreign Suppliers?",
+        body: "Marifah Tax Advisory's experienced tax professionals can review your foreign supplier invoices, set up reverse charge entries in your accounting system, prepare your VAT returns, check whether imported services push you over the VAT registration threshold, and correct past returns where something was missed. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW CASH PAYMENTS AND INPUT VAT: MINISTERIAL DECISION No. 256 OF 2026 (2026-12-11) ──
   {
     title: "UAE VAT Cash Payment Limit: AED 100,000 Rule for Input VAT from 2027",
