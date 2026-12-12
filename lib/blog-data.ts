@@ -12,7 +12,7 @@ export function slugify(text: string): string {
 export const blogs = [
   // ── NEW REVERSE CHARGE VAT ON IMPORTED SERVICES (2026-12-12) ──
   {
-    title: "Reverse Charge VAT in the UAE: Imported Services Guide for SMEs (2026)",
+    title: "Reverse Charge VAT in the UAE: Imported Services Guide for SMEs",
     seoTitle: "Reverse Charge VAT UAE: Imported Services Guide 2026",
     seoDescription: "Bought services from abroad? A VAT-registered UAE business pays 5% VAT itself under the reverse charge and usually recovers it. No self-invoice since 2026.",
     slug: "uae-vat-reverse-charge-imported-services",
