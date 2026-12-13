@@ -10,6 +10,139 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW CORPORATE TAX ON DIVIDENDS AND CAPITAL GAINS: PARTICIPATION EXEMPTION (2026-12-13) ──
+  {
+    title: "UAE Corporate Tax on Dividends and Capital Gains: Participation Exemption",
+    seoTitle: "UAE Corporate Tax on Dividends and Capital Gains (2026)",
+    seoDescription: "Dividends from UAE companies are exempt. Foreign dividends and gains on shares are exempt only if the 5%, 12-month and 9% tax tests of Article 23 are met.",
+    slug: "uae-corporate-tax-dividends-capital-gains-participation-exemption",
+    excerpt: "Is dividend income taxable in the UAE? For a company, dividends from another UAE company are exempt from Corporate Tax. Foreign dividends and capital gains on selling shares are exempt only under the Participation Exemption. Here are the tests, examples and common mistakes.",
+    category: "Corporate Tax",
+    readTime: "10 min read",
+    updated: "2026-12-13",
+    cover: {
+      src: "/office-workspace.jpg",
+      alt: "Finance team reviewing dividend income and share sale gains for UAE Corporate Tax",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "A UAE company does not pay Corporate Tax on dividends it receives from another UAE company. Article 22(1) of the Corporate Tax Law (Federal Decree-Law No. 47 of 2022, as amended) treats dividends and other profit distributions from a juridical person that is a UAE Resident Person as exempt income. There is no minimum shareholding and no minimum holding period for this.\n\nDividends from a foreign company, and capital gains when a company sells shares (UAE or foreign), are different. They are exempt only if the shareholding is a Participating Interest under Article 23, the Participation Exemption. In simple terms, the company must own at least 5% (or meet the AED 4 million acquisition cost threshold set by the Minister of Finance), hold the shares for 12 months without interruption, and the company it invested in must be taxed at a rate of at least 9%. If the tests are not met, the dividend or gain is taxable income, and Corporate Tax at 9% applies to taxable income above AED 375,000.\n\nThis guide is for companies and other Taxable Persons. Individuals investing in their own name, without a licence and not as a business, are outside Corporate Tax.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Dividends from a UAE company: exempt, no minimum stake or holding period (Corporate Tax Law Article 22(1))",
+          "Foreign dividends and gains or losses on selling shares: exempt only for a Participating Interest (Articles 22(2) and 23(5))",
+          "Ownership test: 5% or more of the shares or capital (Article 23(2))",
+          "Acquisition cost alternative: AED 4 million can satisfy the ownership test for a smaller stake (Article 23(11); Ministerial Decision No. 302 of 2024)",
+          "Holding period: held, or intended to be held, for 12 months without interruption (Article 23(2)(a))",
+          "Subject to tax test: investee taxed at 9% or more (Article 23(2)(b)); treated as met in the cases in Article 23(3) and (4)",
+          "Profit and liquidation rights: at least 5% of distributable profits and of liquidation proceeds (Article 23(2)(c))",
+          "Asset test: no more than 50% of assets in non-qualifying holdings (Article 23(2)(d)); Related Party investees only (Ministerial Decision No. 302 of 2024)",
+          "Not exempt: a loss on liquidation of the investee (Article 23(8)); payments the investee can deduct (Article 23(6)(a))",
+          "Costs of earning exempt income: not deductible (Article 28(2)(b))",
+          "UAE withholding tax on payments to non-residents, such as dividends: 0% (Article 45)",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Is Dividend Income Taxable in the UAE for a Company?",
+        body: "It depends on where the dividend comes from.\n\nDividends from a UAE company are exempt. Article 22(1) covers dividends and other profit distributions received from a juridical person that is a Resident Person. A company incorporated in the UAE, on the mainland or in a free zone, is a Resident Person. So a Dubai mainland LLC that owns 2% of a UAE company, or 100% of a UAE subsidiary, does not pay Corporate Tax on the dividends.\n\nDividends from a foreign company are exempt only if they come from a Participating Interest (Article 22(2) and Article 23). If your company owns a small portfolio of foreign listed shares below 5%, and the cost is below the AED 4 million threshold, the dividends are normally taxable income in the UAE.\n\nYou still record the dividend in your accounts, then remove it when you work out taxable income in the Corporate Tax return.",
+      },
+      {
+        type: "text",
+        heading: "Capital Gains Tax in the UAE for Companies: Selling Shares",
+        body: "The UAE has no separate capital gains tax. For a company, a gain on selling shares is part of its taxable income unless an exemption applies.\n\nThat exemption is the Participation Exemption. Article 23(5)(b) excludes gains and losses on disposing of a Participating Interest, where they arise after the 12-month holding period. This applies to UAE and foreign investees alike. The Article 22(1) exemption covers dividends only, so a gain on selling shares in a UAE company is exempt only if the Participation Exemption tests are met.\n\nThe exemption works both ways: a loss on selling qualifying shares is also excluded, so you cannot deduct it. A loss when the investee is liquidated is not covered by the exemption (Article 23(8)).",
+      },
+      {
+        type: "image",
+        src: "/blog/participation-exemption/uae-corporate-tax-dividends-capital-gains.png",
+        alt: "Infographic on UAE Corporate Tax on dividends and capital gains: UAE dividends exempt, Participation Exemption tests of 5% ownership or AED 4 million cost, 12 months holding, 9% subject to tax, 5% profit and liquidation rights, asset test, 0% withholding tax",
+        caption: "How dividends and gains on shares are treated for UAE Corporate Tax (law as of 13 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "The Participation Exemption Tests in Plain English",
+        body: "Under Article 23(2), a Participation is an ownership interest of 5% or more in the shares or capital of a juridical person. It is a Participating Interest only if all these conditions are met.\n\nFirst, the holding period. You must hold the interest, or intend to hold it, for an uninterrupted period of at least 12 months. If the holding falls below 5% before 12 months have passed, Article 23(10) brings the income treated as exempt back into taxable income for that period.\n\nSecond, the subject to tax test. The investee must be subject to Corporate Tax, or a similar tax in its country, at a rate of at least 9%. A company in a country with no corporate tax usually fails. The test is treated as met for an interest in a Qualifying Free Zone Person or an Exempt Person (Article 23(4)), and for a holding company whose main activity is holding qualifying shares and whose income comes mainly from its own Participating Interests (Article 23(3)).\n\nThird, profit and liquidation rights. You must be entitled to at least 5% of distributable profits and of liquidation proceeds.\n\nFourth, the asset test. No more than 50% of the investee's direct and indirect assets may be ownership interests that would not qualify if you held them directly. Under Ministerial Decision No. 302 of 2024, this applies only where the investee is your Related Party (under Article 35, for example, where one company owns 50% or more of the other).\n\nFinally, the Minister may add conditions under Article 23(2)(e). Ministerial Decision No. 302 of 2024 applies to tax periods starting on or after 1 January 2025 and replaced Ministerial Decision No. 116 of 2023, which still governs earlier periods.",
+      },
+      {
+        type: "text",
+        heading: "The AED 4 Million Rule for Smaller Shareholdings",
+        body: "Article 23(11) lets the Minister treat an interest below 5% as meeting the ownership requirement where its acquisition cost exceeds a set threshold. Ministerial Decision No. 302 of 2024 uses an acquisition cost of AED 4 million, which also covers the 5% profit and liquidation rights test. The other tests, including the 12-month holding period and the 9% subject to tax test, still have to be met.",
+      },
+      {
+        type: "text",
+        heading: "When the Exemption Does Not Apply",
+        body: "Even when the basic tests are met, Article 23(6) switches the exemption off to the extent that the investee can deduct the payment when it works out its own tax, or that you previously deducted an impairment loss on the investment (before it qualified) or on a loan to the investee. Article 23(9) also delays the exemption for two years where you got the shares in exchange for an interest that did not qualify, or through a transfer that used Qualifying Group relief (Article 26) or Business Restructuring Relief (Article 27). Ministerial Decision No. 302 of 2024 adds detailed rules for these transfers and for reducing a liquidation loss.",
+      },
+      {
+        type: "text",
+        heading: "Expenses Linked to Exempt Dividends and Gains",
+        body: "Under Article 28(2)(b), expenditure incurred in deriving exempt income is not deductible. So interest and fees your company pays only to buy or manage shares with exempt dividends and gains cannot reduce taxable income.\n\nA dividend your company pays to its own shareholders is not a deductible expense (Article 33(4)). No UAE withholding tax is deducted from it, as the rate under Article 45 is 0%.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "Dividend from a UAE subsidiary", body: "A Dubai mainland trading LLC owns 30% of another UAE company and receives a dividend of AED 400,000. The dividend is exempt under Article 22(1). The holding period and the other Article 23 tests do not matter for a dividend from a UAE Resident Person." },
+          { title: "Foreign dividend and later sale", body: "A UAE company has owned 10% of a company in a country with a 20% corporate tax rate since 2023. It receives a dividend of AED 250,000, then sells the stake at a gain of AED 1,200,000. If all Article 23 conditions are met, both the dividend and the gain are exempt." },
+          { title: "A 3% stake costing AED 5 million", body: "A UAE company buys 3% of a large foreign listed company for AED 5,000,000. The stake is below 5%, but the acquisition cost is above AED 4 million, so the ownership and profit-rights tests can be met. The dividends are exempt only if the 12-month holding and 9% subject to tax tests are also met." },
+          { title: "Gain on shares in a zero-tax company", body: "A UAE company sells its 40% stake in a trading company based in a country with no corporate tax, making a gain of AED 800,000. The investee fails the 9% test, so the gain is taxable. With other taxable income of AED 500,000, taxable income is AED 1,300,000, and Corporate Tax is 9% of the amount above AED 375,000: 9% of AED 925,000 = AED 83,250 (before any reliefs or credits)." },
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "How to Check and Report Dividends and Gains",
+        items: [
+          { title: "List every shareholding", body: "Record the company, country, percentage owned, profit and liquidation rights, acquisition cost and date for each investment." },
+          { title: "Separate UAE and foreign dividends", body: "Dividends from UAE companies are exempt under Article 22(1). Foreign dividends and all share disposals need the Article 23 tests." },
+          { title: "Test each holding and keep evidence", body: "Check the 5% or AED 4 million test, the 12-month period, the 9% test in the investee's country and, for Related Party investees, the asset test. Keep the share register and evidence of the investee's tax position." },
+          { title: "Remove non-deductible costs", body: "Add back interest, fees and other costs of earning exempt income (Article 28(2)(b))." },
+          { title: "Report in the Corporate Tax return", body: "Take exempt dividends and gains out of taxable income in your return on EmaraTax and keep the working papers with your records." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Treating every dividend as exempt, including foreign portfolio dividends below 5% and below AED 4 million",
+          "Assuming gains on selling UAE company shares are automatically exempt because UAE dividends are",
+          "Forgetting the 9% test for investees in countries with no or low corporate tax",
+          "Selling a holding within 12 months and still treating the gain as exempt",
+          "Claiming a loss on selling a qualifying shareholding, which is excluded just like a gain",
+          "Deducting interest and fees incurred to earn exempt income",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "Is there dividend tax in the UAE?", body: "There is no separate dividend tax. For companies, dividends from UAE companies are exempt from Corporate Tax under Article 22(1), and foreign dividends are exempt if they come from a Participating Interest under Article 23." },
+          { title: "Is there capital gains tax in the UAE for companies?", body: "There is no separate capital gains tax, but a company's gains are part of its taxable income. Gains on selling shares are exempt only if the shares are a Participating Interest held for at least 12 months." },
+          { title: "Are dividends received from a UAE free zone company taxable?", body: "No. A free zone company incorporated in the UAE is a UAE Resident Person, so dividends it pays to another company are exempt under Article 22(1)." },
+          { title: "Do I need to hold the shares for 12 months before a dividend is exempt?", body: "For foreign dividends, shares held or intended to be held for 12 months qualify, but if the holding falls below 5% before then, the exempt income is clawed back. Gains on sale are exempt only after 12 months." },
+          { title: "What if I own less than 5% of a company?", body: "Dividends from a UAE company are still exempt. For foreign dividends and for gains on shares, a stake below 5% can qualify only if its acquisition cost meets the AED 4 million threshold in Ministerial Decision No. 302 of 2024, and the other tests are met." },
+          { title: "Is a holding company in the UAE taxed on dividends?", body: "A UAE holding company is treated like any other company. Dividends from UAE subsidiaries are exempt, and foreign dividends and gains on shares are exempt if the Participation Exemption tests are met." },
+          { title: "Is there withholding tax on dividends paid by a UAE company?", body: "The UAE withholding tax rate under Article 45 of the Corporate Tax Law is 0%, so no UAE tax is deducted from dividends paid to non-resident shareholders." },
+          { title: "Are dividends and capital gains taxed for individuals in the UAE?", body: "Not where they come from personal investments made in your own name, without a licence and not as a business. Our guide to personal income tax in the UAE explains where that line is." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects Federal Decree-Law No. 47 of 2022 as amended (including by Federal Decree-Law No. 28 of 2025) and Ministerial Decision No. 302 of 2024, as we understood them on 13 December 2026. The English texts published by the Ministry of Finance and the FTA are unofficial translations, and the Arabic text prevails. Check each holding before you rely on the exemption.",
+      },
+      {
+        type: "cta",
+        heading: "Received Dividends or Sold Shares This Year?",
+        body: "Marifah Tax Advisory's experienced tax professionals can review your shareholdings against the Participation Exemption tests, work out which dividends and gains are exempt, adjust non-deductible costs, and prepare your Corporate Tax return on EmaraTax. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW MISSED INVOICE IN A VAT RETURN: NEXT RETURN OR VOLUNTARY DISCLOSURE (2026-12-12) ──
   {
     title: "Missed an Invoice in Your UAE VAT Return? Can It Go in the Next Quarter?",
