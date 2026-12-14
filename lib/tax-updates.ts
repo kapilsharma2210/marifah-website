@@ -7,7 +7,7 @@
 
 import { slugify } from "./blog-data";
 
-export const LAST_REVIEWED = "2026-12-10";
+export const LAST_REVIEWED = "2026-12-14";
 
 export type UpdateCategory = "vat" | "ct" | "excise" | "customs" | "einv" | "procedures";
 
@@ -91,6 +91,19 @@ export const UPDATES: TaxUpdate[] = [
   },
 
   // ── Published changes ──
+  {
+    id: "tpl-amendment-dec-2026", date: "2026-12-11", effective: "2026-11-10", category: "procedures", kind: "Federal Decree-Law",
+    title: "Tax Procedures Law amended: corrections, faster audits and penalty settlements",
+    short: "Tax Procedures Law amended: audits, disclosures, penalty deals",
+    summary: "A new Federal Decree-Law amends the Tax Procedures Law (Federal Decree-Law No. 28 of 2022), with effect from 10 November 2026. You can now make a voluntary disclosure to correct a return that overstated your tax, unless the correction would reduce tax already fixed in an FTA assessment for that return. The FTA must amend an estimated assessment if new information comes up within six months of issuing it. Auditors can accept documents submitted late for a good reason, and can judge a transaction on its substance even if the paperwork is incomplete. If you miss a payment deadline, the FTA can order you to pay the tax and penalties within five business days, and that order can be enforced directly. The FTA can also settle penalties being challenged in court before a final judgment, including by instalments or a full or partial waiver or refund; a Cabinet Decision will set the conditions.",
+    whoIsAffected: "All taxpayers, especially those under audit, with an estimated assessment, or disputing penalties",
+    sources: [
+      { label: "WAM", url: "https://www.wam.ae/en/article/c3p58mu-uae-government-issues-federal-decree-law-amending" },
+      { label: "The National", url: "https://www.thenationalnews.com/business/economy/2026/12/11/uae-amends-tax-procedures-law-to-speed-up-audits-and-allow-penalty-settlements/" },
+      { label: "Gulf News", url: "https://gulfnews.com/business/new-uae-tax-rules-give-defaulters-five-business-days-to-pay-1.500780179" },
+      { label: "FTA – Tax Procedures legislation (updated consolidated text)", url: "https://tax.gov.ae/en/legislation/tax.procedures.aspx" },
+    ],
+  },
   {
     id: "md-256-2026", date: "2026-12-09", effective: "2027-01-01", category: "vat", kind: "Ministerial Decision",
     title: "Cash payments and input VAT: Ministerial Decision No. 256 of 2026",
