@@ -10,6 +10,150 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW TAX INVOICE REQUIREMENTS: FULL AND SIMPLIFIED TAX INVOICES (2026-12-14) ──
+  {
+    title: "Tax Invoice Requirements in the UAE: Full and Simplified Tax Invoices",
+    seoTitle: "Tax Invoice Requirements UAE: Full vs Simplified (2026)",
+    seoDescription: "A UAE tax invoice must show 'Tax Invoice', TRNs, invoice number, dates, prices and VAT in AED. Simplified invoices: unregistered buyers or AED 10,000 or less.",
+    slug: "uae-tax-invoice-requirements-full-simplified",
+    excerpt: "What must a tax invoice in the UAE include? The full list of details for a full tax invoice, when a simplified tax invoice is allowed, the 14-day deadline, invoices in foreign currency, tax credit notes, the AED 2,500 penalty and what changes under e-invoicing.",
+    category: "VAT",
+    readTime: "10 min read",
+    updated: "2026-12-14",
+    cover: {
+      src: "/document-review.jpg",
+      alt: "Accountant checking a UAE VAT tax invoice format before sending it to a customer",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "If your business is registered for VAT in the UAE, you must issue a tax invoice for every taxable supply, usually within 14 days of the date of supply. Article 65 of the VAT Law (Federal Decree-Law No. 8 of 2017, as amended) sets the duty, and Article 59 of its Executive Regulation (Cabinet Decision No. 52 of 2017, as amended) lists what the invoice must show.\n\nA full tax invoice carries twelve details, including the words \"Tax Invoice\", both parties' Tax Registration Numbers (TRNs), a sequential number and the VAT in UAE dirhams. A simplified tax invoice carries five. You may use it only when the customer is not registered for VAT, or is registered and the consideration is AED 10,000 or less, and never for reverse charge supplies.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Who must issue: a VAT registrant making a taxable supply (VAT Law Article 65(1))",
+          "Deadline: within 14 days of the date of supply (VAT Law Article 67; Executive Regulation Article 59(13))",
+          "Simplified invoice deadline: on the date of supply (Article 59(13)(a))",
+          "Summary invoice deadline: within 14 days after the end of the month of supply (Article 59(13)(b))",
+          "Simplified invoice allowed: customer not registered, or registered with consideration of AED 10,000 or less (Article 59(5))",
+          "Simplified invoice not allowed: reverse charge supplies under VAT Law Article 48 (Article 59(5))",
+          "Currency: amounts and VAT in AED, at the Central Bank rate on the date of supply (VAT Law Article 69)",
+          "Credit note: needed when output VAT is reduced (VAT Law Article 70; Executive Regulation Article 60)",
+          "Penalty: AED 2,500 for each tax invoice or credit note not issued (Cabinet Decision No. 40 of 2017, as amended by Cabinet Decision No. 129 of 2025)",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/tax-invoice-requirements/uae-tax-invoice-requirements.png",
+        alt: "Infographic on UAE tax invoice requirements: details on a full tax invoice, when a simplified tax invoice is allowed, 14-day deadline, summary invoices, tax credit notes and the AED 2,500 penalty",
+        caption: "Full and simplified tax invoice requirements in the UAE (law as of 14 December 2026).",
+      },
+      {
+        type: "checklist",
+        heading: "What a Full Tax Invoice Must Include",
+        items: [
+          "Title: the words \"Tax Invoice\" clearly shown",
+          "Supplier: name, address and TRN",
+          "Customer: name, address and TRN, if the customer is registered",
+          "Number: a sequential number, or a unique number that shows its place in a sequence",
+          "Issue date: the date the invoice is issued",
+          "Date of supply: shown separately if it differs from the issue date",
+          "Description: what goods or services were supplied",
+          "Each line: unit price, quantity or volume, VAT rate and amount payable in AED",
+          "Discount: the amount of any discount given",
+          "Gross total: the gross amount payable in AED",
+          "VAT: the VAT charged in AED, and the exchange rate if converted from another currency",
+          "Reverse charge: a statement that the customer must account for the VAT, with the legal reference",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Full Tax Invoice Format in Plain English",
+        body: "The list follows Article 59(1) of the Executive Regulation, and every item applies to a full tax invoice. The number does not have to be a simple running count: a unique number that shows the invoice's place in a sequence is accepted, so separate series per branch can work if each runs in order.\n\nThe last item applies where the customer, not you, accounts for the VAT under the reverse charge, such as certain supplies of gold, precious metals or hydrocarbons between registrants. The invoice must say that the customer is responsible for the VAT and cite the relevant article of the VAT Law.",
+      },
+      {
+        type: "text",
+        heading: "Simplified Tax Invoice in the UAE: When It Is Allowed",
+        body: "A simplified tax invoice must show only five things (Article 59(2)): the words \"Tax Invoice\", the supplier's name, address and TRN, the issue date, a description of the goods or services, and the total consideration and VAT in AED.\n\nArticle 59(5) allows it in two situations only: the customer is not registered for VAT, which covers most retail sales, or the customer is registered and the consideration does not exceed AED 10,000. It is never allowed where the reverse charge under Article 48 of the VAT Law applies, and the FTA can name further cases that need a full invoice (Article 59(15)). A simplified tax invoice must be issued on the date of supply, not within 14 days.",
+      },
+      {
+        type: "text",
+        heading: "How Many Days to Issue a Tax Invoice in the UAE?",
+        body: "The general rule is 14 days from the date of supply (VAT Law Article 67; Executive Regulation Article 59(13)). Under Articles 25 and 26 of the VAT Law, the date of supply for most supplies is the earliest of delivery of the goods, completion of the services, receipt of payment or issue of the tax invoice, so an advance payment can start the 14 days.\n\nA simplified tax invoice is issued on the date of supply. A summary tax invoice, which groups several supplies to the same customer, must be issued and delivered within 14 days after the end of the calendar month of the supplies.\n\nExample: goods delivered to a registered customer on Monday 7 December 2026 need a full tax invoice by Monday 21 December 2026. A summary tax invoice for deliveries made during November 2026 is due by Monday 14 December 2026.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "Office supplies to a registered company, AED 6,000", body: "A stationery trader sells AED 6,000 of supplies plus AED 300 VAT to a VAT-registered company. The customer is registered and the consideration is below AED 10,000, so a simplified tax invoice is allowed. You can still issue a full tax invoice if the customer asks for one." },
+          { title: "Consulting fee to a registered company, AED 40,000", body: "A consultant bills a VAT-registered client AED 40,000 plus AED 2,000 VAT. The consideration is above AED 10,000, so a full tax invoice with all twelve details is required, issued within 14 days of the date of supply." },
+          { title: "Invoice priced in US dollars", body: "A UAE trader prices a sale to a registered customer at USD 20,000. It may show the USD price, but the amounts payable, the gross total and the VAT must also appear in AED, converted at the Central Bank of the UAE rate on the date of supply, and the exchange rate used must be shown." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "When You Do Not Need a Tax Invoice",
+        body: "The duty in Article 65(1) covers taxable supplies, meaning standard-rated and zero-rated supplies. An exempt supply is not a taxable supply, so no tax invoice is required for it, although you still keep records.\n\nFor a wholly zero-rated supply, such as many exports, Article 59(3) says no tax invoice is needed if you keep sufficient records of the supply's details. The FTA can also waive invoice details, or the invoice itself, in specific cases (Article 59(7)). For example, FTA Directive No. 8 of 2026, issued on 19 November 2026, says vending machine sales do not need a tax invoice for each sale, as long as records show what was sold, the total received, the VAT charged and the date of supply. VAT is still due on those sales.",
+      },
+      {
+        type: "text",
+        heading: "Tax Credit Note Requirements",
+        body: "If you reduce the output VAT on a supply after invoicing, for example for returned goods or a later discount, you must issue a tax credit note and deliver it to the customer (VAT Law Article 70). Do not simply cancel or edit the original tax invoice.\n\nUnder Article 60(1) of the Executive Regulation, the credit note must show the words \"Tax Credit Note\", both parties' details as on a full invoice, the issue date, the original value, the correct value, the difference and the VAT on it in AED, a short reason, and enough information to identify the original supply.",
+      },
+      {
+        type: "text",
+        heading: "Electronic Invoices and Self-Billing",
+        body: "You can already send tax invoices and credit notes electronically, such as by PDF, if you can store a copy securely and the origin and content are guaranteed (Articles 59(8) and 60(3)).\n\nSelf-billing, where the customer raises the invoice, is allowed under Article 59(9) if the customer is registered, both sides agree in writing that the supplier will not invoice those supplies, the invoice has all the full tax invoice details, and it shows the words \"Tax Invoice raised by buyer\".\n\nThe e-invoicing system changes this. A business within it must issue and transmit invoices and credit notes through the system (VAT Law Articles 65(5) and 70(4)). For those e-invoices, Article 59(16) switches off several rules above, including the simplified invoice option, the zero-rated exception and FTA waivers. Our guide to e-invoicing in the UAE explains who is in scope and from when.",
+      },
+      {
+        type: "text",
+        heading: "Penalty for Not Issuing a Tax Invoice in the UAE",
+        body: "Failing to issue a tax invoice or a tax credit note when making a supply costs AED 2,500 for each case detected, under Cabinet Decision No. 40 of 2017 as amended by Cabinet Decision No. 129 of 2025 (in force from 14 April 2026). The amount did not change in that reform, and e-invoices have their own separate penalties.\n\nThere is a second risk. Under Article 65(4) of the VAT Law, anyone who issues an invoice showing VAT, or collects money as VAT, must pay that amount to the FTA, even if it was shown by mistake. Our UAE tax penalties guide lists the other VAT fines.",
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Using the title \"Invoice\" instead of \"Tax Invoice\"",
+          "Leaving out the customer's TRN when the customer is registered",
+          "Issuing a simplified invoice to a registered customer for more than AED 10,000",
+          "Showing VAT only in US dollars or another foreign currency",
+          "Counting the 14 days from delivery and forgetting that an advance payment can be the date of supply",
+          "Issuing a simplified invoice for a reverse charge supply such as gold to a registered dealer",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "What are the tax invoice requirements in the UAE?", body: "A full tax invoice must carry the twelve details in Article 59(1) of the VAT Executive Regulation, listed in the table above, including both TRNs, a sequential number, the VAT rate and the VAT in AED. A simplified tax invoice needs five details." },
+          { title: "Can I issue a simplified tax invoice to a VAT-registered company?", body: "Yes, but only if the consideration does not exceed AED 10,000 and the supply is not under the reverse charge. Above that, a full tax invoice is required." },
+          { title: "How many days do I have to issue a tax invoice in the UAE?", body: "14 days from the date of supply for a full tax invoice. A simplified tax invoice is issued on the date of supply, and a summary tax invoice within 14 days after the end of the month of supply." },
+          { title: "Is the customer's TRN mandatory on a tax invoice?", body: "On a full tax invoice, yes, if the customer is registered for VAT. A simplified tax invoice does not need the customer's details." },
+          { title: "Can a tax invoice be in USD or another currency?", body: "The price can be in any currency, but the amounts payable, the gross total and the VAT must be shown in AED, converted at the Central Bank of the UAE rate on the date of supply, together with the exchange rate used." },
+          { title: "Is a proforma invoice or quotation a tax invoice?", body: "A proforma or quotation is not meant to be a tax invoice; a tax invoice must meet Article 59, including the title \"Tax Invoice\". Be careful with a proforma that shows VAT: under Article 65(4) of the VAT Law, anyone who issues an invoice showing VAT must pay that VAT to the FTA." },
+          { title: "Can I send tax invoices by email as a PDF?", body: "Yes. Electronic tax invoices are allowed if you can store a copy securely and the origin and content of the invoice are guaranteed. Businesses within the e-invoicing system must use that system." },
+          { title: "Do I need a tax invoice for exports or zero-rated sales?", body: "Not if the supply is wholly zero-rated and you keep sufficient records of its details. This exception does not apply to invoices that must be issued through the e-invoicing system." },
+          { title: "Can a business that is not VAT registered issue a tax invoice?", body: "No. The duty to issue tax invoices sits with VAT registrants, and a tax invoice must show the supplier's TRN. If an unregistered business shows VAT on an invoice, it must still pay that amount to the FTA under Article 65(4) of the VAT Law." },
+          { title: "What is the penalty for not issuing a tax invoice in the UAE?", body: "AED 2,500 for each case detected, for failing to issue a tax invoice or a tax credit note when making a supply, under Cabinet Decision No. 40 of 2017 as amended by Cabinet Decision No. 129 of 2025." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the VAT Law as amended up to Federal Decree-Law No. 16 of 2025, its Executive Regulation as amended up to Cabinet Decision No. 149 of 2026, Cabinet Decision No. 40 of 2017 as amended by Cabinet Decision No. 129 of 2025, and FTA Directive No. 8 of 2026, as we understood them on 14 December 2026. The English texts published by the Ministry of Finance and the FTA are unofficial translations; the Arabic text prevails. E-invoicing is being phased in, so check whether your business is in scope before changing your invoice process.",
+      },
+      {
+        type: "cta",
+        heading: "Want Your Invoices Checked?",
+        body: "Marifah Tax Advisory's experienced tax professionals can review your tax invoice and credit note templates against the UAE rules, set up your accounting system to produce compliant invoices, handle your VAT registration and VAT return filing, and prepare your business for e-invoicing. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW CORPORATE TAX ON DIVIDENDS AND CAPITAL GAINS: PARTICIPATION EXEMPTION (2026-12-13) ──
   {
     title: "UAE Corporate Tax on Dividends and Capital Gains: Participation Exemption",
