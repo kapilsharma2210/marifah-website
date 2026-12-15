@@ -10,6 +10,137 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW VAT ON RESIDENTIAL VS COMMERCIAL PROPERTY (2026-12-15) ──
+  {
+    title: "VAT on Residential vs Commercial Property in the UAE: Sale and Rent",
+    seoTitle: "VAT on Property in the UAE: Residential vs Commercial",
+    seoDescription: "Residential rent and resales are VAT exempt; a new home's first sale or lease within 3 years is 0%. Commercial sales and rent carry 5% VAT.",
+    slug: "vat-on-residential-vs-commercial-property-uae",
+    excerpt: "Is there VAT on property in the UAE? Residential rent and resales are exempt, the first sale or lease of a new home within three years of completion is zero-rated, and commercial property is taxed at 5% on both sale and rent. Here is how each rule works, with examples.",
+    category: "VAT",
+    readTime: "10 min read",
+    updated: "2026-12-15",
+    cover: {
+      src: "https://images.unsplash.com/photo-1580674684081-7617fbf3d745?w=1400&q=80&auto=format&fit=crop",
+      alt: "Residential and commercial towers in Dubai, showing the difference in VAT on property sale and rent in the UAE",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "VAT on property in the UAE depends on what the building is used for. Renting or selling a residential home is usually exempt from VAT, so no VAT is charged. The one exception is the first sale or lease of a new residential building within three years of its completion, which is zero-rated (VAT at 0%). Commercial property, such as offices, shops, warehouses and hotel apartments, is taxed at the standard rate of 5% on both sale and rent.\n\nThese rules come from Articles 45 and 46 of the VAT Law (Federal Decree-Law No. 8 of 2017, as amended) and Articles 37 to 44 of its Executive Regulation (Cabinet Decision No. 52 of 2017, as amended). The difference between exempt and zero-rated matters a lot for landlords and developers, because it decides whether they can recover the VAT they paid on their own costs.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "First sale or lease of a new home within 3 years: 0%, counted from completion (VAT Law Article 45(9))",
+          "Later sales and leases of residential buildings: Exempt (VAT Law Article 46(2))",
+          "Residential lease exemption condition: lease longer than 6 months, or tenant holds an Emirates ID (Executive Regulation Article 43)",
+          "First supply of a building converted to residential use: 0% within 3 years of conversion (Article 45(11); Executive Regulation Article 39)",
+          "First sale or lease of a building designed for a charity: 0% (Article 45(10); Executive Regulation Article 38)",
+          "Bare land: Exempt (VAT Law Article 46(3); Executive Regulation Article 44)",
+          "Commercial property sale or rent: 5% standard rate",
+          "Hotel apartments and serviced apartments: Not residential for VAT (Executive Regulation Article 37(2))",
+          "UAE nationals building a new home: VAT refund claim within 12 months of completion (VAT Law Article 75)",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/property-vat/vat-residential-vs-commercial-property-uae.png",
+        alt: "Infographic on VAT on residential vs commercial property in the UAE: first supply of new homes zero-rated, residential rent and resale exempt, commercial sale and rent 5%, bare land exempt",
+        caption: "VAT on residential and commercial property in the UAE, sale and rent (law as of 15 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "What Counts as a Residential Building for VAT?",
+        body: "Article 37 of the Executive Regulation defines a residential building as a building intended and designed for people to live in. It covers a home that a person lives in, or is expected to live in, as their main residence. It also covers student and school accommodation, accommodation for the armed forces and police, orphanages, nursing homes and rest homes.\n\nSome buildings are not residential, even though people sleep there. These include hotels, motels, bed and breakfasts and hospitals, hotel apartments and serviced apartments, structures that are not fixed to the ground and can be moved without damage, and buildings built or converted without legal permission.\n\nA small home office, a garage or a garden used with the home does not stop a building from being residential. Everything that is not residential, such as offices, shops, warehouses and factories, is treated as commercial property for VAT.",
+      },
+      {
+        type: "text",
+        heading: "VAT on Buying a New Home: The First Supply Rule",
+        body: "When a developer sells or leases a new residential unit for the first time, and does so within three years of the building's completion, the supply is zero-rated under Article 45(9) of the VAT Law. The buyer or tenant pays no VAT, but because a zero-rated supply is still a taxable supply, the developer can recover the VAT it paid on construction costs.\n\nThe FTA's Real Estate VAT Guide (VATGRE1) explains that completion is normally the date the building is certified as complete. If people move in before that date, the date they first occupy it counts instead. The guide also confirms that buying a residential unit off-plan from the developer is a first supply that can be zero-rated.\n\nOnly the first supply is zero-rated. If the developer first leases the unit at 0% and later sells it, that later sale is an exempt supply. If the first supply happens more than three years after completion, it is exempt rather than zero-rated.",
+      },
+      {
+        type: "text",
+        heading: "VAT on Residential Rent in Dubai and the UAE",
+        body: "Rent on a home is exempt from VAT under Article 46(2) of the VAT Law, so landlords do not add VAT to residential rent. Article 43 of the Executive Regulation adds a condition: the exemption applies where the lease is longer than six months, or where the tenant holds an Emirates ID.\n\nThe length of the lease is taken from the contract. Options to renew or extend are ignored, and so is a right for either side to end the lease early. A residential lease of six months or less to a tenant with no Emirates ID does not meet the Article 43 condition, so check its VAT treatment carefully before you invoice it.\n\nThe flip side of the exemption is that a landlord cannot recover VAT on costs linked to exempt rent, such as agent fees, repairs and maintenance on a residential building. That VAT becomes a cost.",
+      },
+      {
+        type: "text",
+        heading: "VAT on Selling a Residential Property",
+        body: "Selling a home that is not a first supply is exempt from VAT. This covers most resales: an owner selling an apartment bought years ago, an investor selling a villa that was already leased, or a developer selling a unit after its first zero-rated lease.\n\nExempt sales do not count towards the AED 375,000 VAT registration threshold, which only counts taxable supplies. An individual who only rents out or sells homes is therefore generally not required to register for VAT.",
+      },
+      {
+        type: "text",
+        heading: "VAT on Commercial Property: Sale and Rent at 5%",
+        body: "There is no exemption or zero rate for commercial property, so the standard rate of 5% applies to the sale and the rent of offices, shops, warehouses and other commercial units. The FTA's Real Estate VAT Guide confirms this, and adds that where a commercial property is paid for in instalments, VAT is due on each instalment.\n\nBecause the rent is a taxable supply, a commercial landlord who is registered for VAT can generally recover the VAT on related costs. This applies to individuals as well as companies. If your taxable supplies, including commercial rent, go over AED 375,000 in the last 12 months, or are expected to go over it in the next 30 days, you must register for VAT, charge 5% to your tenants and file VAT returns. Our guide on VAT registration requirements in the UAE explains the process.\n\nHotel apartments and serviced apartments are commercial for VAT, even though people live in them. Article 37(2) of the Executive Regulation excludes them from the meaning of a residential building, so their sale and rent are not covered by the residential exemption or zero rate.",
+      },
+      {
+        type: "text",
+        heading: "Mixed-Use Buildings, Bare Land and Service Charges",
+        body: "A building with flats above shops is a mixed-use building. When it is sold as a whole, the price must be split between the residential part (exempt, or zero-rated if it is a first supply) and the commercial part (5%), as the Real Estate VAT Guide explains.\n\nBare land is exempt under Article 46(3) of the VAT Law. Article 44 of the Executive Regulation defines it as land not covered by completed or partly completed buildings or civil engineering works. Once land has such works on it, it is no longer bare land, and its sale is taxed at 5% unless it is a residential building.\n\nService charges for shared areas, charged by a master developer, building owner or owners' association that is carrying on a business, are taxed at 5% according to the guide. This applies even when the units themselves are residential.\n\nIf you grant, hold or transfer a registered Musataha right (a long-term right to build on and use another person's land), read FTA Directive No. 7 of 2026, issued on 19 November 2026, which explains how VAT applies to these agreements.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "Buying a new apartment from a developer", body: "A buyer pays AED 1,500,000 for a new apartment in a building completed eight months earlier. It is the first sale of the unit, within three years of completion, so it is zero-rated. The buyer pays AED 0 VAT, and the developer can recover the VAT on its construction costs." },
+          { title: "Reselling the same apartment", body: "Two years later, the owner sells the apartment for AED 1,800,000. This is not the first supply, so the sale is exempt. No VAT is charged, and the owner does not need to register for VAT because of it." },
+          { title: "Renting a shop", body: "A VAT-registered landlord rents a shop for AED 120,000 a year. The rent is standard-rated, so the landlord adds AED 6,000 VAT (5% of AED 120,000) and invoices AED 126,000. A VAT-registered tenant using the shop for taxable business can usually recover the AED 6,000." },
+          { title: "Selling a mixed-use building", body: "An owner sells a building for AED 10,000,000. AED 6,000,000 of the price relates to flats that are not a first supply and AED 4,000,000 to ground-floor shops. The flats are exempt. The shops carry AED 200,000 VAT (5% of AED 4,000,000)." },
+          { title: "An individual with several shops", body: "An individual earns AED 400,000 a year from renting out shops. That rent is a taxable supply above AED 375,000, so the individual must register for VAT and charge VAT to the tenants, even though this rental income is not subject to Corporate Tax for an individual without a business licence." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "VAT Refund for UAE Nationals Building a New Home",
+        body: "Article 75 of the VAT Law lets a UAE national claim back the VAT paid on building a new home that is used as a residence for them or their family, and not for business. The FTA's service page says the claim must be made within 12 months of completion, counted from the earliest of the date the home is occupied, the date of the building completion certificate, or another date set by the FTA. Retention payments can be claimed within six months of payment. The FTA updated its guide on this scheme (VATGRH1) in 2026.",
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Charging 5% VAT on residential rent, or charging no VAT on commercial rent",
+          "Treating a resale of a home as zero-rated when only the first supply qualifies",
+          "Treating hotel apartments or serviced apartments as residential",
+          "Claiming input VAT on repairs, agent fees or maintenance linked to exempt residential rent",
+          "Forgetting that commercial rent counts towards the AED 375,000 VAT registration threshold",
+          "Selling a mixed-use building without splitting the price between the residential and commercial parts",
+          "Assuming land is bare land when civil engineering works have already started on it",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "Is there VAT on residential rent in Dubai?", body: "No, in most cases. Residential rent is exempt from VAT where the lease is longer than six months or the tenant holds an Emirates ID. The first lease of a new residential building within three years of completion is zero-rated, so no VAT is charged on that either." },
+          { title: "Is VAT charged on commercial rent in the UAE?", body: "Yes. Rent on offices, shops, warehouses and other commercial property is taxed at 5%. If the landlord is registered for VAT, it adds 5% to the rent and issues a tax invoice." },
+          { title: "Do I pay VAT when buying an apartment in Dubai?", body: "Not on a residential apartment. A new apartment bought from the developer as a first supply within three years of completion is zero-rated, and a resale is exempt. VAT at 5% applies if the unit is a hotel apartment, serviced apartment or other commercial unit." },
+          { title: "Is VAT payable on off-plan property in the UAE?", body: "An off-plan residential unit bought from the developer is a first supply and can be zero-rated, according to the FTA's Real Estate VAT Guide. An off-plan commercial unit is taxed at 5%, with VAT due on each instalment." },
+          { title: "Is there VAT on the sale of commercial property in the UAE?", body: "Yes, the sale of commercial property is taxed at 5% of the price. A sale of a property together with the business it is part of may fall outside VAT if the conditions for a transfer of a going concern are met, so get advice on that before you sign." },
+          { title: "Who pays VAT on commercial rent, the landlord or the tenant?", body: "The landlord charges the VAT and pays it to the FTA through its VAT return. The tenant bears it as part of the rent, and a VAT-registered tenant can usually recover it if the property is used to make taxable supplies." },
+          { title: "Do I need to register for VAT if I rent out property in the UAE?", body: "Only taxable supplies count towards the AED 375,000 registration threshold. Residential rent is exempt and does not count, but commercial rent does. If your commercial rent and other taxable supplies go over AED 375,000 in 12 months, you must register." },
+          { title: "Is VAT charged on hotel apartments and serviced apartments?", body: "Yes. Hotel apartments and serviced apartments are not residential buildings for VAT, so their sale and rent are taxed at 5%." },
+          { title: "Can a residential landlord recover input VAT?", body: "No, not on costs linked to exempt residential rent or exempt sales. A developer making a zero-rated first supply can recover the VAT on its construction costs." },
+          { title: "Is there VAT on the sale of land in the UAE?", body: "The sale of bare land is exempt. Land with completed or partly completed buildings or civil engineering works on it is not bare land, so its sale is taxed according to what is on it." },
+          { title: "Is VAT charged on service charges for an apartment?", body: "Yes, in general. The FTA's Real Estate VAT Guide says service charges for shared areas, charged by a developer, building owner or owners' association carrying on a business, are taxed at 5%, even for residential units." },
+          { title: "Can UAE nationals get VAT back on building a new home?", body: "Yes. A UAE national can claim back the VAT paid on building a new home used as their family residence. The claim must be made within 12 months of the home's completion." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the VAT Law as amended up to Federal Decree-Law No. 16 of 2025, its Executive Regulation as amended up to Cabinet Decision No. 149 of 2026, the FTA's Real Estate VAT Guide (VATGRE1, April 2021) and FTA Directive No. 7 of 2026, as we understood them on 15 December 2026. The English texts published by the Ministry of Finance and the FTA are unofficial translations; the Arabic text prevails. FTA guides explain the law but do not change it. Property deals are high-value, so check the VAT treatment of your specific property and contract before you sign.",
+      },
+      {
+        type: "cta",
+        heading: "Buying, Selling or Leasing Property?",
+        body: "Marifah Tax Advisory's experienced tax professionals can confirm the VAT treatment of your property sale or lease, handle VAT registration for commercial landlords, prepare your VAT returns and input VAT apportionment, and help UAE nationals prepare a new home VAT refund claim. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW TAX INVOICE REQUIREMENTS: FULL AND SIMPLIFIED TAX INVOICES (2026-12-14) ──
   {
     title: "Tax Invoice Requirements in the UAE: Full and Simplified Tax Invoices",
