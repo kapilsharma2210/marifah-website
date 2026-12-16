@@ -10,6 +10,148 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW IFRS IN THE UAE: ACCOUNTING STANDARDS (2026-12-16) ──
+  {
+    title: "IFRS in the UAE: Which Accounting Standards Apply and Why",
+    seoTitle: "IFRS in the UAE: Accounting Standards Explained (2026)",
+    seoDescription: "UAE businesses use IFRS. For Corporate Tax, IFRS for SMEs is allowed up to AED 50m revenue and the cash basis up to AED 3m. What applies and what's new in 2027.",
+    slug: "ifrs-in-uae-accounting-standards",
+    excerpt: "Which accounting standards apply in the UAE? Companies must use international accounting standards, which in practice means IFRS. For Corporate Tax, you may use IFRS for SMEs if revenue is AED 50 million or less, and the cash basis up to AED 3 million. Here is why, what it changes in your books, and what is new from 2027.",
+    category: "Accounting",
+    readTime: "10 min read",
+    updated: "2026-12-16",
+    cover: {
+      src: "/document-review.jpg",
+      alt: "Financial statements being reviewed under IFRS accounting standards in the UAE",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "The UAE uses IFRS, the International Financial Reporting Standards issued by the International Accounting Standards Board (IASB). Two laws make this matter for almost every business.\n\nFirst, Article 27 of the Commercial Companies Law (Federal Decree-Law No. 32 of 2021) requires companies to apply international accounting standards and practices when preparing their periodic and annual accounts. Second, the Corporate Tax Law works out taxable income from the profit in your financial statements, and Ministerial Decision No. 114 of 2023 says those statements must follow IFRS.\n\nSmaller businesses get two simpler options for Corporate Tax. If your revenue does not exceed AED 50 million, you may use IFRS for SMEs instead of full IFRS. If it does not exceed AED 3 million, you may prepare your financial statements on the cash basis. Two important changes start on 1 January 2027: IFRS 18 replaces the current rules on presenting financial statements, and a new edition of IFRS for SMEs takes effect.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Company accounts: International accounting standards and practices (Commercial Companies Law Article 27(3))",
+          "Company accounting records: Kept for at least 5 years after the financial year ends (Article 26)",
+          "Company audit: Every LLC and joint stock company must have its accounts audited each year (Article 27(1))",
+          "Corporate Tax: Taxable income starts from accounting profit (Corporate Tax Law Article 20)",
+          "Standard for Corporate Tax: IFRS (Ministerial Decision No. 114 of 2023, Article 4(1))",
+          "IFRS for SMEs: Allowed if revenue does not exceed AED 50 million (Article 4(2))",
+          "Cash basis: Allowed if revenue does not exceed AED 3 million, or in exceptional cases with FTA approval (Article 2)",
+          "Audited statements for Corporate Tax: Revenue over AED 50 million, or any Qualifying Free Zone Person (Ministerial Decision No. 84 of 2025)",
+          "Corporate Tax records: Kept for 7 years after the tax period (Corporate Tax Law Article 56)",
+          "From 1 January 2027: IFRS 18 replaces IAS 1; third edition of IFRS for SMEs takes effect",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/ifrs-uae/ifrs-in-uae-accounting-standards.png",
+        alt: "Infographic of accounting standards in the UAE: cash basis allowed up to AED 3 million revenue, IFRS for SMEs up to AED 50 million, full IFRS and audit above AED 50 million, Qualifying Free Zone Persons audited at any revenue, and IFRS changes from 1 January 2027",
+        caption: "Which accounting standard applies for UAE Corporate Tax, by revenue (position as of 16 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "What Is IFRS?",
+        body: "IFRS Accounting Standards are a single set of rules for preparing financial statements. They are issued by the IASB, which is part of the IFRS Foundation. The set includes the newer standards called IFRS and the older ones still in force called IAS, together with their interpretations. The IFRS Foundation says companies in more than 140 jurisdictions are required to use them.\n\nIFRS tells you when to record income and expenses, how to value assets and liabilities, and what to show in the balance sheet, the profit and loss statement, the cash flow statement and the notes. It works on the accrual basis: you record income when you earn it and costs when you incur them, not when the cash moves.\n\nIFRS for SMEs is a separate, shorter standard from the same board. The IFRS Foundation explains that it leaves out topics that are not relevant to typical small businesses, simplifies many recognition and measurement rules, requires substantially fewer disclosures and is written in plain English. It is meant for entities without public accountability, so it is not for listed companies, banks or insurers.",
+      },
+      {
+        type: "text",
+        heading: "Why Does the UAE Follow IFRS?",
+        body: "The first reason is the law. The Commercial Companies Law requires companies to apply international accounting standards, and the IFRS Foundation's profile of the UAE records that IFRS is required for domestic listed companies. So UAE financial statements are prepared in the same accounting language used in more than 140 jurisdictions.\n\nThe second reason is Corporate Tax. Since 2023, accounting profit has been the starting point for taxable income. Ministerial Decision No. 114 of 2023 names IFRS as the standard for Corporate Tax purposes, so every business starts from figures prepared on the same rules.\n\nBecause LLCs and joint stock companies must also be audited every year under Article 27(1) of the Commercial Companies Law, their auditors check the accounts against these standards. Choosing IFRS or IFRS for SMEs from the start avoids having to redo your accounts later.",
+      },
+      {
+        type: "text",
+        heading: "Full IFRS, IFRS for SMEs or the Cash Basis?",
+        body: "For Corporate Tax, Ministerial Decision No. 114 of 2023 gives three options, depending on your revenue.\n\nFull IFRS is the default and is always allowed. It is required if your revenue is over AED 50 million. A business with public accountability, such as a listed company or a bank, should also use full IFRS, because IFRS for SMEs is not designed for it.\n\nIFRS for SMEs may be used if your revenue does not exceed AED 50 million. Most UAE small and medium businesses choose it because it is simpler and needs fewer disclosures, while still being an accepted international standard.\n\nThe cash basis may be used if your revenue does not exceed AED 3 million, or in exceptional circumstances if you apply to the FTA. On the cash basis, income is recorded when you are paid and expenses when you pay them.\n\nThe cash basis is a Corporate Tax concession. Your statutory accounts under the Commercial Companies Law, and any accounts your free zone authority, bank or auditor asks for, may still need to follow IFRS or IFRS for SMEs. Check what each of them requires before you choose.",
+      },
+      {
+        type: "text",
+        heading: "Free Zone Companies and IFRS",
+        body: "Article 5 of the Commercial Companies Law says the law does not apply to free zone companies where the free zone's own rules provide for this. Each free zone sets its own rules on accounts, audit and filing deadlines, so check the regulations of your free zone.\n\nFor Corporate Tax, the rules are the same everywhere. Ministerial Decision No. 114 of 2023 applies to every taxable person, including free zone companies. A free zone company that wants to be a Qualifying Free Zone Person and pay 0% on qualifying income must prepare audited financial statements whatever its revenue, under Ministerial Decision No. 84 of 2025. Our Free Zone Corporate Tax guide explains the regime.",
+      },
+      {
+        type: "text",
+        heading: "How IFRS Affects Your Accounts",
+        body: "Moving from simple bookkeeping to IFRS changes what your financial statements show. These are the main areas most UAE businesses notice.\n\nRevenue: under IFRS 15, revenue is recognised when, or as, control of the goods or services passes to the customer, not simply when an invoice is raised or cash is received. A long project may be recognised over time as the work is done.\n\nLeases: under full IFRS (IFRS 16), a business that rents an office, warehouse or vehicles for more than 12 months usually records a right-of-use asset and a lease liability in its balance sheet. The rent is replaced in the profit and loss statement by depreciation and interest. IFRS for SMEs does not use this model, even in its new edition.\n\nBad debts: full IFRS (IFRS 9) requires a provision for expected credit losses on receivables, based on the risk of non-payment, not just on debts already known to be bad.\n\nEnd-of-service benefits: the gratuity owed to employees under UAE labour law must be recorded as a liability that builds up over time, not as a cost only when an employee leaves.\n\nInventory: stock is carried at the lower of cost and net realisable value, so slow-moving or damaged stock is written down.\n\nThese changes affect your balance sheet, profit and loss statement and cash flow statement in different ways. Our next guide explains each statement in detail.",
+      },
+      {
+        type: "text",
+        heading: "IFRS and Corporate Tax",
+        body: "Article 20 of the Corporate Tax Law takes the accounting profit or loss in your financial statements as the starting point for taxable income. The law then requires adjustments, such as adding back non-deductible expenses and removing exempt income. If your accounts are wrong, your Corporate Tax return will be wrong too.\n\nThe Corporate Tax Law also lets a business elect the realisation basis, so that gains and losses on certain assets and liabilities held at fair value are taxed only when they are realised, not when they are revalued. The FTA's guide on the interaction of accounting standards with Corporate Tax (November 2023) gives worked examples.\n\nAudited financial statements are required for Corporate Tax if revenue is over AED 50 million in the tax period, or if you are a Qualifying Free Zone Person. Our guide to audited financial statements for Corporate Tax explains the rules. Keep the financial statements and supporting records for 7 years after the end of the tax period.",
+      },
+      {
+        type: "text",
+        heading: "What Changes on 1 January 2027",
+        body: "IFRS 18 Presentation and Disclosure in Financial Statements replaces IAS 1 for annual reporting periods beginning on or after 1 January 2027. The IASB issued it in April 2024. It introduces two new defined subtotals in the profit and loss statement, operating profit and profit before financing and income taxes, new rules on grouping items, and disclosure of management-defined performance measures. For a business with a calendar year end, the first year affected is the year to 31 December 2027.\n\nThe third edition of IFRS for SMEs, issued on 27 February 2025, also applies to annual periods beginning on or after 1 January 2027. It brings in a revised revenue model based on a simplified version of the IFRS 15 five-step model, a single section on fair value measurement, and updated rules on business combinations, consolidation and financial instruments. According to KPMG and the ICAEW, the new IFRS for SMEs does not adopt the IFRS 16 lease model.\n\nBoth IFRS 18 and the new IFRS for SMEs allow earlier application. Talk to your accountant now about the new revenue rules and any changes to your profit and loss layout.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "A small trading company with revenue of AED 2.4 million", body: "Revenue does not exceed AED 3 million, so for Corporate Tax it may prepare its financial statements on the cash basis. If it is an LLC, though, the Commercial Companies Law still requires an annual audit and accounts that follow international accounting standards, so in practice it will prepare IFRS or IFRS for SMEs accounts as well." },
+          { title: "A consultancy with revenue of AED 18 million", body: "Revenue is under AED 50 million, so it may use IFRS for SMEs. It is outside a tax group and not a free zone company, so Corporate Tax does not require an audit. But if it is a mainland LLC, the Commercial Companies Law still requires an annual audit." },
+          { title: "A distributor with revenue of AED 65 million", body: "Revenue is over AED 50 million, so it must use full IFRS and needs audited financial statements for Corporate Tax. It must apply IFRS 16 to its long-term warehouse leases and IFRS 9 to its trade receivables." },
+          { title: "A free zone company claiming QFZP status, revenue AED 4 million", body: "It may use IFRS or IFRS for SMEs, but as a Qualifying Free Zone Person it needs audited financial statements whatever its revenue." },
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "How to Get Your Accounts IFRS-Ready",
+        items: [
+          { title: "Choose your standard", body: "Check your revenue against the AED 3 million and AED 50 million limits, and what your free zone, bank or auditor requires." },
+          { title: "Set your accounting policies", body: "Decide how you recognise revenue, depreciate assets, value stock and provide for bad debts, and apply the same policies every year." },
+          { title: "Keep books on the accrual basis", body: "Record sales and purchases when they happen, with invoices, contracts and bank statements to support every entry." },
+          { title: "Make the year-end adjustments", body: "Book depreciation, accruals and prepayments, the end-of-service liability, stock write-downs and, under full IFRS, leases and expected credit losses." },
+          { title: "Prepare the full financial statements", body: "A full set usually includes a balance sheet, profit and loss statement, statement of changes in equity, cash flow statement and notes." },
+          { title: "Get an audit if needed", body: "The Commercial Companies Law requires an annual audit for every LLC and joint stock company. Corporate Tax also requires audited statements above AED 50 million of revenue and for every Qualifying Free Zone Person. Free zones have their own audit rules." },
+          { title: "Make the tax adjustments", body: "Start from accounting profit and apply the Corporate Tax adjustments in your return." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Filing Corporate Tax from bank statements instead of proper financial statements",
+          "Using the cash basis when revenue is over AED 3 million",
+          "Using IFRS for SMEs when revenue is over AED 50 million",
+          "Recording rent as an expense under full IFRS when IFRS 16 applies",
+          "Not providing for employees' end-of-service benefits",
+          "Recognising revenue on invoicing when control has not passed to the customer",
+          "Changing accounting policies from year to year without a good reason",
+          "Ignoring IFRS 18 and the new IFRS for SMEs until the 2027 year end",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "Is IFRS mandatory in the UAE?", body: "Companies must apply international accounting standards under Article 27 of the Commercial Companies Law, which in practice means IFRS. For Corporate Tax, Ministerial Decision No. 114 of 2023 requires IFRS, with IFRS for SMEs and the cash basis allowed for smaller businesses." },
+          { title: "Can a small business in the UAE use IFRS for SMEs?", body: "Yes. For Corporate Tax, a business with revenue that does not exceed AED 50 million may use IFRS for SMEs instead of full IFRS." },
+          { title: "Can I prepare cash basis accounts in the UAE?", body: "For Corporate Tax, yes, if your revenue does not exceed AED 3 million, or in exceptional circumstances with FTA approval. Your free zone, bank or the Commercial Companies Law may still expect IFRS-based accounts." },
+          { title: "What is the difference between IFRS and IFRS for SMEs?", body: "IFRS for SMEs is a shorter standard for businesses without public accountability. It leaves out topics not relevant to small businesses, simplifies many rules and needs far fewer disclosures. For example, it does not use the IFRS 16 lease model." },
+          { title: "Do free zone companies have to follow IFRS?", body: "For Corporate Tax, yes: the same IFRS rules apply to free zone companies. Each free zone also has its own rules on accounts and audit, so check yours. A Qualifying Free Zone Person needs audited financial statements at any revenue level." },
+          { title: "Does a sole proprietor need IFRS accounts?", body: "For Corporate Tax, once they are a taxable person, when business turnover is over AED 1 million in a calendar year. They then follow the same rules, including the cash basis up to AED 3 million of revenue. Our sole proprietorship tax guide explains this." },
+          { title: "Who needs audited IFRS financial statements for Corporate Tax?", body: "Businesses with revenue over AED 50 million in the tax period, and all Qualifying Free Zone Persons, under Ministerial Decision No. 84 of 2025." },
+          { title: "What is IFRS 18 and when does it apply?", body: "IFRS 18 replaces IAS 1 for annual periods beginning on or after 1 January 2027. It adds required subtotals such as operating profit to the profit and loss statement and requires disclosure of management-defined performance measures." },
+          { title: "Does my LLC need an audit even if Corporate Tax does not require one?", body: "Yes. Article 27(1) of the Commercial Companies Law requires every LLC and joint stock company to have one or more auditors to audit its accounts each year. The Corporate Tax audit rules are separate." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the Commercial Companies Law (Federal Decree-Law No. 32 of 2021, as amended), the Corporate Tax Law, Ministerial Decisions No. 114 of 2023 and No. 84 of 2025, and the standards published by the IFRS Foundation, as we understood them on 16 December 2026. The English texts of UAE legislation are unofficial translations; the Arabic text prevails. Free zone rules differ, and the right accounting policies depend on your business, so confirm your position with your accountant or auditor.",
+      },
+      {
+        type: "cta",
+        heading: "Need IFRS Accounts for Your UAE Business?",
+        body: "Marifah Tax Advisory's experienced accounting and tax professionals can set up your books on IFRS or IFRS for SMEs, prepare your year-end financial statements, coordinate your audit, and prepare and file your Corporate Tax return from them. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW SOLE PROPRIETORSHIP TAX: CORPORATE TAX, VAT AND COMPLIANCE (2026-12-16) ──
   {
     title: "Sole Proprietorship Tax in the UAE: Corporate Tax, VAT and Compliance",
