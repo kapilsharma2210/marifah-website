@@ -10,6 +10,163 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW SOLE PROPRIETORSHIP TAX: CORPORATE TAX, VAT AND COMPLIANCE (2026-12-16) ──
+  {
+    title: "Sole Proprietorship Tax in the UAE: Corporate Tax, VAT and Compliance",
+    seoTitle: "Sole Proprietorship Tax UAE: Corporate Tax & VAT Guide",
+    seoDescription: "A UAE sole proprietor pays Corporate Tax once business turnover tops AED 1 million a year, and registers for VAT once taxable supplies pass AED 375,000.",
+    slug: "sole-proprietorship-tax-uae-corporate-tax-vat",
+    excerpt: "Do you pay tax on a sole proprietorship in the UAE? Corporate Tax applies once your business turnover is over AED 1 million in a calendar year, and VAT registration is required once taxable supplies pass AED 375,000. Here is everything a sole establishment owner must comply with, with deadlines and examples.",
+    category: "Corporate Tax",
+    readTime: "11 min read",
+    updated: "2026-12-16",
+    cover: {
+      src: "/client-meeting.jpg",
+      alt: "Sole establishment owner meeting a tax adviser about Corporate Tax and VAT for a sole proprietorship in the UAE",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "A sole proprietorship (often called a sole establishment in the UAE) is not a separate legal person from its owner. For tax purposes, the owner and the business are one and the same, so the owner is the taxpayer. This decides almost everything about how a sole proprietorship is taxed.\n\nCorporate Tax applies to a sole proprietor only when the total turnover from all their businesses is more than AED 1 million in a calendar year. Below that, there is no Corporate Tax and no need to register for it. VAT works separately: you must register once your taxable supplies go over AED 375,000 in the last 12 months, or are expected to in the next 30 days, even if your turnover is far below AED 1 million.\n\nOn top of that come accounting and record-keeping rules, e-invoicing from 2027, and penalties if you miss a deadline. This guide covers each one in plain English.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Who is the taxpayer: The owner; the owner and the sole proprietorship are one and the same (FTA guide CTGTNP1)",
+          "Corporate Tax threshold: Business turnover over AED 1 million in a calendar year (Cabinet Decision No. 49 of 2023)",
+          "Turnover test: All of the owner's businesses added together",
+          "Not counted: Salary, personal investment income, and property income not earned through a licence",
+          "Corporate Tax rates: 0% on taxable income up to AED 375,000, 9% above it (Cabinet Decision No. 116 of 2022)",
+          "Corporate Tax registration: By 31 March of the year after turnover passes AED 1 million (FTA Decision No. 3 of 2024)",
+          "Tax period: The calendar year, 1 January to 31 December",
+          "Return and payment: Within 9 months of the year end, so by 30 September (Corporate Tax Law Articles 48 and 53)",
+          "Small Business Relief: Revenue of AED 3 million or less, for tax periods ending by 31 December 2029",
+          "VAT registration: Mandatory over AED 375,000 of taxable supplies, voluntary over AED 187,500",
+          "Several sole establishments: One Tax Registration Number for all of them, for both Corporate Tax and VAT",
+          "Records: 7 years for Corporate Tax (Article 56); at least 5 years for VAT",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/sole-proprietorship-tax/sole-proprietorship-tax-uae-corporate-tax-vat.png",
+        alt: "Infographic on sole proprietorship tax in the UAE: Corporate Tax over AED 1 million turnover, VAT registration over AED 375,000, one TRN for all sole establishments, and 2027 deadlines for registration, e-invoicing and returns",
+        caption: "Corporate Tax and VAT rules for a sole proprietorship in the UAE, with the key 2027 dates (law as of 16 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "Sole Proprietorship vs One-Person Company",
+        body: "A sole establishment is a business licence held in the owner's own name. The FTA's guide on the taxation of natural persons (CTGTNP1) says the sole proprietorship and the natural person are one and the same, so the owner is the taxable person, not the business. The FTA's VAT public clarification VATP026 says the same for VAT.\n\nA one-person company, such as a single-owner LLC, is different. It is a separate legal person, even though it has only one owner. VATP026 confirms that its rules for sole establishments do not cover one-person LLCs. A UAE company is a taxable person whatever its turnover. There is no AED 1 million threshold, only the 0% band on the first AED 375,000 of taxable income.\n\nThe same applies in free zones. Only a juridical person can be a Free Zone Person under Article 1 of the Corporate Tax Law, so the 0% regime for Qualifying Free Zone Persons is not available to an individual trading in their own name. Freelancers on a freelance permit are taxed as individuals, as our guide on Corporate Tax for freelancers in the UAE explains.",
+      },
+      {
+        type: "text",
+        heading: "Corporate Tax for a Sole Proprietorship: The AED 1 Million Test",
+        body: "Under Cabinet Decision No. 49 of 2023, an individual is subject to Corporate Tax when the total turnover from their business or business activities in the UAE is more than AED 1 million in a calendar year. Turnover means gross income before any expenses, so this is a revenue test, not a profit test.\n\nAll of your businesses are added together. If you own two sole establishments and also do freelance work, the turnover of all three counts towards the AED 1 million.\n\nThree kinds of income are left out of the test, and out of Corporate Tax: a wage from employment, personal investment income such as dividends or gains on shares held in your own name, and real estate investment income that you do not earn through a licence. Our guide to personal income tax in the UAE explains each of these. If you own property through your sole establishment's licence, the rent is business income and counts.\n\nThe test is applied year by year. Going over AED 1 million in one calendar year makes you a taxable person for that year.",
+      },
+      {
+        type: "text",
+        heading: "Corporate Tax Registration and Returns",
+        body: "A UAE resident individual must apply for Corporate Tax registration by 31 March of the year after the calendar year in which their turnover went over AED 1 million. So if your 2026 business turnover is over AED 1 million, the deadline is 31 March 2027. A non-resident individual has three months from the date they become a taxable person.\n\nYou get one Tax Registration Number (TRN) for all your businesses. If you open another sole establishment later, it uses the same TRN.\n\nFor individuals, the tax period is the calendar year. The return and any tax due must be filed and paid within nine months of the end of the year, which is 30 September of the following year. For 2026, that is 30 September 2027.\n\nOnce registered, you stay registered even if your turnover falls to AED 1 million or less in a later year. The FTA's guide says you must then file a nil return for that year, and you can only deregister once you have stopped all your business activities. Our Corporate Tax deregistration guide explains that process.",
+      },
+      {
+        type: "text",
+        heading: "How the Tax Is Worked Out",
+        body: "Once you are over the threshold, Corporate Tax is charged on your taxable income from the business, not on the turnover. Taxable income up to AED 375,000 is taxed at 0%, and anything above it at 9%.\n\nYou can deduct expenses incurred wholly and exclusively for the business, such as rent for your shop, staff salaries, stock and professional fees. Personal expenses are not deductible. A cost used partly for business and partly for personal purposes can be apportioned, and only the business share deducted.\n\nMoney you take out of the business for yourself is not a deductible expense, even if you call it a salary. Article 33 of the Corporate Tax Law lists amounts withdrawn by an individual taxable person as non-deductible, and the FTA's guide gives an example of exactly this.\n\nIf your revenue is AED 3 million or less, you can elect Small Business Relief in your return. You are then treated as having no taxable income for that year. The revenue for that year and every earlier year must stay within AED 3 million, and the relief applies to tax periods ending on or before 31 December 2029 (Ministerial Decision No. 73 of 2023, as amended by Ministerial Decision No. 131 of 2026). You still have to register and file a return to claim it. Our Small Business Relief guide explains the election.",
+      },
+      {
+        type: "text",
+        heading: "Accounts and Financial Statements",
+        body: "A sole proprietor who is a taxable person must prepare financial statements for the business. The FTA's guide applies the same accounting rules as for companies under Ministerial Decision No. 114 of 2023. These are IFRS, or IFRS for SMEs if turnover does not exceed AED 50 million, and the cash basis of accounting if revenue is below AED 3 million.\n\nAudited financial statements are generally required for Corporate Tax only where revenue is over AED 50 million in the tax period (Ministerial Decision No. 84 of 2025), so most sole proprietors do not need an audit. Our guide to audited financial statements for Corporate Tax covers the details.\n\nA separate bank account for the business makes it much easier to show which income is business turnover and which spending is a business expense.",
+      },
+      {
+        type: "text",
+        heading: "VAT for a Sole Proprietorship",
+        body: "VAT has its own thresholds, and they have nothing to do with the AED 1 million Corporate Tax test. You must register for VAT if your taxable supplies and imports were over AED 375,000 in the last 12 months, or are expected to go over it in the next 30 days. You can register voluntarily if your taxable supplies, imports or taxable expenses are over AED 187,500. The FTA says you must apply within 30 days of becoming required to register, and registration is free.\n\nIf you own more than one sole establishment, you can only have one VAT registration covering all of them. VATP026 says the taxable supplies of the owner and all their sole establishments are added together when testing the AED 375,000 threshold. Our guide to VAT registration requirements in the UAE explains the process.\n\nOnce registered, you charge 5% VAT on standard-rated sales, issue tax invoices within 14 days of the supply, and file VAT returns. The government's u.ae portal says returns are usually quarterly for businesses with turnover below AED 150 million and are due within 28 days of the end of each tax period. You can usually recover the VAT you pay on business costs.",
+      },
+      {
+        type: "text",
+        heading: "E-Invoicing and Other Obligations",
+        body: "The UAE e-invoicing system applies to any person doing business in the UAE, whether or not they are registered for VAT, according to the Ministry of Finance's e-invoicing guidelines (version 2.1). It covers invoices between businesses and to government, not sales to consumers. A business with revenue under AED 50 million must appoint an accredited service provider by 31 March 2027 and start e-invoicing by 1 July 2027. Our e-invoicing guide has the full requirements.\n\nSome sole proprietors have extra obligations. If you import tobacco, energy drinks, sweetened drinks or other excise goods, you must register for Excise Tax, with no threshold. If you work as a real estate agent, a dealer in gold or precious stones, or in another regulated sector, you may also have anti-money laundering duties, which our AML compliance guide covers.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "Turnover of AED 800,000", body: "A sole establishment selling furniture has 2026 turnover of AED 800,000, all standard-rated. It is under AED 1 million, so there is no Corporate Tax for 2026. But its taxable supplies are well over AED 375,000, so the owner must be registered for VAT." },
+          { title: "Turnover of AED 1.4 million", body: "A consultancy run as a sole establishment has 2026 turnover of AED 1,400,000 and taxable income of AED 500,000. The owner must register for Corporate Tax by 31 March 2027 and file by 30 September 2027. Without Small Business Relief, the tax is (500,000 − 375,000) × 9% = AED 11,250. Revenue is under AED 3 million, so the owner can elect Small Business Relief instead and pay no Corporate Tax for 2026." },
+          { title: "Two sole establishments", body: "An owner has a café with turnover of AED 600,000 and a cleaning business with turnover of AED 500,000. Together that is AED 1,100,000, over the AED 1 million threshold, so the owner registers once for Corporate Tax. Both businesses also share one VAT registration, with their taxable supplies added together." },
+          { title: "Salary plus a side business", body: "An employee earns a salary of AED 300,000 and has a licensed design business with turnover of AED 900,000. The salary is not counted, so business turnover is AED 900,000 and there is no Corporate Tax. The design business is still over AED 375,000, so VAT registration is required." },
+          { title: "Paying yourself a salary", body: "A sole proprietor over the threshold pays themselves AED 20,000 a month, AED 240,000 for the year. These are withdrawals by the owner, not a business expense, so the AED 240,000 cannot be deducted when working out taxable income." },
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Compliance Checklist for Sole Proprietors",
+        items: [
+          { title: "Track turnover across all your businesses", body: "Add up every sole establishment and freelance activity each calendar year, leaving out salary, personal investments and property income not earned through a licence." },
+          { title: "Watch the VAT threshold every month", body: "Check your taxable supplies for the last 12 months and the next 30 days. Apply within 30 days of going over AED 375,000." },
+          { title: "Register for Corporate Tax on time", body: "If business turnover passes AED 1 million in a calendar year, apply on EmaraTax by 31 March of the following year." },
+          { title: "Keep proper accounts", body: "Prepare financial statements under IFRS, IFRS for SMEs or, if revenue is under AED 3 million, the cash basis. Keep invoices, contracts and bank statements." },
+          { title: "File and pay every return", body: "File VAT returns within 28 days of each tax period and the Corporate Tax return by 30 September each year, including nil returns once registered." },
+          { title: "Get ready for e-invoicing", body: "Appoint an accredited service provider by 31 March 2027 if you issue invoices to businesses or government." },
+          { title: "Keep records for long enough", body: "Keep Corporate Tax records for 7 years after the end of the tax period, and VAT records for at least 5 years, longer during an audit, dispute or pending refund." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Penalties to Avoid",
+        items: [
+          "Legal basis: Cabinet Decision No. 75 of 2023, as amended (Corporate Tax); Cabinet Decision No. 129 of 2025 (VAT)",
+          "Late Corporate Tax registration: AED 10,000",
+          "Late VAT registration: AED 10,000",
+          "Late Corporate Tax return: AED 500 a month for the first 12 months, then AED 1,000 a month",
+          "Late payment of Corporate Tax or VAT: 14% a year, charged monthly on the unpaid tax",
+          "Required records not kept: AED 10,000 (AED 20,000 if repeated within 24 months)",
+          "Work out your exact figure: Our free UAE Tax Penalty Calculator",
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Thinking that turnover under AED 1 million means no tax duties, when VAT can apply from AED 375,000",
+          "Testing each sole establishment on its own instead of adding them together",
+          "Counting salary or personal rent towards the AED 1 million threshold",
+          "Deducting the owner's own drawings as a salary expense",
+          "Deregistering from Corporate Tax because turnover fell, while the business is still running",
+          "Skipping registration or the return because Small Business Relief will apply",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "Do sole proprietors pay Corporate Tax in the UAE?", body: "Only if their total business turnover is more than AED 1 million in a calendar year. Then the business profit is taxed at 0% up to AED 375,000 and 9% above that." },
+          { title: "Does a sole establishment need to register for Corporate Tax?", body: "Not until the owner's total business turnover goes over AED 1 million in a calendar year. A resident owner must then apply by 31 March of the following year." },
+          { title: "Do I need VAT registration for a sole proprietorship?", body: "Yes, if your taxable supplies and imports go over AED 375,000 in the last 12 months or are expected to in the next 30 days. You can register voluntarily over AED 187,500." },
+          { title: "I own two sole establishments. Do I need two TRNs?", body: "No. A natural person can have only one VAT registration for all their sole establishments, and one Corporate Tax registration for all their businesses. Turnover from all of them is added together." },
+          { title: "Does my salary count towards the AED 1 million?", body: "No. A wage from employment is not business income and is left out of the turnover test, as are personal investment income and property income not earned through a licence." },
+          { title: "Can I deduct the salary I pay myself?", body: "No. Money a sole proprietor takes out of the business is a withdrawal, not an expense, even if it is called a salary." },
+          { title: "Can a sole proprietor claim Small Business Relief?", body: "Yes, if revenue is AED 3 million or less in the tax period and all earlier periods, for tax periods ending by 31 December 2029. You must be registered and elect it in your Corporate Tax return." },
+          { title: "When is the Corporate Tax return due for a sole proprietor?", body: "Within nine months of the end of the calendar year, so by 30 September. The 2026 return and payment are due by 30 September 2027." },
+          { title: "Is a sole proprietorship or an LLC better for tax in the UAE?", body: "They are taxed differently. A sole proprietor only pays Corporate Tax above AED 1 million of turnover, while a company is a taxable person whatever its turnover, with the 0% band on the first AED 375,000. A free zone company may qualify for the 0% Qualifying Free Zone Person regime; an individual cannot. The right choice also depends on liability, licensing and costs, so take advice before changing structure." },
+          { title: "Does e-invoicing apply to a sole proprietor who is not VAT registered?", body: "Yes, for invoices to other businesses or to government. The Ministry of Finance guidelines say e-invoicing applies regardless of VAT registration status. Sales to consumers are outside it." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the Corporate Tax Law (Federal Decree-Law No. 47 of 2022, as amended), Cabinet Decision No. 49 of 2023, FTA Decision No. 3 of 2024, the FTA's guide on the taxation of natural persons (CTGTNP1, November 2023), the VAT Law, FTA public clarification VATP026, Cabinet Decision No. 74 of 2023 as amended by Cabinet Decision No. 17 of 2026, and the Ministry of Finance's e-invoicing guidelines (version 2.1), as we understood them on 16 December 2026. The English texts are unofficial translations; the Arabic text prevails. Your licence type and the way you hold property and investments can change the answer, so check your own position before you register, deregister or change structure.",
+      },
+      {
+        type: "cta",
+        heading: "Running a Sole Establishment in the UAE?",
+        body: "Marifah Tax Advisory's experienced tax professionals can check your turnover against the Corporate Tax and VAT thresholds, register you on EmaraTax, keep your books and prepare your financial statements, file your VAT and Corporate Tax returns, and help you elect Small Business Relief. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW EXCISE TAX ON SWEETENED DRINKS / SUGAR TAX (2026-12-16) ──
   {
     title: "Excise Tax on Sweetened Drinks in the UAE: The Sugar Tax Explained",
