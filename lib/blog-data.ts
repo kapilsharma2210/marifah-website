@@ -10,6 +10,141 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW EXCISE TAX ON SWEETENED DRINKS / SUGAR TAX (2026-12-16) ──
+  {
+    title: "Excise Tax on Sweetened Drinks in the UAE: The Sugar Tax Explained",
+    seoTitle: "UAE Sugar Tax: Excise Tax on Sweetened Drinks (2026)",
+    seoDescription: "UAE excise on sweetened drinks since 2026: AED 1.09/litre at 8 g+ sugar per 100 ml, AED 0.79 at 5 g to under 8 g, AED 0 under 5 g.",
+    slug: "uae-excise-tax-sweetened-drinks-sugar-tax",
+    excerpt: "The UAE sugar tax now depends on how much sugar a drink contains. Since 1 January 2026, excise tax on sweetened drinks is AED 1.09 or AED 0.79 per litre, or nothing at all for low-sugar and diet drinks. Here is who pays it, what is excluded and how to avoid being taxed in the top band.",
+    category: "Excise Tax",
+    readTime: "9 min read",
+    updated: "2026-12-16",
+    cover: {
+      src: "/office-desk.jpg",
+      alt: "Desk with documents for working out UAE excise tax on sweetened drinks under the sugar tax rules",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "Since 1 January 2026, excise tax on sweetened drinks in the UAE is charged per litre, based on how much sugar the drink contains. A drink with 8 g or more of sugar per 100 ml pays AED 1.09 per litre. A drink with 5 g to under 8 g pays AED 0.79 per litre. A drink with under 5 g, or one sweetened only with artificial sweeteners, pays nothing.\n\nThis is often called the UAE sugar tax. It replaced the old flat rate of 50% of the retail price that applied to sweetened and carbonated drinks before 2026. The rules are in Cabinet Decision No. 197 of 2025 on excise goods, excise tax rates and the methods of calculating the excise price, which took effect on 1 January 2026 and repealed Cabinet Decision No. 52 of 2019. The tax itself comes from the Excise Tax Law, Federal Decree-Law No. 7 of 2017, as amended.\n\nThe tax is paid by the business that imports or produces the drinks, not by the shopper at the till. But it is built into the price, so consumers feel it in what they pay.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Legal basis: Cabinet Decision No. 197 of 2025, in force since 1 January 2026",
+          "High sugar (8 g or more per 100 ml): AED 1.09 per litre (Article 10)",
+          "Medium sugar (5 g to under 8 g per 100 ml): AED 0.79 per litre (Article 10)",
+          "Low sugar (under 5 g per 100 ml): AED 0 (Article 10)",
+          "Artificial sweeteners only, or with under 5 g sugar: AED 0 (Article 10)",
+          "No accepted lab report: Taxed in the highest band until reclassified (Article 13)",
+          "Energy drinks: 100% excise, outside the sugar tiers (Articles 8 and 10)",
+          "Ready-to-drink with at least 75% milk or milk substitute: Excluded (Article 7)",
+          "Excise registration threshold: None, for importers and producers",
+          "Excise return: Due by the 15th day after the end of each tax period",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/sweetened-drinks-excise/uae-excise-tax-sweetened-drinks-sugar-tiers.png",
+        alt: "Infographic of UAE excise tax on sweetened drinks: high sugar AED 1.09 per litre, medium sugar AED 0.79 per litre, low sugar and artificially sweetened drinks AED 0, energy drinks 100%",
+        caption: "The UAE sugar tax tiers for sweetened drinks under Cabinet Decision No. 197 of 2025 (law as of 16 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "What Counts as a Sweetened Drink?",
+        body: "Article 7 of Cabinet Decision No. 197 of 2025 defines a sweetened drink as any product with added sugar, artificial sweeteners or other sweeteners that is sold as a drink. It does not matter what form it comes in. Ready-to-drink bottles and cans are covered, and so are concentrates, powders, gels and extracts that are turned into a drink.\n\nThe key word is added. A drink with only its own natural sugar is not a sweetened drink. The FTA confirms that 100% fruit or vegetable juice with no added sugar or sweeteners falls outside the tax, however sweet it tastes.\n\nOnce a drink does have added sugar or sweeteners, all of its sugar counts. The FTA explains that total sugar means the natural sugar plus the added sugar plus any other sweeteners, such as honey. So a juice drink with a little added sugar is measured on its full sugar content, not just the part that was added.",
+      },
+      {
+        type: "text",
+        heading: "Excise Tax on Soft Drinks: How the Tiers Work",
+        body: "The rate depends on the grams of sugar and other sweeteners in every 100 ml of the drink. There are three bands. Drinks at 8 g or more are in the high band at AED 1.09 per litre. Drinks from 5 g to under 8 g are in the medium band at AED 0.79 per litre. Drinks under 5 g are taxed at AED 0.\n\nDiet and zero-sugar drinks sweetened only with artificial sweeteners, such as aspartame, sucralose or stevia-based sweeteners, are taxed at AED 0. The same applies to a drink that has artificial sweeteners plus under 5 g of sugar per 100 ml. If a drink mixes artificial sweeteners with 5 g or more of sugar, it is taxed on its sugar like any other drink.\n\nCarbonated drinks are no longer a separate excise category. A fizzy drink is taxed only if it is a sweetened drink, and then by its sugar content. Plain sparkling water with no sweeteners is not an excise good.\n\nFor concentrates, powders and other forms that are mixed into a drink, Article 10 says the sugar content is worked out on the final drink, following the producer's instructions. If there are no instructions, or they are shown to be wrong, the FTA sets the method. FTA Decision No. 10 of 2025 deals with how sugar and sweetener content is calculated, so check it before you price a concentrate.",
+      },
+      {
+        type: "text",
+        heading: "Drinks Outside the Sugar Tax",
+        body: "Some drinks are left out of the sweetened drinks rules even if they contain sugar. Article 7 excludes ready-to-drink beverages with at least 75% milk, and those with at least 75% milk substitutes, such as plant-based drinks that meet the calcium content set in the decision. It also excludes baby formula, follow-up formula and baby food, drinks for special dietary needs and drinks for medical use that meet the relevant GCC standards.\n\nDrinks prepared in restaurants and similar places and served to customers in open, unsealed containers for drinking straight away are also excluded. A freshly made lemonade or milkshake served in a glass is outside the tax. A sealed bottle sold in the same cafe is not, but the excise on it will normally have been paid already by the importer or producer.\n\nEnergy drinks are taxed separately. They stay at 100% excise, based on the excise price, and are not part of the sugar tiers. Under Article 6, energy drinks include drinks with stimulants such as caffeine, taurine, ginseng or guarana. Drinks with alcohol are also outside the sweetened drinks category.",
+      },
+      {
+        type: "text",
+        heading: "Lab Reports and the Conformity Certificate",
+        body: "Under Article 13 of the decision, a sweetened drink without an accepted lab report on its sugar and sweetener content is taxed in the highest band, AED 1.09 per litre. It can be moved to a lower band once an accepted lab report is submitted. The Ministry of Finance confirmed this when it announced the new model.\n\nIn practice, the FTA has stressed that businesses must submit an approved conformity certificate to avoid their product being treated as a high-sugar drink. According to press reports of the FTA's guidance, this is the Emirates Conformity Certificate for sugar and sweetener content, issued through the Ministry of Industry and Advanced Technology (MoIAT) after testing at an accredited laboratory. The certificate is then uploaded on EmaraTax when the product is registered or updated.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "A full-sugar soft drink", body: "An importer brings in 10,000 litres of a soft drink with 10 g of sugar per 100 ml. That is the high band, so the excise tax is 10,000 × AED 1.09 = AED 10,900." },
+          { title: "The same drink with less sugar", body: "The producer cuts the sugar to 6 g per 100 ml and gets a lab report and certificate showing this. It is now in the medium band, so 10,000 litres cost 10,000 × AED 0.79 = AED 7,900, a saving of AED 3,000." },
+          { title: "A low-sugar version", body: "A version with 4 g of sugar per 100 ml, backed by an accepted certificate, is in the low band. The excise tax on 10,000 litres is AED 0." },
+          { title: "The low-sugar version without a certificate", body: "If the importer of the 4 g drink has no accepted lab report, the FTA treats it as high sugar. The 10,000 litres cost 10,000 × AED 1.09 = AED 10,900 until the classification is corrected." },
+          { title: "One can of a high-sugar drink", body: "A 330 ml can with 9 g of sugar per 100 ml carries 0.33 × AED 1.09 = about AED 0.36 of excise tax. A 24-can case (7.92 litres) carries about AED 8.63." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "Who Pays the Sugar Tax and Who Must Register?",
+        body: "Excise tax is collected from businesses, not from shoppers. Under the Excise Tax Law, a business must register for excise tax if it imports excise goods into the UAE, produces excise goods that are released for consumption in the UAE, stockpiles excise goods in certain cases, or runs an excise warehouse or designated zone. There is no registration threshold, so even a small importer of sweetened drinks has to register.\n\nRegistered businesses file an excise tax return through EmaraTax by the 15th day after the end of each tax period. A shop or cafe that only buys drinks from UAE suppliers, and does not import, produce or stockpile them, is not in these groups, because the excise has already been paid further up the chain and is built into the price the shop pays.\n\nMissing an excise registration, return or payment leads to FTA penalties under Cabinet Decision No. 129 of 2025, the same schedule that covers VAT. Our UAE tax penalties guide lists them, and our penalty calculator works out the amount.",
+      },
+      {
+        type: "numbered",
+        heading: "Steps for Importers and Producers",
+        items: [
+          { title: "List every drink you import or produce", body: "Include each flavour, size and recipe. Each product needs its own classification." },
+          { title: "Check if each one is a sweetened drink or excluded", body: "Look for added sugar or sweeteners, milk content of 75% or more, baby or medical products, and energy drinks, which are taxed at 100% instead." },
+          { title: "Test at an accredited laboratory", body: "Get a lab report on the sugar and sweetener content of each product. For concentrates and powders, the content is measured on the final drink made up as the producer instructs." },
+          { title: "Get the MoIAT conformity certificate", body: "Apply for the sugar and sweetener conformity certificate through MoIAT using the lab report." },
+          { title: "Register or update the product on EmaraTax", body: "Upload the certificate when you register the product or update an existing one, so the FTA records it in the right band." },
+          { title: "File and pay on time", body: "Report the excise on your return by the 15th day after the end of the tax period and keep the lab reports, certificates and import records with your tax records." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Selling a low-sugar drink without a certificate, so it is taxed at AED 1.09 per litre",
+          "Counting only added sugar, when natural sugar also counts once sugar or sweeteners are added",
+          "Assuming all juice is exempt, when only juice with no added sugar or sweeteners is outside the tax",
+          "Treating flavoured milk as excluded when it has less than 75% milk",
+          "Putting energy drinks in the sugar tiers instead of the 100% rate",
+          "Measuring a concentrate or powder as sold, instead of as the final drink",
+          "Changing a recipe without testing again and updating the product on EmaraTax",
+          "Importing sweetened drinks without first registering for excise tax",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "What is the sugar tax in the UAE?", body: "It is the common name for excise tax on sweetened drinks. Since 1 January 2026, the tax depends on the sugar content: AED 1.09 per litre at 8 g or more per 100 ml, AED 0.79 per litre at 5 g to under 8 g, and AED 0 below 5 g." },
+          { title: "How much is excise tax on soft drinks in the UAE?", body: "A sweetened soft drink pays AED 1.09 per litre if it has 8 g or more of sugar per 100 ml, AED 0.79 per litre if it has 5 g to under 8 g, and nothing if it has under 5 g. A 330 ml can in the top band carries about AED 0.36 of excise tax." },
+          { title: "Is the UAE excise tax on sweetened drinks still 50%?", body: "No. The flat 50% rate ended on 31 December 2025. From 1 January 2026, sweetened drinks are taxed per litre based on sugar content under Cabinet Decision No. 197 of 2025." },
+          { title: "Is there excise tax on diet or zero-sugar drinks?", body: "No. Drinks sweetened only with artificial sweeteners are taxed at AED 0, and so are drinks with artificial sweeteners plus under 5 g of sugar per 100 ml." },
+          { title: "Is fruit juice subject to excise tax in the UAE?", body: "Not if it is 100% fruit or vegetable juice with no added sugar or sweeteners, because it is not a sweetened drink. If sugar or sweeteners are added, the juice is taxed on its total sugar, including the natural sugar." },
+          { title: "Is there excise tax on flavoured milk or laban?", body: "Ready-to-drink beverages with at least 75% milk are excluded from the sweetened drinks rules. A sweetened milk drink with less than 75% milk is taxed by its sugar content." },
+          { title: "Are carbonated drinks still taxed in the UAE?", body: "Carbonated drinks are no longer a separate excise category. A fizzy drink is taxed only if it is a sweetened drink, at the rate for its sugar content. Plain sparkling water is not taxed." },
+          { title: "Is there excise tax on energy drinks?", body: "Yes. Energy drinks are taxed at 100% of the excise price. They are outside the sugar tiers, so a sugar-free energy drink is still taxed at 100%." },
+          { title: "What happens if I don't have a lab report for my drink?", body: "The FTA taxes the drink in the highest band, AED 1.09 per litre, until an accepted lab report shows it belongs in a lower band." },
+          { title: "Do restaurants and cafes pay sugar tax on drinks they make?", body: "No. Sweetened drinks prepared in restaurants and similar places and served in open, unsealed containers for drinking straight away are excluded. Sealed drinks they buy in will usually already include excise paid by the importer or producer." },
+          { title: "Do I need to register for excise tax to import drinks into the UAE?", body: "Yes, if you import excise goods such as sweetened drinks or energy drinks. There is no registration threshold for excise tax." },
+          { title: "When is the excise tax return due?", body: "By the 15th day after the end of each tax period, filed through EmaraTax." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects Cabinet Decision No. 197 of 2025, the Excise Tax Law (Federal Decree-Law No. 7 of 2017, as amended) and the FTA's published guidance on the tiered model, as we understood them on 16 December 2026. The English texts published by the Ministry of Finance and the FTA are unofficial translations; the Arabic text prevails. FTA Decision No. 10 of 2025 and the FTA's public clarifications set out the detailed method for calculating sugar content, so check the classification of each product before you price or import it.",
+      },
+      {
+        type: "cta",
+        heading: "Importing or Producing Drinks in the UAE?",
+        body: "Marifah Tax Advisory's experienced tax professionals can review your product list against the sugar tax rules, handle your excise tax registration on EmaraTax, prepare and file your excise and VAT returns, and keep your accounts and tax records in order. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW VAT ON RESIDENTIAL VS COMMERCIAL PROPERTY (2026-12-15) ──
   {
     title: "VAT on Residential vs Commercial Property in the UAE: Sale and Rent",
