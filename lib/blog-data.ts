@@ -10,6 +10,148 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW IFRS FINANCIAL STATEMENTS: BALANCE SHEET, P&L AND CASH FLOW (2026-12-16) ──
+  {
+    title: "IFRS Financial Statements in the UAE: Balance Sheet, P&L and Cash Flow",
+    seoTitle: "IFRS Financial Statements: Balance Sheet, P&L & Cash Flow",
+    seoDescription: "How IFRS shapes the balance sheet, profit and loss and cash flow statement in the UAE, how IFRS 15, 16 and 9 change them, and the IFRS 18 changes from 2027.",
+    slug: "ifrs-financial-statements-balance-sheet-profit-loss-cash-flow-uae",
+    excerpt: "What do IFRS financial statements look like, and how does IFRS change your balance sheet, profit and loss and cash flow statement? A plain-English guide for UAE businesses, with worked examples on leases, bad debts and end-of-service benefits, and the new IFRS 18 layout that applies from 1 January 2027.",
+    category: "Accounting",
+    readTime: "11 min read",
+    updated: "2026-12-16",
+    cover: {
+      src: "/office-workspace.jpg",
+      alt: "Workspace for preparing IFRS financial statements: balance sheet, profit and loss and cash flow statement for a UAE business",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "Under IFRS, a full set of financial statements has a balance sheet (formally the statement of financial position), a statement of profit or loss and other comprehensive income, a statement of changes in equity, a cash flow statement and notes. UAE companies prepare them under IFRS or IFRS for SMEs, and the profit they show is the starting point for Corporate Tax. Our guide to IFRS in the UAE explains which standard applies to you.\n\nIFRS changes what these statements show compared with simple cash bookkeeping. Revenue is recorded when control passes to the customer (IFRS 15). Most leases go on the balance sheet under full IFRS (IFRS 16), which moves rent out of operating costs and into depreciation and interest. Receivables are shown after a provision for expected credit losses (IFRS 9). End-of-service benefits build up as a liability.\n\nFrom 1 January 2027, IFRS 18 replaces IAS 1 for companies using full IFRS. The profit and loss statement gets new categories and required subtotals, and the cash flow statement starts from operating profit, with interest and dividends paid always shown as financing for most companies.",
+      },
+      {
+        type: "checklist",
+        heading: "Key Facts",
+        items: [
+          "Full set of statements: Balance sheet, profit or loss and OCI, changes in equity, cash flows, notes",
+          "Cash flow activities: Operating, investing and financing (IAS 7)",
+          "Revenue: When or as control passes to the customer (IFRS 15)",
+          "Leases (full IFRS): Right-of-use asset and lease liability; short-term and low-value leases may be exempt (IFRS 16)",
+          "Leases (IFRS for SMEs): Old model kept; operating lease payments generally expensed",
+          "Receivables (full IFRS): Shown net of an expected credit loss allowance (IFRS 9)",
+          "IFRS 18 effective date: Annual periods beginning on or after 1 January 2027; replaces IAS 1",
+          "IFRS 18 required subtotals: Operating profit, profit before financing and income taxes, profit",
+          "Cash flow from 2027: Indirect method starts from operating profit (IAS 7 as amended by IFRS 18)",
+          "Interest and dividends from 2027: Paid in financing, received in investing, for most companies",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/ifrs-financial-statements/ifrs-financial-statements-pl-lease.png",
+        alt: "Infographic of IFRS financial statements: the IFRS 18 profit and loss layout with operating profit and profit before financing and income taxes, and how an office lease under IFRS 16 affects the balance sheet, profit and loss and cash flow statement",
+        caption: "The IFRS 18 profit and loss layout and the effect of one office lease on all three statements (illustrative figures; position as of 16 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "The Balance Sheet Under IFRS",
+        body: "The balance sheet shows what the business owns (assets), what it owes (liabilities) and the owners' equity at the year end. Assets and liabilities are normally split into current items, broadly those expected to be settled or used within 12 months, and non-current items.\n\nIFRS adds several items that simple bookkeeping often misses. Under full IFRS, a business that leases an office, warehouse or vehicles shows a right-of-use asset and a lease liability for the present value of the future lease payments. Leases of 12 months or less and leases of low-value assets, such as personal computers and office furniture, may be left off the balance sheet.\n\nTrade receivables are shown after deducting an allowance for expected credit losses, so the figure reflects what the business actually expects to collect. Where a customer has paid in advance, or work has been done but not yet billed, IFRS 15 shows a contract liability or a contract asset.\n\nThe gratuity owed to employees on leaving is shown as a liability that grows each year. Inventory is carried at the lower of cost and net realisable value, so damaged or slow-moving stock is written down.",
+      },
+      {
+        type: "text",
+        heading: "The Profit and Loss Statement Under IFRS",
+        body: "The profit and loss statement is prepared on the accrual basis. Income is recorded when it is earned and costs when they are incurred, whether or not cash has moved.\n\nUnder IFRS 15, revenue follows the transfer of control of goods or services to the customer. A sale of goods is usually recognised on delivery. A long service contract or construction project may be recognised over time as the work is done, rather than when invoices are raised.\n\nUnder full IFRS, the rent on a capitalised lease disappears from the profit and loss statement. In its place come depreciation of the right-of-use asset and interest on the lease liability. Because the interest is highest in the early years, total lease expense is higher at the start of a lease and lower at the end, as the IFRS Foundation's IFRS 16 Effects Analysis explains. EBITDA rises because the whole lease cost moves into depreciation and interest, and operating profit rises because the interest part is now a finance cost.\n\nOther IFRS charges include the expected credit loss on receivables, the annual end-of-service benefit cost, depreciation of property and equipment, and stock write-downs.",
+      },
+      {
+        type: "text",
+        heading: "The New IFRS 18 Profit and Loss Layout From 2027",
+        body: "IFRS 18 Presentation and Disclosure in Financial Statements applies to annual periods beginning on or after 1 January 2027 for companies using full IFRS. It replaces IAS 1. IFRS for SMEs has its own presentation rules.\n\nIncome and expenses are put into five categories: operating, investing, financing, income taxes and discontinued operations. For a typical trading or service company, the operating category holds revenue and the normal costs of running the business. Under paragraph 53 of IFRS 18, income from cash and cash equivalents, such as interest on bank deposits, goes in investing. Under paragraph 60, interest on a plain bank loan goes in financing, and the ACCA's guidance confirms that interest on lease liabilities also goes there.\n\nThree subtotals become compulsory under paragraph 69: operating profit, profit before financing and income taxes, and profit. Operating expenses can be shown by nature, by function or a mix, and the IASB discourages vague labels such as \"other\".\n\nIf the company uses its own performance measures in public, such as adjusted profit, these become management-defined performance measures. According to KPMG, each must be explained in a single note and reconciled to an IFRS figure.",
+      },
+      {
+        type: "text",
+        heading: "The Cash Flow Statement Under IFRS",
+        body: "The cash flow statement shows where cash came from and where it went. IAS 7 splits cash flows into three activities. Operating activities are the main revenue-producing activities. Investing activities are buying and selling long-term assets and investments. Financing activities are changes in equity and borrowings.\n\nOperating cash flow can be shown by the direct method, listing cash received from customers and paid to suppliers and staff. Or it can be shown by the indirect method, which starts from profit and adjusts for non-cash items and changes in working capital.\n\nIFRS 16 changes the picture here too. Lease payments are split: the principal part is shown in financing activities, and the interest part follows the company's interest policy. So operating cash flow is no longer reduced by the full rent on capitalised leases, even though the total cash paid is the same.\n\nFrom 2027, IFRS 18 amends IAS 7 for full IFRS users. The indirect method starts from operating profit instead of total profit. For companies without a specified main business activity, such as most trading and service businesses, interest paid and dividends paid must be shown in financing activities. Interest and dividends received must be shown in investing activities. Before 2027, companies could choose to show these in operating activities, as KPMG and BDO explain.",
+      },
+      {
+        type: "text",
+        heading: "Why Profit Is Not the Same as Cash",
+        body: "Many owners are surprised that a profitable year can leave less cash in the bank. IFRS makes the gap visible.\n\nCredit sales increase profit before the customer pays. Stock bought for next year uses cash without reducing profit. Depreciation and end-of-service charges reduce profit without any cash leaving the business that year. Loan repayments and the principal part of lease payments use cash but are not expenses at all.\n\nThe indirect cash flow statement reconciles the two, line by line, so reading it alongside the profit and loss statement shows exactly where the cash went.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "An office lease under IFRS 16", body: "A company leases an office for three years at AED 120,000 a year, paid at the end of each year, using a 5% rate. At the start it records a right-of-use asset and lease liability of AED 326,790, the present value of the three payments. In year 1, the profit and loss statement shows depreciation of AED 108,930 and interest of AED 16,340, a total of AED 125,270 instead of AED 120,000 rent. Year 2 shows AED 120,086 and year 3 AED 114,644. The three years add up to the same AED 360,000. In the cash flow statement for year 1, AED 103,660 of principal is in financing, and under IFRS 18 the AED 16,340 interest is in financing too. The lease liability at the end of year 1 is AED 223,130." },
+          { title: "Credit sales and expected credit losses", body: "A trading company sells goods worth AED 1,000,000 on credit during the year and collects AED 700,000. Based on its own history of non-payment, it estimates an expected credit loss of 2% on the AED 300,000 still owed, so AED 6,000. Revenue is AED 1,000,000 and there is an impairment charge of AED 6,000 in profit and loss. Receivables are shown at AED 294,000 in the balance sheet. Cash received from customers is AED 700,000." },
+          { title: "End-of-service benefits", body: "A company's end-of-service liability rises by AED 50,000 during the year, and it pays AED 10,000 to an employee who leaves. Profit and loss shows a charge of AED 50,000. The liability in the balance sheet grows by AED 40,000 (AED 50,000 minus AED 10,000 paid). Only the AED 10,000 is a cash outflow, so in the indirect cash flow statement AED 40,000 is added back to profit." },
+          { title: "An IFRS 18 profit and loss statement", body: "A company has revenue of AED 5,000,000 and operating costs of AED 4,200,000, giving operating profit of AED 800,000. Interest on bank deposits of AED 20,000 is investing, so profit before financing and income taxes is AED 820,000. Interest on its bank loan and lease liabilities of AED 56,000 is financing, leaving profit before tax of AED 764,000. If taxable income were also AED 764,000, Corporate Tax would be (764,000 − 375,000) × 9% = AED 35,010, and profit for the year AED 728,990. In practice, taxable income is calculated with adjustments, so it will usually differ from accounting profit." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "IFRS for SMEs: What Is Different",
+        body: "Many UAE small and medium businesses can use IFRS for SMEs, which is allowed for Corporate Tax if revenue does not exceed AED 50 million. It has the same main statements, but some of the rules above do not apply.\n\nThe biggest difference is leases. IFRS for SMEs does not use the IFRS 16 model, and the third edition that applies from 1 January 2027 still does not, as KPMG and the ICAEW confirm. Operating lease payments are generally still an expense in the profit and loss statement, and an operating lease does not appear in the balance sheet as an asset and a liability.\n\nIFRS 18 applies to full IFRS, not to IFRS for SMEs. The third edition of IFRS for SMEs does bring in a simplified version of the IFRS 15 revenue model, so SMEs should still review how and when they recognise revenue before their 2027 year end.",
+      },
+      {
+        type: "text",
+        heading: "How the Statements Feed Into Corporate Tax",
+        body: "Article 20 of the Corporate Tax Law takes the accounting profit or loss as the starting point for taxable income, before the adjustments the law requires. So the IFRS choices above, such as when revenue is recognised, how a lease is accounted for and how much is provided for bad debts, affect when profit is taxed.\n\nThe IFRS 18 changes are mainly about presentation. They move items between lines and subtotals, but do not change total profit, so they should not by themselves change taxable income. The first Corporate Tax returns affected by the new presentation are for financial years starting on or after 1 January 2027. Our guide to audited financial statements for Corporate Tax explains when the statements must be audited.",
+      },
+      {
+        type: "numbered",
+        heading: "Getting Ready for 2027",
+        items: [
+          { title: "Confirm which standard you use", body: "IFRS 18 matters if you use full IFRS. If you use IFRS for SMEs, focus on the third edition's revenue rules." },
+          { title: "Map your profit and loss lines into the new categories", body: "Sort every income and expense line into operating, investing, financing or income taxes, and check the new subtotals." },
+          { title: "Review your cash flow classification", body: "Move interest and dividends paid to financing and interest and dividends received to investing, and start the indirect method from operating profit." },
+          { title: "Check any performance measures you publish", body: "If you report an adjusted profit or similar figure to banks or investors, prepare the note and reconciliation IFRS 18 requires." },
+          { title: "Restate your comparatives", body: "IFRS 18 applies retrospectively, so a calendar-year company will also present its 2026 figures on the new basis in its 2027 statements." },
+          { title: "Update your accounting system and chart of accounts", body: "Make sure the accounts are coded so the new categories and subtotals can be produced automatically." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Expensing rent on a long lease under full IFRS instead of applying IFRS 16",
+          "Applying IFRS 16 under IFRS for SMEs, which does not require it",
+          "Showing receivables at their full value with no expected credit loss allowance under full IFRS",
+          "Recording the end-of-service cost only when an employee leaves",
+          "Recognising revenue on invoicing or on cash receipt instead of when control passes",
+          "Putting lease principal payments in operating activities in the cash flow statement",
+          "Assuming IFRS 18 changes total profit or Corporate Tax, when it mainly changes presentation",
+          "Forgetting to restate 2026 comparatives in the first IFRS 18 statements",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "What are the financial statements under IFRS?", body: "A balance sheet (statement of financial position), a statement of profit or loss and other comprehensive income, a statement of changes in equity, a cash flow statement, and notes, including accounting policies." },
+          { title: "How does IFRS 16 affect the balance sheet?", body: "Under full IFRS, a lessee records a right-of-use asset and a lease liability for most leases, so both total assets and total liabilities increase. Short-term leases and low-value assets may be exempt." },
+          { title: "How does IFRS 16 affect the profit and loss statement?", body: "Rent is replaced by depreciation and interest. Total expense is higher in the early years of a lease and lower later, while operating profit and EBITDA increase." },
+          { title: "How does IFRS 16 affect the cash flow statement?", body: "Total cash paid does not change, but the principal part of lease payments moves to financing activities. Operating cash flow is therefore higher than when the whole payment was rent." },
+          { title: "What does IFRS 18 change in the profit and loss statement?", body: "It adds five categories (operating, investing, financing, income taxes and discontinued operations), makes operating profit and profit before financing and income taxes compulsory subtotals, and requires disclosure of management-defined performance measures." },
+          { title: "What does IFRS 18 change in the cash flow statement?", body: "The indirect method starts from operating profit. For most companies, interest and dividends paid are financing cash flows, and interest and dividends received are investing cash flows, with no choice." },
+          { title: "Does IFRS 18 apply to IFRS for SMEs?", body: "No. IFRS 18 is part of full IFRS. IFRS for SMEs has its own presentation rules, and its third edition also applies from 1 January 2027." },
+          { title: "When does IFRS 18 apply in the UAE?", body: "For annual periods beginning on or after 1 January 2027 for companies using full IFRS, with earlier application allowed. For a calendar-year company, the first statements are for the year ending 31 December 2027." },
+          { title: "Why is my profit different from my cash balance?", body: "Profit is on the accrual basis. Credit sales, stock purchases, depreciation, provisions and loan or lease repayments all make profit and cash differ. The cash flow statement reconciles the two." },
+          { title: "Does IFRS 18 change my Corporate Tax?", body: "It mainly changes presentation, not total profit, so by itself it should not change taxable income. Recognition rules such as IFRS 15, 16 and 9 do affect profit and therefore Corporate Tax timing." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects IFRS 18, IAS 7 as amended by IFRS 18, IFRS 15, IFRS 16, IFRS 9, the IFRS for SMEs Accounting Standard and the UAE Corporate Tax Law, as we understood them on 16 December 2026. The worked examples are simplified illustrations: real lease, credit loss and end-of-service calculations depend on your contracts, data and accounting policies. Confirm the treatment with your accountant or auditor before preparing your financial statements.",
+      },
+      {
+        type: "cta",
+        heading: "Need IFRS Financial Statements Prepared?",
+        body: "Marifah Tax Advisory's experienced accounting and tax professionals can prepare your balance sheet, profit and loss and cash flow statement under IFRS or IFRS for SMEs, set up IFRS 16 lease schedules and end-of-service calculations, get you ready for IFRS 18, and prepare your Corporate Tax return from your accounts. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW IFRS IN THE UAE: ACCOUNTING STANDARDS (2026-12-16) ──
   {
     title: "IFRS in the UAE: Which Accounting Standards Apply and Why",
@@ -65,7 +207,7 @@ export const blogs = [
       {
         type: "text",
         heading: "Full IFRS, IFRS for SMEs or the Cash Basis?",
-        body: "For Corporate Tax, Ministerial Decision No. 114 of 2023 gives three options, depending on your revenue.\n\nFull IFRS is the default and is always allowed. It is required if your revenue is over AED 50 million. A business with public accountability, such as a listed company or a bank, should also use full IFRS, because IFRS for SMEs is not designed for it.\n\nIFRS for SMEs may be used if your revenue does not exceed AED 50 million. Most UAE small and medium businesses choose it because it is simpler and needs fewer disclosures, while still being an accepted international standard.\n\nThe cash basis may be used if your revenue does not exceed AED 3 million, or in exceptional circumstances if you apply to the FTA. On the cash basis, income is recorded when you are paid and expenses when you pay them.\n\nThe cash basis is a Corporate Tax concession. Your statutory accounts under the Commercial Companies Law, and any accounts your free zone authority, bank or auditor asks for, may still need to follow IFRS or IFRS for SMEs. Check what each of them requires before you choose.",
+        body: "For Corporate Tax, Ministerial Decision No. 114 of 2023 gives three options, depending on your revenue.\n\nFull IFRS is the default and is always allowed. It is required if your revenue is over AED 50 million. A business with public accountability, such as a listed company or a bank, should also use full IFRS, because IFRS for SMEs is not designed for it.\n\nIFRS for SMEs may be used if your revenue does not exceed AED 50 million. It is simpler and needs far fewer disclosures, while still being an accepted international standard.\n\nThe cash basis may be used if your revenue does not exceed AED 3 million, or in exceptional circumstances if you apply to the FTA. On the cash basis, income is recorded when you are paid and expenses when you pay them.\n\nThe cash basis is a Corporate Tax concession. Your statutory accounts under the Commercial Companies Law, and any accounts your free zone authority, bank or auditor asks for, may still need to follow IFRS or IFRS for SMEs. Check what each of them requires before you choose.",
       },
       {
         type: "text",
@@ -75,7 +217,7 @@ export const blogs = [
       {
         type: "text",
         heading: "How IFRS Affects Your Accounts",
-        body: "Moving from simple bookkeeping to IFRS changes what your financial statements show. These are the main areas most UAE businesses notice.\n\nRevenue: under IFRS 15, revenue is recognised when, or as, control of the goods or services passes to the customer, not simply when an invoice is raised or cash is received. A long project may be recognised over time as the work is done.\n\nLeases: under full IFRS (IFRS 16), a business that rents an office, warehouse or vehicles for more than 12 months usually records a right-of-use asset and a lease liability in its balance sheet. The rent is replaced in the profit and loss statement by depreciation and interest. IFRS for SMEs does not use this model, even in its new edition.\n\nBad debts: full IFRS (IFRS 9) requires a provision for expected credit losses on receivables, based on the risk of non-payment, not just on debts already known to be bad.\n\nEnd-of-service benefits: the gratuity owed to employees under UAE labour law must be recorded as a liability that builds up over time, not as a cost only when an employee leaves.\n\nInventory: stock is carried at the lower of cost and net realisable value, so slow-moving or damaged stock is written down.\n\nThese changes affect your balance sheet, profit and loss statement and cash flow statement in different ways. Our next guide explains each statement in detail.",
+        body: "Moving from simple bookkeeping to IFRS changes what your financial statements show. These are the main areas most UAE businesses notice.\n\nRevenue: under IFRS 15, revenue is recognised when, or as, control of the goods or services passes to the customer, not simply when an invoice is raised or cash is received. A long project may be recognised over time as the work is done.\n\nLeases: under full IFRS (IFRS 16), a business that rents an office, warehouse or vehicles for more than 12 months usually records a right-of-use asset and a lease liability in its balance sheet. The rent is replaced in the profit and loss statement by depreciation and interest. IFRS for SMEs does not use this model, even in its new edition.\n\nBad debts: full IFRS (IFRS 9) requires a provision for expected credit losses on receivables, based on the risk of non-payment, not just on debts already known to be bad.\n\nEnd-of-service benefits: the gratuity owed to employees under UAE labour law must be recorded as a liability that builds up over time, not as a cost only when an employee leaves.\n\nInventory: stock is carried at the lower of cost and net realisable value, so slow-moving or damaged stock is written down.\n\nThese changes affect your balance sheet, profit and loss statement and cash flow statement in different ways. Our guide to IFRS financial statements in the UAE explains each statement in detail.",
       },
       {
         type: "text",
