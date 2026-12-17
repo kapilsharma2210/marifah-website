@@ -10,6 +10,158 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW RECORD KEEPING RULES: VAT AND CORPORATE TAX (2026-12-17) ──
+  {
+    title: "UAE Record Keeping Rules: How Long to Keep VAT and Corporate Tax Records",
+    seoTitle: "UAE Record Keeping Rules: VAT & Corporate Tax (2026)",
+    seoDescription: "Keep VAT records 5 years, Corporate Tax records 7 years and VAT real estate records 15 years. What to keep, extensions, digital copies and penalties.",
+    slug: "uae-record-keeping-rules-vat-corporate-tax",
+    excerpt: "UAE record keeping rules explained: how long to keep VAT and Corporate Tax records (5, 7 and 15 years), when you must keep them longer, which invoices and books to keep, whether digital copies are enough, and the AED 10,000 penalty.",
+    category: "Tax Procedures",
+    readTime: "9 min read",
+    updated: "2026-12-17",
+    cover: {
+      src: "/document-review.jpg",
+      alt: "Reviewing invoices and accounting records kept for UAE VAT and Corporate Tax record keeping requirements",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "Every business in the UAE must keep accounting records and commercial books, whether or not it is registered for tax. How long you keep them depends on the tax.\n\nFor VAT, a registered business keeps its records for at least 5 years after the end of the tax period they relate to. For Corporate Tax, the period is 7 years after the end of the tax period. VAT records about real estate must be kept for 15 years.\n\nThese are minimums. You must keep records longer if the FTA audits you or gives notice of an audit, if there is a dispute, if you file a voluntary disclosure in the fifth year, or if a refund request is still waiting for a decision. Not keeping the required records costs AED 10,000 per violation, and AED 20,000 for a repeat within 24 months.\n\nIn practice, a company registered for both taxes should keep most records for at least 7 years, because the same invoice usually supports both its VAT return and its Corporate Tax return.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Who must keep records: Anyone conducting business or with an obligation under a tax law (Tax Procedures Law, Article 4)",
+          "VAT records (registered business): 5 years after the end of the tax period (Tax Procedures Executive Regulation, Article 3(1)(a))",
+          "Corporate Tax records: 7 years after the end of the tax period (Corporate Tax Law, Article 56)",
+          "Exempt Persons (Corporate Tax): 7 years for records that prove the exempt status (Article 56(2))",
+          "VAT real estate records: 15 years after the end of the tax period (VAT Executive Regulation, Article 71(2))",
+          "Non-registered persons: 5 years from the end of the calendar year the document was created (Article 3(1)(b))",
+          "Audit, audit notice or dispute: 4 more years; for a dispute, until it is finally settled if later (Article 3(2))",
+          "Voluntary disclosure in the fifth year: 1 more year from submission (Article 3(2)(d))",
+          "Refund application still pending: 2 more years (Cabinet Decision No. 17 of 2026, from 1 April 2026)",
+          "Penalty for not keeping records: AED 10,000 per violation; AED 20,000 for a repeat within 24 months",
+          "Penalty for no Arabic translation when requested: AED 5,000",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/record-keeping/uae-record-keeping-periods.png",
+        alt: "Infographic of UAE record keeping periods: VAT records 5 years, Corporate Tax records 7 years, VAT real estate records 15 years, extra time for audits, disputes, voluntary disclosures and pending refunds, and record keeping penalties",
+        caption: "How long to keep tax records in the UAE, with the main extensions and penalties (position as of 17 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "What Records You Must Keep",
+        body: "The general duty comes from Article 4 of the Tax Procedures Law (Federal Decree-Law No. 28 of 2022). Its Executive Regulation (Cabinet Decision No. 74 of 2023, as amended) lists the basic accounting records and commercial books in Article 2. These include records of payments, receipts, purchases, sales, revenue and expenses, the balance sheet and profit and loss accounts, wage and salary records, fixed asset records, and inventory records, including stock counts.\n\nYou must also keep the documents behind those records: invoices, contracts, licences and correspondence, plus the documents that show how you worked out any tax figure, election or calculation. The FTA can ask for any other information it needs to check your tax position.",
+      },
+      {
+        type: "checklist",
+        heading: "VAT Records (Article 78 of the VAT Law)",
+        items: [
+          "Records of all supplies and imports of goods and services",
+          "All tax invoices and alternative documents you received",
+          "All tax credit notes and alternative documents you received",
+          "All tax invoices and alternative documents you issued",
+          "All tax credit notes and alternative documents you issued",
+          "Goods and services used for non-business purposes, showing the tax paid on them",
+          "Purchases where input tax was not recovered",
+          "Records of exported goods and services",
+          "Adjustments or corrections to accounts or tax invoices",
+          "Reverse charge supplies of crude or refined oil, natural gas or hydrocarbons, with the related declarations",
+          "A tax record showing output VAT, reverse charge VAT, recoverable input VAT, and any corrections",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Corporate Tax Records",
+        body: "Article 56 of the Corporate Tax Law requires a Taxable Person to keep all records and documents that support the figures in its tax return, or that let the FTA readily work out its taxable income. An Exempt Person must keep the records that prove it is exempt. Free zone companies are Taxable Persons, so the rule applies to them too.\n\nIn a press release of 27 August 2025, the FTA named the essential records: the transactions in the tax period, assets (including purchases and disposals), liabilities, and the shares held at the end of the tax period. Other documents depend on your business.\n\nIn practice, keep your financial statements and the ledgers behind them, the workings for each adjustment in your return, loan, shareholder and related party agreements, and the evidence for any relief you claim, such as Small Business Relief. Our guide to audited financial statements for Corporate Tax explains when accounts must be audited.",
+      },
+      {
+        type: "text",
+        heading: "How Long to Keep Records: 5, 7 or 15 Years",
+        body: "For VAT, Article 71(1) of the VAT Executive Regulation points to the periods in the Tax Procedures rules. Under Article 3(1)(a) of the Tax Procedures Executive Regulation, a Taxable Person keeps its records for 5 years after the end of the tax period they relate to. This matches the FTA's normal time limit to audit or assess a period under Article 46 of the Tax Procedures Law, which is also 5 years.\n\nFor Corporate Tax, Article 56 sets 7 years after the end of the tax period, and it applies despite the shorter general rule.\n\nFor real estate, Article 71(2) of the VAT Executive Regulation requires VAT records to be kept for 15 years after the end of the tax period. The Tax Procedures Executive Regulation also has a general 7-year rule for real estate records, counted from the end of the calendar year the document was created, but for VAT the 15-year rule is the one to plan around. Our guide to VAT on residential and commercial property explains how VAT applies to property.\n\nA person who is not a Taxable Person, such as a business below the VAT registration threshold, keeps its documents for 5 years from the end of the calendar year in which each document was created.",
+      },
+      {
+        type: "text",
+        heading: "When You Must Keep Records for Longer",
+        body: "Article 3(2) of the Tax Procedures Executive Regulation adds extra time. If there is a dispute about your tax obligations, you keep the records for 4 more years, or until the dispute is finally settled if that is later. If a tax audit is under way, or the FTA notified you of a planned audit before the normal period ended, you keep them for 4 more years.\n\nIf you file a voluntary disclosure in the fifth year after the end of a tax period, you keep the records for 1 more year from the date you filed it. Since 1 April 2026, Cabinet Decision No. 17 of 2026 adds 2 more years where you filed a refund application in time and the FTA has not yet decided it.\n\nFor Corporate Tax, the safe course is to keep the 7-year records for longer whenever one of these situations applies to the same period.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "A VAT quarter", body: "A VAT-registered trading company files a quarterly return for January to March 2026. The tax period ends on 31 March 2026, so it must keep the VAT records for that quarter until at least 31 March 2031." },
+          { title: "A Corporate Tax year", body: "The same company has a calendar financial year. Its 2026 Corporate Tax period ends on 31 December 2026, so it must keep the records for that year until at least 31 December 2033." },
+          { title: "One invoice, two taxes", body: "A purchase invoice dated February 2026 supports the VAT return for the first quarter of 2026 (keep until 31 March 2031) and the 2026 Corporate Tax return (keep until 31 December 2033). The company should keep it until 31 December 2033." },
+          { title: "An audit notice", body: "Before 31 March 2031, the FTA notifies the company that it plans to audit the first quarter of 2026. The VAT records for that quarter must now be kept for 4 more years, until 31 March 2035." },
+          { title: "A property developer", body: "A developer's VAT records for property sales in the quarter ending 30 June 2026 must be kept for 15 years after that period, until 30 June 2041." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "Can You Keep Records Electronically?",
+        body: "Yes. Under Article 4 of the Tax Procedures Executive Regulation, you can keep the original documents, or keep the information from them as a photocopy or electronic copy. A copy is acceptable if it matches the original, stays available for the whole retention period, can be produced in readable form when the FTA asks, and lets the FTA check your tax position.\n\nSo scanned invoices and cloud accounting are fine, as long as the files are complete and readable and you can still open them years later, even after changing software. For VAT, Article 59(8) of the VAT Executive Regulation allows electronic tax invoices only if you can store a secure copy and the invoice's origin and integrity are guaranteed. Our guide to e-invoicing in the UAE covers the new e-invoicing system.",
+      },
+      {
+        type: "text",
+        heading: "Do Records Have to Be in Arabic?",
+        body: "Under Article 5 of the Tax Procedures Law, records and documents are submitted to the FTA in Arabic, but the FTA may accept another language. Article 5 of the Executive Regulation says the FTA may accept records in English and may ask for some or all of them to be translated into Arabic, by a deadline it sets. You pay for the translation and are responsible for its accuracy.\n\nMost businesses keep their books in English. The risk comes when the FTA asks for a translation during an audit and it is not provided, which carries a penalty of AED 5,000.",
+      },
+      {
+        type: "text",
+        heading: "Penalties for Not Keeping Records",
+        body: "For VAT, the penalties are in Cabinet Decision No. 40 of 2017 as amended by Cabinet Decision No. 129 of 2025, from 14 April 2026. For Corporate Tax, they are in Cabinet Decision No. 75 of 2023 as amended by Cabinet Decision No. 10 of 2024. The record keeping amounts are the same under both.\n\nFailing to keep the required records is AED 10,000 for each violation, and AED 20,000 for each repeat within 24 months of the last violation. Failing to submit records in Arabic when asked is AED 5,000, and failing to help a tax auditor is AED 20,000.\n\nThe bigger cost is often indirect: without an invoice or other evidence, you may lose input VAT or a deduction. Our guide to UAE tax penalties lists every fine.",
+      },
+      {
+        type: "text",
+        heading: "A New Safety Net for Missing Paperwork",
+        body: "The Tax Procedures Law amendment announced on 11 December 2026 gives auditors more flexibility. According to reports in The National and Khaleej Times, documents not provided during an audit can be accepted later if there were reasonable grounds for the delay. Auditors can also decide whether a transaction meets the tax rules on its substance, even where the documents are incomplete or have formal defects.\n\nThis helps businesses with genuine transactions and imperfect paperwork. It does not remove the duty to keep records, and the penalties above still apply.",
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Deleting VAT records after 5 years when they also support a Corporate Tax return that needs 7",
+          "Keeping property-related VAT records for only 5 years instead of 15",
+          "Throwing away records for a period that is under audit or in dispute",
+          "Keeping invoices but not the workings for VAT adjustments or Corporate Tax computations",
+          "Losing data when changing accounting software or closing a cloud account",
+          "Keeping blurry or incomplete scans that cannot be read when the FTA asks",
+          "Assuming a business that is not VAT registered does not need to keep records",
+          "Destroying records straight after deregistering, before the retention period ends",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "How long do I need to keep business records in the UAE?", body: "For tax, at least 5 years after the end of the tax period for VAT, 7 years for Corporate Tax, and 15 years for VAT records about real estate. Keep them longer if there is an audit, an audit notice, a dispute, a fifth-year voluntary disclosure or a pending refund." },
+          { title: "How long should I keep VAT invoices in the UAE?", body: "At least 5 years after the end of the tax period they relate to, or 15 years for real estate. If they also support your Corporate Tax return, keep them for 7 years." },
+          { title: "Is Corporate Tax record keeping 5 years or 7 years?", body: "7 years after the end of the tax period. Article 56 of the Corporate Tax Law sets this despite the 5-year general rule." },
+          { title: "What is the penalty for not keeping records in the UAE?", body: "AED 10,000 for each violation and AED 20,000 for each repeat within 24 months, for both VAT and Corporate Tax." },
+          { title: "Do I need to keep records if I am not registered for VAT?", body: "Yes. Anyone conducting business must keep accounting records and commercial books. A person who is not a Taxable Person keeps documents for 5 years from the end of the calendar year in which each was created." },
+          { title: "Do free zone companies have to keep records for 7 years?", body: "Yes. Free zone companies, including Qualifying Free Zone Persons, are Taxable Persons for Corporate Tax, so Article 56 applies." },
+          { title: "How far back can the FTA audit me?", body: "Normally up to 5 years after the end of the tax period. It can go further if it notified you of an audit before then, and up to 15 years for tax evasion or failure to register." },
+          { title: "Can I throw away records after deregistering?", body: "No. Records for past periods must still be kept for the full period that applies to them." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the Tax Procedures Law and its Executive Regulation as amended by Cabinet Decision No. 17 of 2026, the VAT Law and Executive Regulation, the Corporate Tax Law, and the penalty decisions, as we understood them on 17 December 2026. Details of the December 2026 Tax Procedures Law amendment are based on press reports of the official announcement. English versions of UAE tax legislation are unofficial translations; the Arabic text prevails. Confirm your position with a tax professional before destroying any records.",
+      },
+      {
+        type: "cta",
+        heading: "Need Help Getting Your Records in Order?",
+        body: "Marifah Tax Advisory's experienced tax and accounting professionals can set up your bookkeeping and accounting system, build VAT and Corporate Tax working files for each return, review your records before an FTA audit, and help with voluntary disclosures where errors are found. Ask us about our accounting and bookkeeping, VAT and Corporate Tax services, or contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW IFRS FINANCIAL STATEMENTS: BALANCE SHEET, P&L AND CASH FLOW (2026-12-16) ──
   {
     title: "IFRS Financial Statements in the UAE: Balance Sheet, P&L and Cash Flow",
