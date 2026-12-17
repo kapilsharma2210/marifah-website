@@ -32,18 +32,21 @@ const whoMustRegister = [
   { type: "UAE Mainland LLC", required: "Yes — mandatory" },
   { type: "Free Zone Company", required: "Yes — mandatory" },
   { type: "Branch of Foreign Company", required: "Yes — mandatory" },
-  { type: "Sole Proprietorship", required: "Yes — if commercial" },
-  { type: "Natural Person (individual)", required: "If business income > AED 1M" },
-  { type: "Government Entity", required: "No (unless specified)" },
+  { type: "Individual / sole proprietor / freelancer", required: "If business turnover > AED 1M in a calendar year" },
+  { type: "Government entity", required: "Generally exempt (specific rules apply)" },
 ];
 
 const faqs = [
-  { q: "Is Corporate Tax mandatory for all UAE businesses?", a: "Yes. All UAE businesses with net profit exceeding AED 375,000 must register and file Corporate Tax with FTA. Even exempt businesses must register. Penalties for non-registration start at AED 10,000." },
-  { q: "What is the corporate tax rate in UAE?", a: "0% on taxable income up to AED 375,000. 9% on taxable income above AED 375,000. A 15% rate applies to large multinationals under OECD Pillar Two rules (revenue above AED 3.15 billion)." },
-  { q: "When do I need to file my corporate tax return?", a: "Within 9 months of your financial year-end. For example, if your year ends 31 December 2024, your return is due by 30 September 2025." },
-  { q: "What documents are needed for Corporate Tax registration?", a: "Trade Licence, Emirates ID of owner/manager, Memorandum of Association, financial statements, and EmaraTax portal access. We provide a full checklist after your free consultation." },
-  { q: "Can free zone companies avoid Corporate Tax?", a: "Qualifying Free Zone Persons (QFZPs) can enjoy 0% on qualifying income — but strict FTA conditions apply. Non-qualifying income is taxed at 9%. Our experts assess your eligibility." },
-  { q: "Are dividends and capital gains taxable?", a: "Dividends from UAE subsidiaries and qualifying capital gains on shares are generally exempt under the Participation Exemption — subject to specific conditions." },
+  { q: "Is Corporate Tax registration mandatory for all UAE businesses?", a: "Every UAE company, including mainland LLCs, free zone companies and branches of foreign companies, must register for Corporate Tax with the Federal Tax Authority (FTA) and file a return each year, even if no tax is due. Individuals (including sole proprietors and freelancers) must register when their business turnover exceeds AED 1 million in a calendar year. Late registration carries an AED 10,000 penalty." },
+  { q: "What is the Corporate Tax rate in the UAE?", a: "For resident businesses, taxable income up to AED 375,000 is taxed at 0% and income above AED 375,000 at 9%. A Qualifying Free Zone Person pays 0% on qualifying income and 9% on other taxable income. Separately, large multinational groups with global revenue of EUR 750 million or more may be subject to the 15% Domestic Minimum Top-up Tax." },
+  { q: "When is the Corporate Tax return due?", a: "The return must be filed, and any tax paid, within 9 months of the end of your tax period. For a year ending 31 December 2025 the deadline is 30 September 2026; for a year ending 31 March 2026 it is 31 December 2026." },
+  { q: "What is the penalty for filing a Corporate Tax return late?", a: "AED 500 for each month (or part of a month) of delay in the first 12 months, then AED 1,000 per month after that. Tax paid late attracts a late payment penalty as well." },
+  { q: "What is Small Business Relief and who can claim it?", a: "Resident businesses whose revenue is AED 3 million or less in the tax period, and in every earlier tax period, can elect Small Business Relief and be treated as having no taxable income. It is available for tax periods ending on or before 31 December 2029. It must be elected in the return; it is not automatic. Qualifying Free Zone Persons and members of large multinational groups cannot use it." },
+  { q: "Do free zone companies pay Corporate Tax?", a: "They must register and file. A free zone company that meets all the Qualifying Free Zone Person conditions (adequate substance, qualifying income, the de minimis test, audited financial statements and transfer pricing compliance) pays 0% on qualifying income; other income is taxed at 9%. If a condition is not met, the company loses the 0% rate." },
+  { q: "Do I need audited financial statements for Corporate Tax?", a: "Audited financial statements are required if your revenue in the tax period exceeds AED 50 million, or if you are a Qualifying Free Zone Person. Other businesses must still keep proper financial statements and records." },
+  { q: "How long must I keep Corporate Tax records?", a: "Records and documents that support your Corporate Tax return must be kept for 7 years after the end of the tax period they relate to." },
+  { q: "What documents do you need from me?", a: "Usually your trade licence, Memorandum of Association, the owner's or manager's Emirates ID and passport, your EmaraTax login, and your financial statements or accounting records for the year. We send a full checklist after your free consultation." },
+  { q: "How much do Corporate Tax consultants charge in the UAE?", a: "Our Corporate Tax registration costs AED 499 and return filing starts from AED 1,999, with no hidden charges. Complex cases such as free zone or transfer pricing reviews are quoted after a free consultation." },
 ];
 
 export default function CorporateTaxConsultantsUAE() {
@@ -59,7 +62,7 @@ export default function CorporateTaxConsultantsUAE() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "Service",
-            "name": "Corporate Tax Consultants UAE",
+            "name": "Corporate Tax Consultants in UAE",
             "description": "End-to-end UAE corporate tax consultancy — registration, annual return filing, FTA compliance, and strategic tax advisory for mainland and free zone businesses.",
             "provider": {
               "@type": "ProfessionalService",
@@ -77,12 +80,23 @@ export default function CorporateTaxConsultantsUAE() {
         }}
       />
 
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": faqs.map((f) => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } })),
+          }),
+        }}
+      />
+
       {/* HERO */}
       <section className="relative overflow-hidden border-b border-primary/10">
         <div className="relative h-72 w-full overflow-hidden">
           <img
             src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1600&q=90"
-            alt="Corporate Tax Consultants UAE"
+            alt="Corporate Tax consultants in the UAE reviewing financial documents"
             className="w-full h-full object-cover object-center"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-background/20 via-background/40 to-background/90" />
@@ -101,13 +115,13 @@ export default function CorporateTaxConsultantsUAE() {
                 animate={{ opacity: 1, y: 0 }}
                 className="text-2xl sm:text-3xl md:text-4xl font-bold text-foreground mb-2 leading-tight"
               >
-                Corporate Tax Consultants UAE — End-to-End FTA Compliance
+                Corporate Tax Consultants in UAE
               </motion.h1>
-              <p className="text-muted-foreground text-sm tracking-wide">Registration · Filing · Advisory</p>
+              <p className="text-muted-foreground text-sm tracking-wide">Registration · Return filing · Advisory · Dubai, Abu Dhabi, Sharjah & all Emirates</p>
             </div>
           </div>
           <p className="mt-5 text-muted-foreground leading-relaxed text-sm sm:text-base border-l-2 border-primary/40 pl-4">
-            UAE&apos;s 9% Corporate Tax is live. Registration is mandatory for ALL businesses. We manage your end-to-end FTA compliance — so you never face an AED 10,000 penalty. From AED 499.
+            Every UAE company must register for Corporate Tax and file a return each year, even when no tax is due. Our experienced tax professionals handle registration, returns and reliefs for mainland and free zone businesses, so you avoid the AED 10,000 late registration penalty and late filing fines. Registration from AED 499.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 mt-6">
             <button
@@ -131,7 +145,7 @@ export default function CorporateTaxConsultantsUAE() {
 
         {/* WHAT'S INCLUDED */}
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }}>
-          <h2 className="text-xs font-bold tracking-widest uppercase text-gold mb-5">What&apos;s Included</h2>
+          <h2 className="text-xl sm:text-2xl font-bold text-foreground mb-5">What Our Corporate Tax Consultants Do for You</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {included.map((pt, i) => (
               <div key={i} className="flex items-start gap-3 bg-card border border-primary/10 rounded-xl px-4 py-3 hover:border-primary/30 transition-colors">
@@ -144,14 +158,14 @@ export default function CorporateTaxConsultantsUAE() {
 
         {/* HOW WE HELP */}
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.15 }}>
-          <h2 className="text-xs font-bold tracking-widest uppercase text-gold mb-5">How We Help</h2>
+          <h2 className="text-xl sm:text-2xl font-bold text-foreground mb-5">Our Corporate Tax Services in the UAE</h2>
           <div className="space-y-4">
             {[
               { title: "Corporate Tax Registration — AED 499", body: "We register your business with the FTA for Corporate Tax via the EmaraTax portal. Document preparation, submission, and follow-up all handled. Turnaround: 3–5 working days." },
               { title: "Corporate Tax Return Filing — AED 1,999", body: "We prepare your annual Corporate Tax return based on your audited or management accounts, calculate your taxable income correctly, and file before the FTA deadline." },
               { title: "Tax Impact Assessment", body: "Not sure how Corporate Tax affects your business? We analyse your current financials and project your tax liability — so there are no surprises at year-end." },
               { title: "Free Zone Eligibility Review", body: "Qualifying Free Zone Persons can benefit from a 0% rate on qualifying income. We assess your eligibility and structure your filing accordingly." },
-              { title: "Small Business Relief Election", body: "If your revenue is under AED 3 million, you may qualify to elect Small Business Relief and pay 0% tax. We assess your eligibility and file the election correctly with FTA." },
+              { title: "Small Business Relief Election", body: "If your revenue is AED 3 million or less in the tax period and every earlier one, you may elect Small Business Relief and be treated as having no taxable income (available for tax periods ending on or before 31 December 2029). We check your eligibility and make the election in your return." },
               { title: "Corporate Tax Deregistration", body: "If your business ceases, merges, or no longer meets registration criteria, we manage the full deregistration process with FTA." },
             ].map((sec, i) => (
               <div key={i} className="bg-card border border-primary/10 rounded-2xl p-6 hover:border-primary/25 transition-colors">
@@ -169,7 +183,7 @@ export default function CorporateTaxConsultantsUAE() {
 
         {/* WHO MUST REGISTER */}
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.18 }}>
-          <h2 className="text-xs font-bold tracking-widest uppercase text-gold mb-5">Who Must Register?</h2>
+          <h2 className="text-xl sm:text-2xl font-bold text-foreground mb-5">Who Must Register for Corporate Tax in the UAE?</h2>
           <div className="rounded-2xl border border-primary/20 overflow-hidden">
             <div className="grid grid-cols-2 bg-primary/10 px-4 sm:px-6 py-3 border-b border-primary/20">
               <span className="text-xs font-bold uppercase tracking-widest text-primary">Business Type</span>
@@ -182,12 +196,61 @@ export default function CorporateTaxConsultantsUAE() {
               </div>
             ))}
           </div>
-          <p className="text-xs text-muted-foreground mt-3 pl-1">Important: Registration is mandatory for ALL entities — even if you owe zero tax.</p>
+          <p className="text-xs text-muted-foreground mt-3 pl-1">Registration and an annual return are required even if you owe no tax, for example under Small Business Relief or as a Qualifying Free Zone Person. Read more: <a href="/blog/corporate-tax-registration-deadline-uae" className="text-primary hover:underline">Corporate Tax registration deadlines</a> · <a href="/blog/corporate-tax-for-freelancers-uae-complete-guide" className="text-primary hover:underline">Corporate Tax for freelancers</a>.</p>
+        </motion.div>
+
+        {/* DEADLINES & PENALTIES */}
+        <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.19 }}>
+          <h2 className="text-xl sm:text-2xl font-bold text-foreground mb-5">Corporate Tax Deadlines and Penalties</h2>
+          <div className="rounded-2xl border border-primary/20 overflow-hidden">
+            {[
+              ["Return filing and tax payment", "Within 9 months after the end of your tax period"],
+              ["Year ending 31 March 2026", "Return due by 31 December 2026"],
+              ["Year ending 31 December 2025", "Return due by 30 September 2026"],
+              ["Late registration", "AED 10,000 penalty"],
+              ["Late return", "AED 500 per month for the first 12 months, then AED 1,000 per month"],
+              ["Record keeping", "Keep records for 7 years after the end of the tax period"],
+            ].map(([k, v], i) => (
+              <div key={i} className="grid grid-cols-2 gap-3 px-4 sm:px-6 py-3 border-b border-primary/10 last:border-0 bg-card">
+                <span className="text-sm text-muted-foreground">{k}</span>
+                <span className="text-sm font-semibold text-foreground text-right">{v}</span>
+              </div>
+            ))}
+          </div>
+          <p className="text-xs text-muted-foreground mt-3 pl-1">
+            See every fine in our <a href="/blog/uae-tax-penalties-2026-every-fta-fine-explained-and-what-changed-on-14-april" className="text-primary hover:underline">UAE tax penalties guide</a>, check yours with the <a href="/uae-tax-penalty-calculator" className="text-primary hover:underline">penalty calculator</a>, or use the <a href="/blog/corporate-tax-return-deadline-31-december-2026-checklist" className="text-primary hover:underline">31 December 2026 return checklist</a>.
+          </p>
+        </motion.div>
+
+        {/* HOW TO CHOOSE */}
+        <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.195 }}>
+          <h2 className="text-xl sm:text-2xl font-bold text-foreground mb-5">How to Choose a Tax Consultant in the UAE</h2>
+          <p className="text-sm text-muted-foreground leading-relaxed mb-4">
+            Searching for the top tax consultancy in the UAE usually brings up long lists of firms. These questions help you compare them on what matters for your business:
+          </p>
+          <ul className="space-y-3">
+            {[
+              ["Do they explain the rules in plain language?", "You should understand why you owe tax, or why you don't, before anything is filed."],
+              ["Are the fees fixed and written down?", "Ask for a written quote that says what is included: registration, the return, elections and follow-up questions from the FTA."],
+              ["Do they check reliefs and exemptions?", "Small Business Relief, the Qualifying Free Zone Person rules, losses and the participation exemption can all change what you pay."],
+              ["Do they work from your real records?", "A good consultant reconciles the return to your accounts and keeps the working papers for the 7-year record period."],
+              ["Can they handle VAT and accounting too?", "Corporate Tax, VAT and your books affect each other. One team for all three avoids gaps."],
+              ["How quickly do they respond?", "Deadlines are fixed. Check who will handle your file and how fast they reply."],
+            ].map(([t, b], i) => (
+              <li key={i} className="flex items-start gap-3 bg-card border border-primary/10 rounded-xl px-4 py-3">
+                <CheckCircle className="w-4 h-4 text-primary shrink-0 mt-0.5" />
+                <span className="text-sm"><span className="font-semibold text-foreground">{t}</span> <span className="text-muted-foreground">{b}</span></span>
+              </li>
+            ))}
+          </ul>
+          <p className="text-xs text-muted-foreground mt-3 pl-1">
+            We also help with <a href="/vat-consultancy-dubai" className="text-primary hover:underline">VAT</a>, <a href="/accounting-bookkeeping-services-dubai" className="text-primary hover:underline">accounting and bookkeeping</a>, <a href="/blog/free-zone-corporate-tax-uae-complete-guide" className="text-primary hover:underline">free zone Corporate Tax</a> and <a href="/blog/transfer-pricing-in-the-uae-for-smes-related-parties-and-disclosure" className="text-primary hover:underline">transfer pricing</a>, for businesses in Dubai, <a href="/tax-consultants-abu-dhabi" className="text-primary hover:underline">Abu Dhabi</a>, <a href="/tax-consultants-sharjah" className="text-primary hover:underline">Sharjah</a> and the other Emirates.
+          </p>
         </motion.div>
 
         {/* PRICING */}
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }}>
-          <h2 className="text-xs font-bold tracking-widest uppercase text-gold mb-5">Transparent Pricing</h2>
+          <h2 className="text-xl sm:text-2xl font-bold text-foreground mb-5">Corporate Tax Consultant Fees</h2>
           <div className="rounded-2xl border border-primary/20 overflow-hidden">
             {pricing.map((row, i) => (
               <div key={i} className={`flex items-center justify-between gap-3 px-4 sm:px-6 py-4 border-b border-primary/10 last:border-0 ${row.highlight ? "bg-primary/10" : "bg-card"}`}>
@@ -212,7 +275,7 @@ export default function CorporateTaxConsultantsUAE() {
 
         {/* TESTIMONIALS */}
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.22 }}>
-          <h2 className="text-xs font-bold tracking-widest uppercase text-gold mb-5">What Our Clients Say</h2>
+          <h2 className="text-xl sm:text-2xl font-bold text-foreground mb-5">What Our Clients Say</h2>
           <div className="grid sm:grid-cols-3 gap-4">
             {FEATURED_REVIEWS.slice(0, 3).map((r) => (
               <ReviewCard key={r.id} review={r} clamp />
@@ -226,7 +289,7 @@ export default function CorporateTaxConsultantsUAE() {
 
         {/* FAQ */}
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.24 }}>
-          <h2 className="text-xs font-bold tracking-widest uppercase text-gold mb-5">Frequently Asked Questions</h2>
+          <h2 className="text-xl sm:text-2xl font-bold text-foreground mb-5">Corporate Tax FAQs</h2>
           <div className="space-y-3">
             {faqs.map((faq, i) => (
               <div key={i} className="bg-card border border-primary/10 rounded-2xl overflow-hidden hover:border-primary/25 transition-colors">
@@ -237,11 +300,9 @@ export default function CorporateTaxConsultantsUAE() {
                   <span className="text-sm font-semibold text-foreground pr-4">{faq.q}</span>
                   <ChevronDown className={`w-4 h-4 text-primary shrink-0 transition-transform ${openFaq === i ? "rotate-180" : ""}`} />
                 </button>
-                {openFaq === i && (
-                  <div className="px-5 pb-4">
-                    <p className="text-sm text-muted-foreground leading-relaxed">{faq.a}</p>
-                  </div>
-                )}
+                <div className={`px-5 pb-4 ${openFaq === i ? "" : "hidden"}`}>
+                  <p className="text-sm text-muted-foreground leading-relaxed">{faq.a}</p>
+                </div>
               </div>
             ))}
           </div>
@@ -255,8 +316,8 @@ export default function CorporateTaxConsultantsUAE() {
           className="bg-card border border-primary/20 rounded-2xl p-6 sm:p-8 flex flex-col items-start gap-5"
         >
           <div>
-            <h3 className="text-lg font-bold text-foreground mb-1">Register Your Business for Corporate Tax — Today</h3>
-            <p className="text-sm text-muted-foreground">The FTA is actively issuing penalties for late registration. Don&apos;t risk AED 10,000. Our team registers your business in 3–5 working days.</p>
+            <h3 className="text-lg font-bold text-foreground mb-1">Talk to a Corporate Tax Consultant Today</h3>
+            <p className="text-sm text-muted-foreground">Late registration costs AED 10,000 and late returns are fined every month. Book a free consultation and our team will tell you exactly what your business needs to file, and when.</p>
           </div>
           <div className="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
             <button

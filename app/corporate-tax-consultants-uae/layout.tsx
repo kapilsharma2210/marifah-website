@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Corporate Tax Consultants UAE | Registration & Filing | Marifah Tax Advisory',
-  description: 'UAE Corporate Tax registration, return filing and advisory from AED 499. End-to-end FTA compliance for mainland and free zone businesses.',
+  title: 'Corporate Tax Consultants in UAE & Dubai | Marifah Tax',
+  description: 'Corporate Tax consultants in Dubai and across the UAE: registration from AED 499, return filing, Small Business Relief and free zone reviews. Free consultation.',
   alternates: { canonical: '/corporate-tax-consultants-uae' },
   openGraph: { url: '/corporate-tax-consultants-uae' },
 }

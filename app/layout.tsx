@@ -10,8 +10,8 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Marifah Tax Advisory | Best UAE VAT & Corporate Tax Consultants',
-  description: 'Top-rated UAE tax consultancy. Expert VAT registration, Corporate Tax filing & Accounting services in Dubai, Abu Dhabi & all Emirates. Book a free consultation today.',
+  title: 'UAE Tax Consultants | Corporate Tax, VAT & Accounting | Marifah',
+  description: 'Tax consultancy in Dubai and across the UAE: Corporate Tax registration and returns, VAT, accounting and transfer pricing by experienced tax professionals. Free consultation.',
   generator: 'Marifah Tax Advisory',
   authors: [{ name: 'Marifah Tax Advisory' }],
   creator: 'Marifah Tax Advisory',
