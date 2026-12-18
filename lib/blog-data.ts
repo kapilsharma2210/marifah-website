@@ -10,6 +10,142 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW VAT ON GOLD AND PRECIOUS METALS: REVERSE CHARGE (2026-12-18) ──
+  {
+    title: "VAT on Gold in the UAE: Jewellery, Bullion and the Reverse Charge",
+    seoTitle: "VAT on Gold in the UAE: Jewellery, Bars & Reverse Charge",
+    seoDescription: "Gold jewellery in the UAE carries 5% VAT, 99% pure bullion is zero-rated, and sales between registered dealers use the reverse charge. Rules and examples.",
+    slug: "vat-on-gold-precious-metals-uae-reverse-charge",
+    excerpt: "VAT on gold in the UAE explained: why gold jewellery carries 5% VAT, when gold bars and coins are zero-rated, how the reverse charge works between VAT-registered gold, diamond and jewellery traders, making charges, declarations and invoices.",
+    category: "VAT",
+    readTime: "10 min read",
+    updated: "2026-12-18",
+    cover: {
+      src: "/document-review.jpg",
+      alt: "Reviewing invoices for VAT on gold, jewellery and precious metals sales in the UAE",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "There are three VAT outcomes for gold and precious metals in the UAE, and the right one depends on what you sell and who buys it.\n\nInvestment gold, silver and platinum is zero-rated. This means metal with a purity of 99% or more, in a form traded on global bullion markets, such as standard bars. No VAT is charged when it is sold or imported.\n\nGold jewellery and other precious goods sold to consumers carry VAT at the standard rate of 5%. This covers 22k, 21k and 18k jewellery, diamonds and other gemstones.\n\nWhen one VAT-registered business sells precious metals, precious stones or qualifying jewellery to another VAT-registered business that will resell them or use them to make other precious goods, the reverse charge applies. The seller does not charge VAT. The buyer works out the VAT and declares it in its own VAT return. This comes from Cabinet Decision No. 127 of 2024, in force since 26 February 2025.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Investment precious metals: zero-rated on supply and import (VAT Law, Article 45(8))",
+          "What counts as investment metal: gold, silver and platinum, 99% purity or more, in a form tradable in global bullion markets (VAT Executive Regulation, Article 36)",
+          "Gold jewellery sold to consumers: 5% standard rate on the full selling price",
+          "Reverse charge between registered businesses: Cabinet Decision No. 127 of 2024, in force from 26 February 2025",
+          "Metals covered by the reverse charge: gold, silver, palladium and platinum",
+          "Stones covered by the reverse charge: natural and synthetic diamonds, pearls, rubies, sapphires and emeralds",
+          "Jewellery covered by the reverse charge: only where the precious metal or stones are worth more than the other components",
+          "Buyer's conditions: VAT registered, will resell or manufacture, gives two written declarations before the supply date",
+          "Seller's duties: receive and keep the declarations and verify the buyer's VAT registration",
+          "Exports: the reverse charge does not apply to zero-rated exports (Article 45(1))",
+          "Tax invoice: must state that the buyer accounts for the VAT and cite the legal provision (Executive Regulation, Article 59(1))",
+          "FTA guidance: Public Clarification VATP043 (April 2025), which replaced VATP032",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/gold-vat/uae-vat-gold-precious-metals.png",
+        alt: "Infographic of VAT on gold and precious metals in the UAE: investment gold, silver and platinum zero-rated, reverse charge between VAT-registered dealers under Cabinet Decision No. 127 of 2024, and 5% VAT on jewellery sold to consumers",
+        caption: "The three VAT outcomes for gold and precious metals in the UAE (position as of 18 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "Is There VAT on Gold Bars and Coins in Dubai? (Investment Gold)",
+        body: "Article 45(8) of the VAT Law (Federal Decree-Law No. 8 of 2017) zero-rates the supply or import of investment precious metals. Article 36 of the Executive Regulation says these are gold, silver and platinum that meet two tests. The metal must have a purity of 99% or more, and it must be in a form tradable in global bullion markets.\n\nBoth tests must be met. A 24k gold bar (usually 99.9% or 99.99% pure) bought from a bullion dealer normally passes. Gold coins and small bars qualify only if they meet both tests. A 22k coin is about 91.6% pure, so it fails the purity test and is standard-rated.\n\nTwo points often surprise people. First, 24k jewellery is not investment gold just because of its purity, because jewellery is not normally in a form traded on bullion markets. Second, palladium is not on the Article 36 list, so palladium bars are not zero-rated under this rule, even at high purity.\n\nZero-rated is not the same as exempt. A business selling investment gold is making taxable supplies at 0%, so it can recover the VAT on its costs, subject to the normal rules. Our guide to the difference between VAT exempt and zero-rated supplies explains this in more detail.",
+      },
+      {
+        type: "text",
+        heading: "VAT on Gold Jewellery in the UAE",
+        body: "Gold jewellery bought by a consumer in a UAE shop is a standard-rated supply. The jeweller charges 5% VAT on the full selling price, which usually includes the gold value, the making charge and any stones.\n\nThe same applies to diamonds, other gemstones, and silver or platinum items that fail the investment metal tests. The reverse charge never applies to consumers.\n\nPeople sometimes search for whether VAT on gold in the UAE has been removed. As of 18 December 2026, we have found no change in the law: jewellery sold to consumers is still standard-rated, and investment precious metals are still zero-rated.",
+      },
+      {
+        type: "text",
+        heading: "How the Reverse Charge on Gold and Precious Metals Works",
+        body: "Under Article 2 of Cabinet Decision No. 127 of 2024, when a supplier sells covered goods to a VAT-registered buyer who intends to resell them or use them to produce or manufacture covered goods, the supplier does not account for the VAT or include it in its return. The buyer calculates the VAT and takes on the related obligations.\n\nThe covered goods are wider than under the old rule. The 2018 decision applied only to gold, diamonds and products made mainly of them. The current decision covers gold, silver, palladium and platinum; natural and synthetic diamonds, pearls, rubies, sapphires and emeralds; and jewellery made from any of these, but only where the value of the precious metal or stones is more than the value of the other components.\n\nFor a buyer that makes fully taxable sales, the reverse charge usually has no cash cost. It records the output VAT and, if it is entitled to recover it, the same amount as input VAT in the same return.\n\nThe reverse charge does not apply where the supply is a zero-rated export under Article 45(1) of the VAT Law. Sales to consumers and to buyers who are not VAT registered stay under the normal rules.",
+      },
+      {
+        type: "text",
+        heading: "What If the Buyer Does Not Give the Declarations?",
+        body: "Article 2(4) of the decision says that if the buyer does not give the declarations, the reverse charge does not apply to it. It also says the buyer cannot treat the goods as used for making taxable supplies, which is what normally allows input VAT to be recovered.\n\nIn practice, the supplier should charge 5% VAT in the normal way, and the buyer risks losing the right to recover it, turning VAT into a real cost. Get the declarations on file before the first delivery.",
+      },
+      {
+        type: "text",
+        heading: "Making Charges: Reverse Charge or 5% VAT?",
+        body: "The reverse charge applies to supplies of goods. It does not cover separate services, such as crafting or making jewellery.\n\nFTA Public Clarification VATP043, as summarised by several UAE advisers, explains that where a single price covers the precious goods and the making work, and the goods are the main part of what is supplied, the whole price can be treated as one supply under the reverse charge. Where the making charge is invoiced separately, it is a separate supply of services. The supplier charges 5% VAT on it, and only the goods part falls under the reverse charge.\n\nIf you have applied the reverse charge to separately invoiced making charges in past returns, the error may need correcting. Our voluntary disclosure guide explains how corrections work.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "Wholesaler to registered retailer", body: "A VAT-registered wholesaler sells 22k jewellery stock worth AED 200,000 to a VAT-registered retailer that will resell it. The retailer gave both declarations before the sale, and the wholesaler checked its TRN. The wholesaler's invoice shows AED 200,000 with no VAT and states that the buyer accounts for the VAT. The retailer declares output VAT of AED 10,000 (5% of AED 200,000) and, as a fully taxable business, recovers AED 10,000 as input VAT in the same return. Net VAT to pay on this purchase: nil." },
+          { title: "Retailer to a consumer", body: "The retailer sells a necklace to a shopper for AED 15,000 before VAT, including the making charge. This is a standard-rated sale. VAT is AED 750 (5% of AED 15,000), so the shopper pays AED 15,750." },
+          { title: "Making charge invoiced separately", body: "A wholesaler invoices a registered retailer for gold items of AED 50,000 and a separate making charge of AED 4,000. The gold falls under the reverse charge: the retailer accounts for AED 2,500 (5% of AED 50,000). The making charge is a separate service, so the wholesaler charges AED 200 VAT (5% of AED 4,000)." },
+          { title: "No declarations on file", body: "In the first example, the retailer forgets to send the declarations before delivery. The reverse charge does not apply, so the wholesaler charges AED 10,000 VAT. Under Article 2(4), the retailer cannot treat the goods as used for taxable supplies, so it risks being unable to recover that AED 10,000." },
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "How to Set Up the Reverse Charge Correctly",
+        items: [
+          { title: "Classify your products", body: "Sort what you sell into investment metal, covered precious goods and qualifying jewellery, and items that are not covered." },
+          { title: "Collect the declarations", body: "Ask each registered trade customer for the two written declarations (registration, and resale or manufacturing purpose) before the first supply. Keep them on file." },
+          { title: "Verify the TRN", body: "Check each customer's VAT registration with the FTA's verification service and keep proof." },
+          { title: "Fix your invoices", body: "Use a full tax invoice stating that the buyer accounts for the VAT, with the legal reference. Charge 5% VAT on any separately invoiced making charge." },
+          { title: "Update your VAT return process", body: "Sellers leave the VAT on reverse charge sales out of their output tax. Buyers record the reverse charge VAT as output tax and claim it as input tax where they are entitled to." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "Two Other Rules Gold Traders Should Know",
+        body: "The first is the new cash payment rule for input VAT. From 1 January 2027, Ministerial Decision No. 256 of 2026 stops businesses from recovering input VAT on a purchase over AED 100,000 paid in cash, or once cash-paid purchases go over AED 1 million in any 12 months in a row. Gold trading often involves cash, so check how this affects your purchases before the new year. Our guide to the AED 100,000 cash payment limit has the details.\n\nThe second is the anti-money laundering (AML) regime. Dealers in precious metals and stones are Designated Non-Financial Businesses and Professions (DNFBPs) under the UAE's AML law. Dealers must register on goAML and report cash transactions of AED 55,000 or more, among other duties. Our AML compliance guide explains what is required.",
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Applying the reverse charge without the buyer's written declarations on file before the supply",
+          "Using the reverse charge for sales to consumers or to unregistered businesses",
+          "Applying the reverse charge to separately invoiced making charges",
+          "Treating 24k jewellery or 22k coins as zero-rated investment gold",
+          "Treating palladium bars as zero-rated investment metal",
+          "Applying the reverse charge to jewellery where the stones and metal are worth less than the other parts",
+          "Leaving the reverse charge statement off the tax invoice",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "Is there VAT on gold in the UAE?", body: "It depends on the item and the buyer. Gold jewellery sold to consumers carries 5% VAT. Investment gold of 99% purity or more, in a bullion-tradable form, is zero-rated. Sales of gold between VAT-registered traders that meet the conditions use the reverse charge." },
+          { title: "Is there VAT on 24k gold in the UAE?", body: "24k gold bars and similar bullion that meet the 99% purity and bullion-tradable tests are zero-rated. 24k jewellery is not normally in a bullion-tradable form, so it is usually standard-rated at 5% when sold to consumers." },
+          { title: "Is there VAT on 22k gold in the UAE?", body: "Yes. 22k gold is about 91.6% pure, below the 99% test for investment gold. 22k jewellery and coins sold to consumers carry 5% VAT." },
+          { title: "Has VAT on gold been removed in the UAE?", body: "No. As of 18 December 2026, we have found no change removing VAT on gold. Jewellery sold to consumers is standard-rated, investment precious metals are zero-rated, and the reverse charge applies between registered traders." },
+          { title: "Is VAT charged on making charges for gold jewellery?", body: "Yes. Consumers pay 5% VAT on the full price, including making charges. Between registered traders, a separately invoiced making charge carries 5% VAT; see the making charges section above." },
+          { title: "What declarations does the buyer need to give?", body: "Two written declarations before the date of supply: one confirming that it will resell the goods or use them to produce or manufacture covered goods, and one confirming that it is registered for VAT with the FTA." },
+          { title: "Does the reverse charge apply to gold exports?", body: "No. It does not apply where the supply is zero-rated as an export under Article 45(1) of the VAT Law." },
+          { title: "What must a reverse charge tax invoice show?", body: "A full tax invoice with the usual details, plus a statement that the buyer is required to account for the VAT and a reference to the relevant provision of the VAT Law (Executive Regulation, Article 59(1))." },
+          { title: "Is VAT on silver and platinum treated like gold?", body: "Largely, yes. Silver and platinum of 99% purity or more in a bullion-tradable form are zero-rated, and both are covered by the reverse charge between registered traders. Palladium is covered by the reverse charge but not by the investment metal zero rate." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the VAT Law (Federal Decree-Law No. 8 of 2017, as amended), its Executive Regulation (Cabinet Decision No. 52 of 2017, as amended up to Cabinet Decision No. 149 of 2026), Cabinet Decision No. 127 of 2024 and FTA guidance as we understood them on 18 December 2026. The points on making charges are based on advisers' summaries of FTA Public Clarification VATP043. English versions of UAE tax legislation are unofficial translations; the Arabic text prevails. Get advice on your own transactions before changing how you invoice.",
+      },
+      {
+        type: "cta",
+        heading: "Trading Gold, Diamonds or Jewellery?",
+        body: "Marifah Tax Advisory's experienced tax professionals can review how you apply VAT to bullion, jewellery and making charges, set up reverse charge declarations and TRN checks, correct your invoices, prepare and file your VAT returns, and help with voluntary disclosures where past errors are found. Ask us about our VAT consultancy and VAT return filing services, or contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW RECORD KEEPING RULES: VAT AND CORPORATE TAX (2026-12-17) ──
   {
     title: "UAE Record Keeping Rules: How Long to Keep VAT and Corporate Tax Records",
