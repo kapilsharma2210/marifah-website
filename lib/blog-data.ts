@@ -10,6 +10,142 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW FTA RECONSIDERATION REQUEST GUIDE (2026-12-23) ──
+  {
+    title: "FTA Reconsideration Request: How to Challenge a Penalty or Tax Decision",
+    seoTitle: "FTA Reconsideration Request UAE: Steps and Deadlines",
+    seoDescription: "Disagree with an FTA penalty or tax assessment? See how to file a reconsideration request on EmaraTax, the 40 business day limit and what comes next.",
+    slug: "fta-reconsideration-request-uae",
+    excerpt: "If you disagree with an FTA penalty or tax assessment, you have 40 business days to ask for a reconsideration. Here is who can file, what to send, how to submit it on EmaraTax, and what to do if the FTA says no.",
+    category: "Tax Procedures",
+    readTime: "10 min read",
+    updated: "2026-12-23",
+    cover: {
+      src: "/client-meeting.jpg",
+      alt: "Discussing the grounds for an FTA reconsideration request in the UAE",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "A reconsideration request asks the Federal Tax Authority (FTA) to look again at a decision it made about you. It can be a penalty, a tax assessment or another official decision, such as a refused refund. You submit it on EmaraTax, it is free, and you must give your reasons.\n\nYou have 40 business days from the date you were notified of the decision (Article 29 of the Tax Procedures Law, Federal Decree-Law No. 28 of 2022, as amended). The FTA then has 40 business days to decide and 5 more to tell you the result.\n\nThis step matters because you cannot skip it. The Tax Disputes Resolution Committee will not accept your objection unless you have asked the FTA for a reconsideration first.",
+      },
+      {
+        type: "checklist",
+        heading: "FTA Reconsideration Request at a Glance",
+        items: [
+          "What you can challenge: any FTA decision about you, or part of it. General enquiries, complaints and clarifications do not count as decisions (Article 29(1); FTA service page)",
+          "Your deadline: 40 business days from notification (Article 29(1))",
+          "Counting the days: the day of notification is not counted. If the last day is not a business day, it moves to the next one (Article 49)",
+          "Where to file: EmaraTax, with UAE Pass (FTA service page)",
+          "FTA fee: none (FTA service page)",
+          "Who can file: you, a registered Tax Agent or your Legal Representative. For a Tax Group, the Representative Member (FTA service page)",
+          "FTA decision: within 40 business days, plus 5 to notify you (Article 29(2))",
+          "Possible extension for the FTA: 20 business days (Cabinet Decision No. 74 of 2023, Article 25)",
+          "Next step if refused: Tax Disputes Resolution Committee within 40 business days, with the tax paid in full (Article 32)",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/fta-reconsideration/fta-reconsideration-request-steps-deadlines-uae.png",
+        alt: "Infographic of the four stages of challenging an FTA decision in the UAE: optional Tax Assessment Review, reconsideration request, Tax Disputes Resolution Committee and court, with the 40 business day deadline for each",
+        caption: "The route for challenging an FTA decision (Tax Procedures Law as of 23 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "Reconsideration, Assessment Review or Penalty Waiver?",
+        body: "These three requests are often confused. Choose the one that matches your reason.\n\nAsk for a reconsideration if you think the FTA decision is wrong in fact or in law. You can use it for any FTA decision.\n\nA Tax Assessment Review is optional and covers only a tax assessment and its related penalties (Article 28). It suits technical, calculation or audit procedure errors. Officials who were not on the audit team check the assessment, using the information you gave during the audit. The FTA's clarification TAXP008 says to send it to AssessmentReview@tax.gov.ae. If you have new documents, use a reconsideration instead. You can still ask for a reconsideration after a review, but not while the review is pending.\n\nAsk for a penalty waiver if you accept that the violation happened but had a serious reason. Cabinet Decision No. 105 of 2021 lists cases such as the owner's illness or death, or a failure in the FTA's or a payment system. The waiver is a separate service on EmaraTax, and the FTA says it can take up to 110 business days.\n\nIf your penalty is for late Corporate Tax registration, check the FTA's waiver initiative first. The penalty is cancelled if you file your first return or annual declaration within seven months of the end of your first tax period.",
+      },
+      {
+        type: "numbered",
+        heading: "How to File an FTA Reconsideration Request",
+        items: [
+          { title: "Write down the date you were notified", body: "Look at the FTA email, text message or EmaraTax notice. You count as notified once the FTA has sent the notice to the contact details you registered (Article 11), even if you did not open it. Keep those details up to date." },
+          { title: "Count 40 business days", body: "Business days exclude weekends and official holidays of the Federal Government. Aim to file at least a week early." },
+          { title: "Read the decision carefully", body: "Note the reference number, the tax period, the amount and the reason or article the FTA used. If one decision covers several penalties, decide which ones you are challenging." },
+          { title: "Collect your evidence", body: "Useful documents include the return or application you filed, submission receipts, payment proof, invoices, contracts, accounting records and messages with the FTA. The FTA also asks for any tax advice you received on the matter." },
+          { title: "Write your grounds", body: "Set out the facts in date order, then the rule you rely on, then what you want: cancel the decision, reduce it or change a part. Link each point to a document." },
+          { title: "Submit it on EmaraTax", body: "Log in, open the Taxable Person Profile, go to Other Services, choose Reconsiderations and then New Request. Files can be Word, Excel, PDF, JPG or PNG, up to 5 MB each. You do not need to be registered for tax, but you need an online profile." },
+          { title: "Do not leave it as a draft", body: "A saved draft is not a submitted request. The FTA cancels drafts that are not completed within the legal time limit. Submit, then save the reference number and the confirmation." },
+          { title: "Follow up", body: "Diarise the FTA's decision date, and check EmaraTax and your email for questions from the FTA." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "Who Can Submit the Request for You",
+        body: "The FTA's service page is clear on this. You can file yourself, or a registered Tax Agent or your Legal Representative can file for you. A tax adviser who is not a registered Tax Agent cannot submit the request on your behalf.\n\nAn adviser can still help you understand the decision, organise your documents and prepare your request, which you then submit from your own EmaraTax account.",
+      },
+      {
+        type: "text",
+        heading: "Should the Request Be in Arabic?",
+        body: "Article 5 of the Tax Procedures Law says that documents for the FTA should be in Arabic. It also lets the FTA accept other languages and ask for an Arabic translation. The Executive Regulation says the FTA may accept documents in English.\n\nThe UAE Government portal says a reconsideration request must be in Arabic, while the FTA's own service page does not mention a language rule. The safest choice is to write the request in Arabic and have translations of your key documents ready. If you translate a document, you are responsible for its accuracy and cost.",
+      },
+      {
+        type: "text",
+        heading: "New Evidence and Late Requests",
+        body: "What if you did not give the auditor a document in time? A change to the law that applies from 10 November 2026 says the FTA may accept it at the reconsideration stage, if there were reasonable grounds that prevented you from giving it during the audit (Article 29(5)). Explain the reason and prove it.\n\nIf you miss the 40 business days, you can ask for an extension. FTA Decision No. 1 of 2025 allows this in limited cases, and you need evidence. Examples are a serious illness or accident of the authorised signatory, a death in the close family, a business disruption outside your control, records damaged in a disaster, or a failure in the FTA's systems.\n\nThe FTA must refuse an extension if the reason is that you did not know the rules, your agent or representative was late, the subject was complex, or you were busy running the business.",
+      },
+      {
+        type: "text",
+        heading: "Do You Have to Pay While You Wait?",
+        body: "You do not have to pay the disputed tax to file a reconsideration request. But the law does not say that a request stops the due date or late payment penalties, so these can keep growing if the FTA keeps its decision. That is why it can make sense to pay the tax first and argue afterwards.\n\nYou will need to pay the tax in full before the next stage anyway. The Committee does not accept an objection if the related tax is unpaid (Article 32(2)). The current law mentions the tax only. Some older official web pages say that penalties must be paid too, so confirm this before you file.",
+      },
+      {
+        type: "text",
+        heading: "What Happens If the FTA Refuses?",
+        body: "You can object to the Tax Disputes Resolution Committee, which sits under the Ministry of Justice and is chaired by a member of the judicial authority. You have 40 business days from the date you were notified of the FTA's decision. If the FTA does not decide in time, the Committee can also look at your request (Article 31(2)).\n\nThe Committee has 20 business days to decide, which it can extend by 60, and 5 more to notify you. If the tax and penalties together are AED 100,000 or less, its decision is final (Article 33).\n\nAbove that amount, you or the FTA can go to court within 40 business days. You must show that the tax is paid in full and that at least 50% of the penalties is paid or covered by an approved bank guarantee (Article 36).",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "Counting the deadline", body: "A company is notified of a penalty on Tuesday 5 January 2027. Day one is Wednesday 6 January. If there is no official holiday in between, day 40 is Tuesday 2 March 2027." },
+          { title: "A late payment penalty with proof of payment", body: "A trader paid his VAT on the due date, but it was matched to a different period. He asks for a reconsideration and attaches the bank confirmation, the payment reference and his EmaraTax statement. The point is one of fact, and the documents prove it." },
+          { title: "An assessment with a calculation error", body: "An audit counts the same invoice of AED 200,000 twice, which adds AED 10,000 of VAT. The company gave the auditor all the documents. It can ask for a Tax Assessment Review first, and for a reconsideration later if it disagrees with the result." },
+          { title: "A dispute of AED 60,000", body: "The FTA refuses a request about AED 40,000 of VAT and AED 20,000 of penalties. The company pays the AED 40,000 and objects to the Committee. The total is below AED 100,000, so the Committee's decision is final." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Counting from the day you read the notice, not from the day you were notified",
+          "Sending a complaint or an enquiry when you need a reconsideration request",
+          "Writing that the penalty is unfair without giving facts, a legal reason or documents",
+          "Asking for a reconsideration when you accept the mistake and really need a waiver",
+          "Leaving the application as a draft",
+          "Assuming that late payment penalties stop while you wait",
+          "Going to the Committee or court without a reconsideration first",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "What is an FTA reconsideration request?", body: "It is a formal request to the FTA to review its own decision about you, such as a penalty or a tax assessment. You must give reasons and file within 40 business days of being notified." },
+          { title: "How long does an FTA reconsideration take?", body: "The FTA has 40 business days to decide and 5 business days to notify you. It can extend the decision period by 20 business days if it needs more time." },
+          { title: "Is there a fee for a reconsideration request?", body: "No. The FTA lists the service as free." },
+          { title: "Can I appeal an FTA penalty?", body: "Yes. Start with a reconsideration request. If the FTA keeps the penalty, you can object to the Tax Disputes Resolution Committee, and larger disputes can then go to court." },
+          { title: "What is the difference between a penalty waiver and a reconsideration?", body: "A reconsideration says that the decision is wrong. A waiver accepts the violation and asks the FTA to remove the penalty because of a reason listed in Cabinet Decision No. 105 of 2021." },
+          { title: "Can I file after the 40 business days?", body: "Only if the FTA accepts an extension under FTA Decision No. 1 of 2025. You need evidence of a listed reason. Not knowing the rules or being busy is not accepted." },
+          { title: "Do I need a tax agent to file?", body: "No. You can file yourself. If someone else submits it for you, that person must be a registered Tax Agent or your Legal Representative." },
+          { title: "Can I send new documents with my request?", body: "Yes. If they relate to an audit and you did not give them at the time, the FTA may accept them if you had reasonable grounds." },
+          { title: "What if the FTA does not reply?", body: "The Tax Disputes Resolution Committee can decide a reconsideration request that the FTA did not decide within the legal period." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the Tax Procedures Law as amended up to Federal Decree-Law No. 15 of 2026, its Executive Regulation, FTA Decision No. 1 of 2025 and the FTA's service pages, as we understood them on 23 December 2026. English texts are unofficial translations, and the Arabic text prevails. Deadlines are strict, so check yours as soon as you receive a decision.",
+      },
+      {
+        type: "cta",
+        heading: "Received an FTA Penalty or Assessment?",
+        body: "Marifah Tax Advisory's experienced tax professionals can review the FTA's decision, tell you whether you have good grounds, help you organise the evidence and prepare the request for you to submit on EmaraTax. We can also correct the VAT or Corporate Tax returns behind it. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW DEDUCTIBLE AND NON-DEDUCTIBLE EXPENSES (2026-12-23) ──
   {
     title: "Deductible and Non-Deductible Expenses Under UAE Corporate Tax",
