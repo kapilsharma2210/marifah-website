@@ -10,6 +10,181 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW UAE TAX CALENDAR 2027 (2026-12-23) ──
+  {
+    title: "UAE Tax Calendar 2027: VAT, Corporate Tax and E-Invoicing Deadlines",
+    seoTitle: "UAE Tax Calendar 2027: VAT & Corporate Tax Deadlines",
+    seoDescription: "Every key UAE tax deadline for 2027: VAT return due dates (monthly and quarterly), Corporate Tax returns by year-end, e-invoicing, registration and penalties.",
+    slug: "uae-tax-calendar-2027-vat-corporate-tax-deadlines",
+    excerpt: "All the main UAE tax dates for 2027 in one place: VAT return due dates for monthly and quarterly filers, Corporate Tax deadlines for each financial year-end, e-invoicing start dates, registration deadlines, and what happens if you are late.",
+    category: "Tax Procedures",
+    readTime: "10 min read",
+    updated: "2026-12-23",
+    cover: {
+      src: "/office-desk.jpg",
+      alt: "Office desk of a UAE business planning its 2027 tax calendar and filing deadlines",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "VAT returns are due by the 28th day after the end of your tax period. Corporate Tax returns are due nine months after the end of your financial year. In both cases, the tax must be paid by the same date.\n\nThe first VAT date of 2027 is Thursday 28 January, for periods ending 31 December 2026. If your financial year ends on 31 December 2026, your Corporate Tax return is due by Thursday 30 September 2027.\n\nE-invoicing also starts in 2027. Businesses with revenue of AED 50 million or more go live on 1 January. Smaller businesses must appoint a service provider by 31 March and go live on 1 July.",
+      },
+      {
+        type: "checklist",
+        heading: "Key UAE Tax Dates in 2027",
+        items: [
+          "1 January: e-invoicing starts for businesses with revenue of AED 50 million or more",
+          "1 January: input VAT can no longer be recovered on cash purchases over the new limits (Ministerial Decision No. 256 of 2026)",
+          "28 January: VAT return for periods ending 31 December 2026",
+          "31 March: Corporate Tax registration for UAE resident individuals whose 2026 business turnover was over AED 1 million",
+          "31 March: businesses with revenue below AED 50 million, and government entities, must appoint an e-invoicing service provider",
+          "31 March: Corporate Tax return for years ended 30 June 2026",
+          "30 June: last customs clearance date for the small imports exclusion from e-invoicing",
+          "1 July: e-invoicing starts for businesses with revenue below AED 50 million",
+          "30 September: Corporate Tax return for years ended 31 December 2026",
+          "1 October: e-invoicing starts for government entities",
+          "30 October: extra auditor's report for free zone distributors with a 31 December 2026 year-end (FTA Decision No. 6 of 2026)",
+          "31 December: Corporate Tax return for years ended 31 March 2027",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/tax-calendar-2027/uae-tax-calendar-2027.png",
+        alt: "UAE tax calendar 2027 infographic with VAT return due dates for each month, Corporate Tax return deadlines and e-invoicing start dates",
+        caption: "UAE tax calendar for 2027: VAT, Corporate Tax and e-invoicing dates (position as of 23 December 2026).",
+      },
+      {
+        type: "checklist",
+        heading: "VAT Return Due Dates 2027 (Monthly and Quarterly)",
+        items: [
+          "Period ending 31 December 2026: Thursday 28 January 2027",
+          "Period ending 31 January: Sunday 28 February, moves to Monday 1 March",
+          "Period ending 28 February: Sunday 28 March, moves to Monday 29 March",
+          "Period ending 31 March: Wednesday 28 April",
+          "Period ending 30 April: Friday 28 May",
+          "Period ending 31 May: Monday 28 June",
+          "Period ending 30 June: Wednesday 28 July",
+          "Period ending 31 July: Saturday 28 August, moves to Monday 30 August",
+          "Period ending 31 August: Tuesday 28 September",
+          "Period ending 30 September: Thursday 28 October",
+          "Period ending 31 October: Sunday 28 November, moves to Monday 29 November",
+          "Period ending 30 November: Tuesday 28 December",
+          "Period ending 31 December 2027: Friday 28 January 2028",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Which VAT Dates Apply to You?",
+        body: "Monthly filers use every date in the table. Quarterly filers use four of them. Your quarter may end in March, June, September and December, or in January, April, July and October, or in February, May, August and November. The Federal Tax Authority (FTA) sets this when you register, so check your EmaraTax account.\n\nThe standard VAT period is three months. The official UAE government portal says businesses with yearly turnover of AED 150 million or more file monthly. The FTA can also give a business a different period.\n\nThe law says your payment must be received by the FTA by the due date, not just sent. Bank transfers can take a few days, so pay early.",
+      },
+      {
+        type: "checklist",
+        heading: "Corporate Tax Deadlines in 2027 by Financial Year-End",
+        items: [
+          "Year ended 31 March 2026: Thursday 31 December 2026",
+          "Year ended 30 April 2026: Sunday 31 January 2027, moves to Monday 1 February",
+          "Year ended 31 May 2026: Sunday 28 February 2027, moves to Monday 1 March",
+          "Year ended 30 June 2026: Wednesday 31 March 2027",
+          "Year ended 31 July 2026: Friday 30 April 2027",
+          "Year ended 31 August 2026: Monday 31 May 2027",
+          "Year ended 30 September 2026: Wednesday 30 June 2027",
+          "Year ended 31 October 2026: Saturday 31 July 2027, moves to Monday 2 August",
+          "Year ended 30 November 2026: Tuesday 31 August 2027",
+          "Year ended 31 December 2026: Thursday 30 September 2027",
+          "Year ended 31 March 2027: Friday 31 December 2027",
+        ],
+      },
+      {
+        type: "text",
+        heading: "What If a Deadline Falls on a Weekend or Public Holiday?",
+        body: "Article 49 of the Tax Procedures Law says that if the last day of a period is not a business day, the period is extended to the next business day. A business day is any day except weekends and official holidays of the Federal Government. The federal weekend is Saturday and Sunday.\n\nThe tables above show the weekend changes. Public holidays can move a date further, and the dates of Islamic holidays are confirmed close to the time. Check the due date shown in your EmaraTax account.\n\nThe safest habit is to ignore the extension. File and pay before the original date, so that a bank delay or a system problem does not cost you a penalty.",
+      },
+      {
+        type: "text",
+        heading: "Corporate Tax and VAT Registration Deadlines",
+        body: "A company set up under UAE law, including a free zone company, must apply for Corporate Tax registration within three months of being incorporated. A UAE resident individual must apply by 31 March of the year after business turnover passes AED 1 million. If that happened in 2026, the date is 31 March 2027.\n\nFor VAT, a business must apply within 30 days of becoming required to register. That is when taxable supplies and imports go over AED 375,000 in the past 12 months, or are expected to in the next 30 days.\n\nThese dates run from your own facts, so they will not appear in a general calendar. Late registration costs AED 10,000 for each tax.",
+      },
+      {
+        type: "text",
+        heading: "Excise Tax Dates",
+        body: "Excise Tax is filed every month. The return and payment are due by the 15th day of the following month. In 2027, two of these dates fall on a weekend. Saturday 15 May moves to Monday 17 May, and Sunday 15 August moves to Monday 16 August, or later if there is a public holiday.",
+      },
+      {
+        type: "text",
+        heading: "The Five-Year Limit on Old VAT Credits",
+        body: "Since 1 January 2026, a refund of a tax credit must normally be claimed within five years of the end of the tax period in which it arose. There is a special window for older credits, and it closes on 31 December 2026.\n\nFrom 2027, the limit moves forward with every period. For example, a credit from the VAT period that ended on 31 March 2022 must normally be claimed by 31 March 2027. If you carry old credits forward, add these dates to your calendar. Our guide to old VAT credit balances explains the rules.",
+      },
+      {
+        type: "checklist",
+        heading: "Penalties for Missing a Tax Deadline",
+        items: [
+          "Late VAT return: AED 1,000, then AED 2,000 if repeated within 24 months",
+          "Late Corporate Tax return: AED 500 for each month or part of a month for the first 12 months, then AED 1,000 a month",
+          "Late payment of VAT, Excise Tax or Corporate Tax: 14% a year, charged for each month or part of a month",
+          "Late VAT registration: AED 10,000",
+          "Late Corporate Tax registration: AED 10,000",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "Quarterly VAT filer", body: "A shop's VAT quarter ends on 31 December 2026. It files and pays AED 30,000 on 3 February 2027 instead of 28 January. The late return costs AED 1,000 if it is the first time in 24 months. The late payment costs AED 350 (14% a year on AED 30,000, for one part month)." },
+          { title: "Company with a 31 December year-end", body: "The company owes AED 90,000 of Corporate Tax for 2026. It files and pays on 5 October 2027, five days late. The late return costs AED 500 and the late payment AED 1,050." },
+          { title: "New company", body: "A free zone company is incorporated on 10 February 2027. It must apply for Corporate Tax registration by 10 May 2027. Waiting for the first tax return would be far too late." },
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "How to Set Up Your 2027 Tax Calendar",
+        items: [
+          { title: "Confirm your periods", body: "Check your VAT periods and your Corporate Tax financial year in EmaraTax." },
+          { title: "Add two dates for each filing", body: "Put the legal deadline in your calendar, and your own deadline one week earlier." },
+          { title: "Plan the audit first", body: "If you need audited financial statements, agree a date with your auditor well before the Corporate Tax deadline." },
+          { title: "Fix your e-invoicing date", body: "Work out if your revenue is below AED 50 million and whether any exclusion applies to you." },
+          { title: "Plan the cash", body: "Set aside VAT and Corporate Tax as you go, so that the payment is ready on time." },
+          { title: "Name one person", body: "Make one person responsible for each filing, with a backup for holidays." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Assuming that every business has the same VAT quarters",
+          "Paying on the due date by bank transfer, so the money arrives late",
+          "Thinking that no return is needed when no tax is due",
+          "Counting nine months from the date of the audit instead of the year-end",
+          "Waiting for the 1 July e-invoicing date and missing the 31 March provider deadline",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "When is the VAT return due in the UAE?", body: "By the 28th day after the end of your tax period. If that is a weekend or public holiday, it moves to the next business day." },
+          { title: "What is the due date for quarterly VAT returns in 2027?", body: "For quarters ending in December, March, June and September: 28 January, 28 April, 28 July and 28 October 2027. Other quarters have different dates, shown in the table." },
+          { title: "Can I get an extension of the VAT return due date?", body: "Do not count on one. The dates are set by law. The FTA has announced general extensions in special situations in the past, so check its website." },
+          { title: "What is the Corporate Tax deadline for a December year-end?", body: "For the year ended 31 December 2026, the return and payment are due by 30 September 2027." },
+          { title: "Is the Corporate Tax payment deadline the same as the filing deadline?", body: "Yes. Both are nine months after the end of the tax period." },
+          { title: "Do I have to file if I have no sales?", body: "Yes. A registered business must file a VAT return for every period and a Corporate Tax return for every tax period, even if no tax is due." },
+          { title: "When does e-invoicing start for small businesses?", body: "On 1 July 2027 for businesses with revenue below AED 50 million, after appointing a service provider by 31 March 2027. Sales to consumers are not covered yet." },
+          { title: "When must a new company register for Corporate Tax?", body: "Within three months of the date it is incorporated, established or recognised under UAE law." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This calendar reflects the Tax Procedures Law, the Corporate Tax Law, the VAT and Excise Tax Executive Regulations, FTA Decision No. 3 of 2024, the Ministry of Finance e-invoicing decisions and the penalty decisions as we understood them on 23 December 2026. Dates can change if a public holiday is announced or the FTA sets another date. The due date in your EmaraTax account is the one to follow. This page covers the main dates for most businesses. Large multinational groups under the Domestic Minimum Top-up Tax have separate deadlines.",
+      },
+      {
+        type: "cta",
+        heading: "Never Miss a Tax Deadline in 2027",
+        body: "Marifah Tax Advisory's experienced tax professionals can set up your 2027 tax calendar, prepare and file your VAT and Corporate Tax returns, handle your registrations, and help you prepare for e-invoicing. Ask us about our VAT return filing, Corporate Tax return filing and bookkeeping services, or contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW QFZP CHECKLIST AND DE MINIMIS TEST (2026-12-23) ──
   {
     title: "Qualifying Free Zone Person Checklist: 0% Tax and the De Minimis Test",
