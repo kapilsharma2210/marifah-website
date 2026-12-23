@@ -10,6 +10,154 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW E-INVOICING EXCLUSIONS, MINISTERIAL DECISION 269 OF 2026 (2026-12-23) ──
+  {
+    title: "Who Is Exempt from E-Invoicing in the UAE? The Full List of Exclusions",
+    seoTitle: "Who Is Exempt from E-Invoicing in the UAE? Full List",
+    seoDescription: "Consumer sales, individuals not liable for VAT, board duties and some imports are outside UAE e-invoicing. Small companies are not. Full list and examples.",
+    slug: "who-is-exempt-from-e-invoicing-uae",
+    excerpt: "Is e-invoicing mandatory in the UAE for your business? See who is exempt: consumer sales, individuals not liable for VAT, board members, VAT groups, exempt financial services and small imports, with the new exclusions in Ministerial Decision No. 269 of 2026.",
+    category: "E-Invoicing",
+    readTime: "9 min read",
+    updated: "2026-12-23",
+    cover: {
+      src: "/team-discussion.jpg",
+      alt: "Business team checking whether UAE e-invoicing applies to their company",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "E-invoicing in the UAE applies to every person doing business here, whether or not they are registered for VAT, unless the person or the transaction is excluded. There is no general exemption for small companies, free zone companies or companies below the VAT threshold.\n\nThe main exclusions are sales to consumers, business done by an individual who is not registered or required to register for VAT, board member duties, exempt financial services, most airline documents, transactions inside a VAT group for 24 months, and some small imports until 30 June 2027.\n\nThree of these are new. The Ministry of Finance announced them on 21 December 2026 in Ministerial Decision No. 269 of 2026, days before the system becomes mandatory for large businesses on 1 January 2027.",
+      },
+      {
+        type: "checklist",
+        heading: "UAE E-Invoicing Exclusions at a Glance",
+        items: [
+          "Sales to consumers (B2C): excluded until the Minister sets a date (Ministerial Decision No. 244 of 2025, Article 5(2))",
+          "Individuals who are not Taxable Persons for VAT: excluded (new, Ministerial Decision No. 269 of 2026)",
+          "Board member duties for a board or its committees: excluded (new, No. 269 of 2026)",
+          "Small imports through a VAT-registered import agent: excluded if the customs value is AED 1,000 or less and the goods clear customs by 30 June 2027 (new, No. 269 of 2026)",
+          "Transactions between members of the same VAT Tax Group: excluded for 24 months from 1 January 2027",
+          "Financial services that are VAT-exempt, or zero-rated, under Article 42 of the VAT Executive Regulation: excluded",
+          "International passenger flights with an electronic ticket, and related passenger services with an Electronic Miscellaneous Document: excluded",
+          "International air cargo with an airway bill: excluded for 24 months from the date the system takes effect",
+          "Government activities in a sovereign capacity that do not compete with the private sector: excluded",
+          "Everything else, including companies not registered for VAT: in scope",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/e-invoicing-exclusions/who-is-exempt-from-e-invoicing-uae.png",
+        alt: "Infographic showing who is exempt from e-invoicing in the UAE and who is still in scope, with the 1 January 2027 and 1 July 2027 start dates",
+        caption: "Who is outside UAE e-invoicing and who is still in scope (position as of 23 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "Is E-Invoicing Mandatory for All Businesses in the UAE?",
+        body: "It is mandatory for almost all of them, in phases. Article 3 of Ministerial Decision No. 243 of 2025 covers any person conducting business in the UAE, for every business transaction, unless an exclusion applies. The Ministry of Finance guidelines confirm that VAT registration does not matter. Sales between businesses, and between businesses and government, are in scope.\n\nBusinesses with revenue of AED 50 million or more start on 1 January 2027. Businesses below AED 50 million must appoint an Accredited Service Provider by 31 March 2027 and start on 1 July 2027. Government entities start on 1 October 2027. Our guide to e-invoicing in the UAE explains the deadlines, the system and the penalties.\n\nOne point is easy to miss. Most exclusions cover a type of transaction, not your whole business. A company can have some sales that are excluded and others that are not. It also receives invoices from its own suppliers, and those purchases can be in scope.",
+      },
+      {
+        type: "text",
+        heading: "E-Invoicing for Freelancers and Sole Establishments",
+        body: "This is the most useful new exclusion for small operators. Business transactions carried out by a natural person who is not a Taxable Person are now excluded. A natural person means an individual, including the owner of a sole establishment, because the business and the owner are the same person in law.\n\nThe key words are Taxable Person. The e-invoicing rules define this as someone who is registered, or obliged to register, for VAT. So there are two tests. You must not be VAT registered, and you must not be over the point where registration becomes compulsory. For a UAE resident, VAT registration is compulsory once taxable supplies and imports go over AED 375,000 in the past 12 months, or are expected to in the next 30 days. VAT-exempt income, such as most residential rent, does not count.\n\nIf you registered for VAT voluntarily, you are a Taxable Person and the exclusion does not help you. If you should have registered but did not, you are not excluded either.\n\nThe exclusion is for individuals only. A one-person LLC or a free zone company is a separate legal person, so it stays in scope even with very low turnover and no VAT registration. Also, the exclusion covers the individual's own business transactions. If your company sells to a freelancer for business use, your sale can still be in scope, because the guidelines say the customer's tax status does not change your obligation.",
+      },
+      {
+        type: "text",
+        heading: "B2C Sales: Shops, Restaurants and Online Stores",
+        body: "Sales to consumers are not covered for now. A business that sells only to consumers is outside the system completely, until the Minister of Finance sets a date.\n\nThe definition is narrow. A consumer sale is a sale to an individual who is not carrying on a business. If a restaurant also caters for company events, or an online store also sells to other businesses, those business sales are in scope. So if you sell to both groups, you need a way to separate them. VAT rules have not changed: you still have to issue tax invoices or simplified tax invoices where the VAT law requires them.",
+      },
+      {
+        type: "text",
+        heading: "Board Members",
+        body: "Work that a board member does for the board, or for one of its committees, is now excluded. A board member is an individual who sits on the board of a government entity or a private sector establishment.\n\nThe exclusion covers board duties only. If the same person also gives paid consultancy or training to the company, that is a different service. It needs to be checked on its own, including whether the individual is a Taxable Person for VAT.",
+      },
+      {
+        type: "text",
+        heading: "Small Imports Through an Import Agent",
+        body: "This exclusion is temporary. It covers imports made through an import agent under Article 50 of the VAT Executive Regulation. That article deals with importers who are not registered for VAT and use a registered agent, who then pays the import VAT for them. The agent's own fees to the importer for these imports are covered too.\n\nAll three conditions must be met. The customs value is AED 1,000 or less, a VAT-registered agent clears the goods, and the goods clear customs by 30 June 2027. The exclusion affects e-invoicing only. It does not remove import VAT or customs duty.\n\nWhat if you are VAT registered and import goods or services yourself? The guidelines say imports that you account for under the reverse charge are not subject to e-invoicing requirements.",
+      },
+      {
+        type: "text",
+        heading: "VAT Groups, Banks and Airlines",
+        body: "Transactions between members of the same VAT Tax Group are excluded for 24 months from 1 January 2027, so until the end of 2028. The guidelines call this a grace period, which means these transactions will come into the system afterwards. A Corporate Tax group is not the same thing. If companies share a Corporate Tax group but not a VAT group, this exclusion does not apply.\n\nFinancial services are excluded where they are VAT-exempt, or zero-rated, under Article 42 of the VAT Executive Regulation. Services paid for by an explicit fee or commission are generally taxable, so they are in scope when supplied to UAE businesses.\n\nFor airlines, passenger tickets and related passenger services are excluded without a time limit. Air cargo under an airway bill is excluded for 24 months only.",
+      },
+      {
+        type: "checklist",
+        heading: "Who Is Not Exempt",
+        items: [
+          "Small companies: revenue below AED 50 million only means a later start, on 1 July 2027",
+          "Companies not registered for VAT: still in scope for sales to other businesses and government",
+          "Free zone companies: there is no free zone exclusion",
+          "Exporters: a VAT tax invoice for an export must be an e-invoice, even if the foreign buyer is not on the network",
+          "Sellers of VAT-exempt supplies other than excluded financial services: business invoices for exempt supplies must become e-invoices",
+          "Foreign businesses that must issue UAE tax invoices: these should be e-invoices",
+          "Holding companies that recharge costs: a recharge is a business transaction. A company with only passive income and no business transactions is outside the system",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "Freelance designer earning AED 250,000", body: "She lives in the UAE, works in her own name and is not VAT registered. Her yearly taxable income is below AED 375,000 and she does not expect to pass it soon. She is not a Taxable Person, so her invoices are excluded, even when her clients are companies." },
+          { title: "The same designer at AED 420,000", body: "She has passed AED 375,000 of taxable supplies, so she must register for VAT. She is now a Taxable Person. She must appoint a service provider by 31 March 2027 and start on 1 July 2027." },
+          { title: "One-person LLC earning AED 200,000", body: "The company is not VAT registered. It is not a natural person, so the exclusion does not apply. Its invoices to business clients must be e-invoices from 1 July 2027." },
+          { title: "Café that starts corporate catering", body: "While it sells only to consumers, it is outside the system. Once it caters for companies, those sales are in scope. The counter sales stay excluded." },
+          { title: "Small parcel for an unregistered importer", body: "Goods with a customs value of AED 800 are cleared by a VAT-registered agent on 15 June 2027. The import and the agent's fee are excluded. If the goods clear on 5 July 2027, the exclusion does not apply." },
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "How to Check If E-Invoicing Applies to You",
+        items: [
+          { title: "Identify who is selling", body: "Is the seller an individual or a company? Only an individual can use the natural person exclusion." },
+          { title: "Check the VAT position", body: "If you are an individual, add up your taxable supplies and imports. Check whether you are registered or have to register." },
+          { title: "Sort your customers", body: "Separate consumers from businesses and government. Ask business customers for their company details and TRN." },
+          { title: "List any excluded transactions", body: "Match each sales type to the list above and write down the reason. Note the end date for temporary exclusions." },
+          { title: "Prepare for the rest", body: "If any transaction is in scope, confirm your start date and appoint an Accredited Service Provider on time." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Thinking that no VAT registration means no e-invoicing. For companies, this is wrong",
+          "Treating a one-person company as an individual",
+          "Assuming a free zone licence gives an exemption",
+          "Treating all sales as consumer sales when some customers are businesses",
+          "Forgetting that the import, VAT group and air cargo exclusions end",
+          "Stopping tax invoices because a sale is outside e-invoicing. VAT invoicing rules still apply",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "Is e-invoicing mandatory in the UAE for small businesses?", body: "Yes, for sales to businesses and government. If revenue is below AED 50 million, you must appoint a service provider by 31 March 2027 and start on 1 July 2027." },
+          { title: "Do freelancers need e-invoicing in the UAE?", body: "Not if they work as individuals and are neither registered nor required to register for VAT. A freelancer who is a Taxable Person for VAT is in scope for business customers." },
+          { title: "Is e-invoicing required if I am not VAT registered?", body: "For a company, yes. The rules apply whatever its VAT status. For an individual who is not a Taxable Person, no." },
+          { title: "Is e-invoicing applicable to B2C sales in the UAE?", body: "Not yet. Sales to consumers are outside the system until the Minister of Finance decides otherwise." },
+          { title: "Is e-invoicing mandatory for exports?", body: "Yes. If you must issue a VAT tax invoice for the export, it should be an e-invoice. The guidelines give a standard code to use when the foreign buyer is not on the network." },
+          { title: "Are free zone companies exempt from e-invoicing?", body: "No. The rules cover anyone conducting business in the UAE, and there is no exclusion for free zones." },
+          { title: "Do landlords need e-invoicing?", body: "It depends. Rent charged to people for their own home is a consumer sale, so it is excluded. An individual landlord who is not a Taxable Person is also excluded. A company that rents property to businesses is in scope, even where the rent is VAT-exempt." },
+          { title: "What if my customer is not ready for e-invoicing?", body: "Your own obligation does not change. The guidelines say you still issue the e-invoice with a standard code, and also send the customer a regular tax invoice, such as a PDF, where the VAT law requires a tax invoice." },
+          { title: "Can I use e-invoicing even if I am exempt?", body: "Yes. Anyone may join voluntarily for excluded transactions. The e-invoicing rules then apply, except the decisions on violations and penalties." },
+          { title: "When do the new exclusions take effect?", body: "Ministerial Decision No. 269 of 2026 takes effect on the date it is published in the Official Gazette. The Ministry of Finance announced it on 21 December 2026." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects Ministerial Decision No. 243 of 2025 (as amended by No. 197 and No. 269 of 2026), Ministerial Decision No. 244 of 2025 (as amended by No. 66 of 2026) and the Ministry of Finance Electronic Invoicing Guidelines, version 2.1, as we understood them on 23 December 2026. The guidelines were issued before Decision No. 269 and may be updated. The copy of the decision we checked does not show its Official Gazette date. English versions are unofficial translations; the Arabic text prevails. Get advice on your own situation before relying on an exclusion.",
+      },
+      {
+        type: "cta",
+        heading: "Not Sure If E-Invoicing Applies to You?",
+        body: "Marifah Tax Advisory is not an Accredited Service Provider, but our experienced tax professionals can check whether you or your transactions are excluded, review your VAT registration position, confirm your start date, and help you prepare your invoicing and VAT processes. Ask us about our VAT consultancy and VAT registration services, or contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW TAX PROCEDURES LAW AMENDMENTS, 10 NOVEMBER 2026 (2026-12-23) ──
   {
     title: "UAE Tax Procedures Law Amendments 2026: What Changed on 10 November",
