@@ -10,6 +10,168 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW VAT FOR E-COMMERCE AND ONLINE SELLERS (2026-12-23) ──
+  {
+    title: "VAT for E-Commerce in the UAE: A Guide for Online Sellers",
+    seoTitle: "E-Commerce VAT in the UAE: Guide for Online Sellers",
+    seoDescription: "Online sales in the UAE carry 5% VAT. When to register, how marketplace fees, exports, returns and cash on delivery work, and rules for foreign sellers.",
+    slug: "uae-vat-e-commerce-online-sellers",
+    excerpt: "How VAT works for online sellers in the UAE: when a website, marketplace or Instagram shop must register, who charges VAT on marketplace sales, exports at 0%, goods shipped from abroad, returns, cash on delivery and invoices, with examples.",
+    category: "VAT",
+    readTime: "11 min read",
+    updated: "2026-12-23",
+    cover: {
+      src: "/office-workspace.jpg",
+      alt: "Desk of a small online business checking its e-commerce VAT in the UAE",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "Online sales in the UAE follow the same VAT rules as shop sales. If you sell goods that are in the UAE to customers in the UAE, VAT is normally 5%. It does not matter if you sell through your own website, a marketplace, an app or social media.\n\nA UAE-based seller must register for VAT once taxable sales and imports go over AED 375,000 in the past 12 months, or are expected to in the next 30 days. A foreign seller has no threshold. It must register from its first taxable sale in the UAE, unless someone else in the UAE accounts for the VAT.\n\nA common mistake is to work out VAT on the payout you receive from a marketplace. If the marketplace sells on your behalf, VAT is due on the full price your customer paid, before the marketplace takes its fees.",
+      },
+      {
+        type: "checklist",
+        heading: "E-Commerce VAT Rules at a Glance",
+        items: [
+          "VAT rate: 5% on most online sales in the UAE; exports of goods can be 0%",
+          "Mandatory registration, UAE sellers: taxable supplies and imports over AED 375,000 (VAT Law, Article 13)",
+          "Voluntary registration: over AED 187,500",
+          "Foreign sellers: no threshold, unless another person accounts for the VAT",
+          "Displayed prices: must include VAT (VAT Law, Article 38)",
+          "Sales through a marketplace: the seller accounts for VAT if the marketplace acts as its disclosed agent (VAT Law, Article 9)",
+          "Export of goods: 0% if the goods leave within 90 days and you keep the evidence (Executive Regulation, Article 30)",
+          "Invoice to a consumer: a simplified tax invoice is allowed (Executive Regulation, Article 59)",
+          "Returns: issue a tax credit note within 14 days (VAT Law, Article 62)",
+          "Emirate reporting by customer location: only for e-commerce sales over AED 100 million a year (Executive Regulation, Article 72)",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/e-commerce-vat/uae-e-commerce-vat-online-sellers.png",
+        alt: "Infographic of VAT on online sales in the UAE: local sales 5%, exports 0%, goods shipped from abroad with import VAT paid by the importer, digital services by place of use, marketplace fees and foreign sellers",
+        caption: "How VAT applies to common types of online sale in the UAE (position as of 23 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "Do Online Sellers Have to Register for VAT in the UAE?",
+        body: "Yes, once they pass the threshold. There is no exemption for selling online, from home or through Instagram, TikTok or WhatsApp. What counts is that you sell regularly and independently as a business.\n\nAdd up all your taxable sales, not your profit. Include sales on every channel, zero-rated exports, and goods and services you import. If the total is over AED 375,000 in the past 12 months, you must register. The same applies if you expect to pass it in the next 30 days, for example before a big sale event.\n\nIf you trade as an individual under more than one licence, your sales are added together, because you are one person for VAT. You can register voluntarily above AED 187,500 of sales, imports or taxable expenses. That can help a new shop recover the VAT on its stock and set-up costs.",
+      },
+      {
+        type: "text",
+        heading: "Selling on Amazon, Noon and Other Marketplaces",
+        body: "First check your seller agreement. It decides who is making the sale to the customer.\n\nIf the marketplace sells for you and the customer can see that you are the seller, it is a disclosed agent. The sale is yours. You charge VAT on the full price and report it in your VAT return. The marketplace's commission is a separate service to you, and it normally carries VAT that a registered seller can recover.\n\nIf the marketplace sells in its own name, it is an undisclosed agent. For VAT, there are then two sales: you to the marketplace, and the marketplace to the customer. Each side accounts for VAT on its own sale. If the marketplace buys your goods outright and resells them, your customer is the marketplace.\n\nIf the marketplace that invoices you is outside the UAE, a VAT-registered seller usually accounts for VAT on its fees under the reverse charge. Our guide to reverse charge VAT on imported services explains how.",
+      },
+      {
+        type: "text",
+        heading: "VAT on Exports to Customers Abroad",
+        body: "Goods in the UAE that you ship to a customer outside the UAE can be zero-rated. The goods must leave within 90 days of the date of supply. You also need official evidence, such as customs export documents, and commercial evidence, such as an airway bill. If you cannot prove the export, the sale carries 5% VAT.\n\nThe zero rate is for goods sent outside the GCC states that apply the common VAT agreement. Get advice on sales to other GCC countries before you treat them as exports. Also check whether you have to register for VAT in the country you sell to. That depends on its law, not on UAE law.",
+      },
+      {
+        type: "text",
+        heading: "Dropshipping and Goods Sent from Outside the UAE",
+        body: "If the goods are outside the UAE when you sell them, the Federal Tax Authority's (FTA's) e-commerce guide says the sale is outside UAE VAT. That is not the end of it. When the goods enter the UAE, import VAT of 5% is normally due from the importer.\n\nSo the key question is whose name is on the import. If your customer is the importer, the customer pays the import VAT, often through the courier. If you import the goods in your own name and then sell them from stock in the UAE, you pay the import VAT and also charge 5% on the sale. If you are VAT registered, you can normally recover the import VAT.\n\nCustoms duty is separate and has its own rules. If you dropship to customers abroad and the goods never enter the UAE, the sale is outside UAE VAT.",
+      },
+      {
+        type: "text",
+        heading: "Digital Products and Online Services",
+        body: "Apps, software, e-books, streaming, web hosting and online ads are electronic services. For these, VAT follows the place where the customer actually uses the service, not where the contract was signed or paid. Useful signs include the customer's IP address, SIM card country, billing address and bank details.\n\nIf a customer uses the service in the UAE, UAE VAT applies. A foreign business that sells digital services to UAE consumers therefore has to register, even with no office here. When the customer is a VAT-registered UAE business, that business accounts for the VAT itself under the reverse charge.\n\nIf the customer uses the service outside the UAE, the sale is generally outside UAE VAT. Keep evidence of where the customer is.",
+      },
+      {
+        type: "text",
+        heading: "Prices, Invoices, Returns and Cash on Delivery",
+        body: "The price your customer sees must include VAT. Prices without VAT are allowed only for exports and for customers who are VAT registered. To find the VAT inside a price, multiply it by 5 and divide by 105.\n\nA VAT-registered seller must issue a tax invoice. For consumers, a simplified tax invoice is enough. It shows the words Tax Invoice, your name, address and Tax Registration Number (TRN), the date, what was sold, the total and the VAT.\n\nWhen a customer returns goods and you refund them, issue a tax credit note within 14 days and reduce your output VAT. Changing your sales records alone is not enough.\n\nWith cash on delivery, do not wait for the courier to pay you. VAT belongs to the period of the date of supply. For most sales this is the earliest of delivery, payment or tax invoice.",
+      },
+      {
+        type: "text",
+        heading: "Which Emirate Do You Report Online Sales In?",
+        body: "The UAE VAT return splits standard-rated sales by emirate. Most online sellers report all their sales in the emirate where their business is established, even when they deliver to customers in other emirates.\n\nA different rule applies to large sellers. If your e-commerce sales went over AED 100 million in a calendar year, you report each online sale in the emirate where the customer receives it. The rule applies for two years, starting from the first tax period of the next calendar year. The FTA warns that using it when it does not apply to you can also be an error.",
+      },
+      {
+        type: "text",
+        heading: "Free Zones, E-Invoicing and Corporate Tax",
+        body: "A free zone licence does not make online sales VAT-free. Some free zones are designated zones, with special rules for goods. Even there, goods sent from the zone to a customer in the UAE are normally subject to import VAT.\n\nSales to consumers are outside the new e-invoicing system for now. Sales to businesses are in scope. If you sell to businesses and your revenue is below AED 50 million, you must appoint a service provider by 31 March 2027 and start on 1 July 2027.\n\nCorporate Tax is a separate tax. A company has to register whatever its turnover. An individual seller comes into Corporate Tax only when business turnover goes over AED 1 million in a calendar year. Our guide to sole proprietorship tax explains both taxes together.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "VAT on the full price, not the payout", body: "You sell an item on a marketplace for AED 1,050, including VAT. The marketplace is your disclosed agent. It keeps a commission of AED 150 plus AED 7.50 VAT, and pays you AED 892.50. Your sale is AED 1,000 plus AED 50 VAT. You report the AED 50 and can recover the AED 7.50, so you owe AED 42.50." },
+          { title: "Passing the threshold", body: "An Instagram shop in Sharjah sold AED 390,000 of clothes in the past 12 months. Its profit was only AED 60,000. The shop must register for VAT, because the test looks at sales, not profit." },
+          { title: "Export order", body: "You sell an AED 2,000 watch from your Dubai stock to a customer in the UK. It ships after five days, and you keep the customs export document and airway bill. The sale is zero-rated. Without that evidence, VAT is due." },
+          { title: "Returned item", body: "A customer returns a dress bought for AED 420, including AED 20 VAT, and you refund the full amount. You issue a tax credit note within 14 days and reduce your output VAT by AED 20." },
+          { title: "Foreign seller with UAE stock", body: "A company abroad stores goods in a Dubai warehouse and sells them online to UAE consumers. The goods are in the UAE, so its sales carry 5% VAT. It must register from the first sale, even if its sales are small." },
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "VAT Checklist for Online Sellers",
+        items: [
+          { title: "Count sales on every channel", body: "Add up your website, marketplaces, social media and offline sales each month, and compare the total with AED 375,000." },
+          { title: "Read your marketplace agreements", body: "Find out who sells to the customer, who issues the invoice and which company charges your fees." },
+          { title: "Set up prices and invoices", body: "Show prices with VAT included. Make sure your store issues tax invoices with your TRN after you register." },
+          { title: "Reconcile payouts to gross sales", body: "Download the marketplace settlement report. Match sales, fees, refunds and the payout every month." },
+          { title: "Keep export and import papers", body: "File the customs documents and airway bills with each order." },
+          { title: "File and pay on time", body: "Submit your VAT return on EmaraTax by the due date, even in a month or quarter with no sales." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Reporting marketplace payouts instead of the full customer price",
+          "Using profit, not sales, to test the registration threshold",
+          "Showing prices plus VAT to consumers",
+          "Treating every foreign order as zero-rated without export evidence",
+          "Leaving out the reverse charge on foreign platform, advertising and software fees",
+          "Adjusting VAT for returns without a tax credit note",
+          "Charging VAT before you are registered",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "Do you pay VAT on online purchases in the UAE?", body: "Yes. Purchases from a VAT-registered UAE seller include 5% VAT, unless the item is zero-rated or exempt. Goods ordered from abroad normally carry 5% import VAT." },
+          { title: "Do I need to register for VAT to sell online in the UAE?", body: "Only when your taxable sales and imports go over AED 375,000 in 12 months, or you expect to pass it in the next 30 days. Foreign sellers have no threshold." },
+          { title: "Do Instagram and social media sellers pay VAT?", body: "Yes, on the same terms as any other business. The channel you use does not change the VAT rules." },
+          { title: "Who pays VAT on marketplace sales, the seller or the platform?", body: "It depends on the agreement. If the platform is your disclosed agent, you account for VAT on the full price. If it sells in its own name, it accounts for VAT on its sale to the customer, and you account for VAT on your sale to the platform." },
+          { title: "Can I recover VAT on marketplace fees?", body: "Yes, if you are VAT registered, use the fees for taxable sales and hold a valid tax invoice. If the platform is outside the UAE, use the reverse charge." },
+          { title: "Can tourists get a VAT refund on online purchases in the UAE?", body: "Yes, on eligible purchases. The FTA launched a refund system for tourists' online purchases in December 2024. It covers platforms and retailers registered with the FTA. The tourist applies through the platform before the order ships and gives travel document details." },
+          { title: "Is there VAT on delivery charges?", body: "Delivery that you charge as part of a taxable sale in the UAE normally carries VAT at the same rate as the goods. A separate delivery service within the UAE is normally at 5%." },
+          { title: "Do I charge VAT on dropshipping?", body: "If the goods are outside the UAE when sold, the sale is outside UAE VAT, but import VAT is due from the importer when goods enter the UAE. If you sell from stock in the UAE, charge 5%." },
+          { title: "Do online sellers pay Corporate Tax?", body: "A company is within Corporate Tax whatever its turnover. An individual is only within it when business turnover goes over AED 1 million in a calendar year." },
+        ],
+      },
+      {
+        type: "links",
+        heading: "Official Sources and Related Guides",
+        items: [
+          { title: "VAT Law: Federal Decree-Law No. 8 of 2017", body: "Ministry of Finance. Registration, place of supply, agents, prices and invoices.", href: "https://mof.gov.ae/wp-content/uploads/2025/12/Federal-Decree-Law-No.-8-of-2017-and-amendments-en-3.12.25.pdf" },
+          { title: "VAT Executive Regulation, as amended in 2026", body: "Ministry of Finance. Exports, tax invoices and emirate reporting for e-commerce.", href: "https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-52-of-2017-of-the-Executive-Regulation-of-Federal-Decree-Law-No-8-of-2017-and-its-amendments_En.pdf" },
+          { title: "E-Commerce VAT Guide", body: "Federal Tax Authority, August 2020. Marketplaces, imports, exports and digital services.", href: "https://tax.gov.ae/DataFolder/Files/Pdf/E-Commerce%20-%20VAT%20Guide%20-%20EN%20-%2009%2008%202020.pdf" },
+          { title: "What counts as e-commerce for VAT records", body: "Ministry of Finance announcement on the 2023 criteria, including social media stores.", href: "https://mof.gov.ae/en/news/ministry-of-finance-issues-a-ministerial-decision-on-the-criteria-and-conditions-for-electronic-commerce-for-record-keeping-of-the-supplies-made/" },
+          { title: "Emirate reporting for e-commerce", body: "Federal Tax Authority notice on who reports sales by customer location.", href: "https://tax.gov.ae/en/media.centre/news/the.federal.tax.authority.stresses.the.need.for.accurate.emiratespecific.vat.reporting.in.relation.to.ecommerce.aspx" },
+          { title: "VAT refunds for tourists on online purchases", body: "Federal Tax Authority announcement, December 2024.", href: "https://tax.gov.ae/en/media.centre/News/Federal.Tax.Authority.Launches.Worlds.First.Tax.Refund.System.for.ECommerce.Retail.Purchases.for.Tourists.in.UAE.aspx" },
+          { title: "Tax invoice requirements in the UAE", body: "Our guide to full and simplified tax invoices.", href: "/blog/uae-tax-invoice-requirements-full-simplified" },
+          { title: "Reverse charge VAT on imported services", body: "Our guide for foreign platform, advertising and software fees.", href: "/blog/uae-vat-reverse-charge-imported-services" },
+          { title: "Who is exempt from e-invoicing in the UAE?", body: "Our guide to consumer sales, freelancers and small companies.", href: "/blog/who-is-exempt-from-e-invoicing-uae" },
+          { title: "Sole proprietorship tax in the UAE", body: "Our guide to VAT and Corporate Tax for individual sellers.", href: "/blog/sole-proprietorship-tax-uae-corporate-tax-vat" },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the VAT Law (Federal Decree-Law No. 8 of 2017, as amended) and its Executive Regulation (Cabinet Decision No. 52 of 2017, as amended up to Cabinet Decision No. 149 of 2026) as we understood them on 23 December 2026. The points on marketplaces, dropshipping and digital services also use the FTA's e-commerce VAT guide of August 2020, which is guidance and not binding law. English versions of UAE tax legislation are unofficial translations and the Arabic text prevails. Marketplace contracts differ, so get advice on your own setup.",
+      },
+      {
+        type: "cta",
+        heading: "Selling Online? Get Your VAT Right",
+        body: "Marifah Tax Advisory's experienced tax professionals can check whether you need to register for VAT, review your marketplace agreements and settlement reports, set up your invoices, and prepare and file your VAT returns. Ask us about our VAT registration, VAT return filing and bookkeeping services, or contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW VAT EXEMPT ITEMS: FULL LIST (2026-12-23) ──
   {
     title: "What Is Exempt from VAT in the UAE? Full List with Examples",
