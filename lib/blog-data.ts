@@ -4350,7 +4350,7 @@ export const blogs = [
     excerpt: "When an error in a VAT or Corporate Tax return needs a voluntary disclosure, when the next return will do, the time limits after the 2026 amendments, and what it costs under the penalty rules in force since 14 April 2026.",
     category: "Tax Procedures",
     readTime: "9 min read",
-    updated: "2026-11-01",
+    updated: "2026-12-23",
     cover: {
       src: "https://images.unsplash.com/photo-1610809760161-efa84d5e3722?w=1400&q=80&auto=format&fit=crop",
       alt: "Dubai Marina skyline and waterfront in daylight",
@@ -4360,7 +4360,7 @@ export const blogs = [
       {
         type: "text",
         heading: "Voluntary Disclosure in Plain Terms",
-        body: "A voluntary disclosure is the form you submit on EmaraTax to correct a tax return or refund application you have already sent to the Federal Tax Authority (FTA), or a tax assessment the FTA has issued. The rules sit in Article 10 of Federal Decree-Law No. 28 of 2022 on Tax Procedures and Article 10 of its Executive Regulation (Cabinet Decision No. 74 of 2023, as amended by Cabinet Decision No. 17 of 2026), and they apply to VAT and Corporate Tax alike. The short version: if an error means you paid less tax than you owed and the difference is more than AED 10,000, you must disclose within 20 business days of becoming aware of it. If the difference is AED 10,000 or less, you can usually fix it in a later return. If you overpaid, a disclosure is optional. Two 2026 changes matter most: the Tax Procedures Law time limits were rewritten from 1 January, and VAT penalties moved to a monthly model on 14 April.",
+        body: "A voluntary disclosure is the form you submit on EmaraTax to correct a tax return or refund application you have already sent to the Federal Tax Authority (FTA), or a tax assessment the FTA has issued. The rules sit in Article 10 of Federal Decree-Law No. 28 of 2022 on Tax Procedures and Article 10 of its Executive Regulation (Cabinet Decision No. 74 of 2023, as amended by Cabinet Decision No. 17 of 2026), and they apply to VAT and Corporate Tax alike. The short version: if an error means you paid less tax than you owed and the difference is more than AED 10,000, you must disclose within 20 business days of becoming aware of it. If the difference is AED 10,000 or less, you can usually fix it in a later return. If you overpaid, a disclosure is optional, but since 10 November 2026 it cannot reduce tax fixed in an FTA assessment for the same return. Two other 2026 changes matter most: the Tax Procedures Law time limits were rewritten from 1 January, and VAT penalties moved to a monthly model on 14 April.",
       },
       {
         type: "checklist",
@@ -4369,7 +4369,7 @@ export const blogs = [
           "Tax underpaid by more than AED 10,000: voluntary disclosure within 20 business days of becoming aware of the error",
           "Tax underpaid by AED 10,000 or less: correct it in a later return; disclose within 20 business days only if no return is available, for example after deregistration",
           "Refund application overstated: voluntary disclosure within 20 business days, unless the error came from a return or assessment, in which case the same AED 10,000 test applies",
-          "Tax overpaid or refund understated: disclosure is optional, within the five-year limit",
+          "Tax overpaid or refund understated: disclosure is optional, within the five-year limit. For overpaid tax, it cannot reduce tax fixed in an FTA assessment for the same return",
           "Error with no effect on the tax due: corrected through a tax return, except in cases where the FTA requires a disclosure",
           "More than five years since the end of the tax period: no disclosure possible, except one linked to a refund application the FTA has not yet decided",
         ],
@@ -4455,7 +4455,7 @@ export const blogs = [
         type: "numbered",
         heading: "Frequently Asked Questions",
         items: [
-          { title: "Do I have to disclose an error that means I overpaid?", body: "No, it is optional. If you want the money back, act within five years of the end of the tax period, because disclosures and refund claims both stop there." },
+          { title: "Do I have to disclose an error that means I overpaid?", body: "No, it is optional. If you want the money back, act within five years of the end of the tax period, because disclosures and refund claims both stop there. Since 10 November 2026, a disclosure cannot reduce tax fixed in an FTA assessment for the same return. To challenge an assessment, ask for a Tax Assessment Review or a reconsideration within 40 business days of being notified." },
           { title: "Can I still disclose after the FTA has notified a tax audit?", body: "Yes, and it usually makes sense, because the 1% monthly penalty stops when you submit. The fixed 15% of the tax difference still applies once the audit notice has been issued." },
           { title: "Can the FTA waive the penalties?", body: "There is no automatic waiver. You can apply through the FTA's service for instalment, waiver and refund of administrative penalties, and each request is decided on its own facts." },
           { title: "My error is from 2021. Can I still disclose it?", body: "Only within the five-year limit. A VAT quarter ending 31 December 2021, for example, can no longer be disclosed after 31 December 2026, unless the disclosure relates to a refund application the FTA has not yet decided." },
@@ -4464,7 +4464,7 @@ export const blogs = [
       {
         type: "alert",
         heading: "Check the Position Before You Act",
-        body: "This guide reflects the Tax Procedures Law, its Executive Regulation, the penalty decisions and FTA guidance as they stood on 1 November 2026. The FTA can specify further cases that need a disclosure, and these rules have changed more than once in the past year. It is general information rather than advice on your particular facts, so confirm the current position before you file.",
+        body: "This guide reflects the Tax Procedures Law, its Executive Regulation, the penalty decisions and FTA guidance as they stood on 1 November 2026, updated on 23 December 2026 for the overpaid-tax change in Federal Decree-Law No. 15 of 2026. The FTA can specify further cases that need a disclosure, and these rules have changed more than once in the past year. It is general information rather than advice on your particular facts, so confirm the current position before you file.",
       },
       {
         type: "cta",

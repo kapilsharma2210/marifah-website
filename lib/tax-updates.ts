@@ -108,7 +108,7 @@ export const UPDATES: TaxUpdate[] = [
     id: "tpl-amendment-dec-2026", date: "2026-12-11", effective: "2026-11-10", category: "procedures", kind: "Federal Decree-Law",
     title: "Tax Procedures Law amended: corrections, faster audits and penalty settlements",
     short: "Tax Procedures Law amended: audits, disclosures, penalty deals",
-    summary: "A new Federal Decree-Law amends the Tax Procedures Law (Federal Decree-Law No. 28 of 2022), with effect from 10 November 2026. You can now make a voluntary disclosure to correct a return that overstated your tax, unless the correction would reduce tax already fixed in an FTA assessment for that return. The FTA must amend an estimated assessment if new information comes up within six months of issuing it. Auditors can accept documents submitted late for a good reason, and can judge a transaction on its substance even if the paperwork is incomplete. If you miss a payment deadline, the FTA can order you to pay the tax and penalties within five business days, and that order can be enforced directly. The FTA can also settle penalties being challenged in court before a final judgment, including by instalments or a full or partial waiver or refund; a Cabinet Decision will set the conditions.",
+    summary: "Federal Decree-Law No. 15 of 2026 amends the Tax Procedures Law (Federal Decree-Law No. 28 of 2022), with effect from 10 November 2026. A voluntary disclosure to correct a return that overstated your tax is still optional, but it can no longer reduce tax already fixed in an FTA assessment for that return. The FTA must amend an estimated assessment if new information that affects it comes up within six months of issue. Auditors may apply a tax treatment despite missing or defective documents if other evidence shows the conditions are met, and the FTA may accept late documents when it reviews a reconsideration request. The FTA may hold a refund while it verifies the claim, if it has serious grounds. It can also settle penalties under appeal in court before a final judgment, with court ratification; a Cabinet Decision will set the conditions. News reports mentioned five business days to pay overdue tax, but the FTA's published English text (Article 40) still gives a notice of 20 business days before an enforceable payment decision.",
     whoIsAffected: "All taxpayers, especially those under audit, with an estimated assessment, or disputing penalties",
     sources: [
       { label: "WAM", url: "https://www.wam.ae/en/article/c3p58mu-uae-government-issues-federal-decree-law-amending" },
@@ -116,6 +116,7 @@ export const UPDATES: TaxUpdate[] = [
       { label: "Gulf News", url: "https://gulfnews.com/business/new-uae-tax-rules-give-defaulters-five-business-days-to-pay-1.500780179" },
       { label: "FTA – Tax Procedures legislation (updated consolidated text)", url: "https://tax.gov.ae/en/legislation/tax.procedures.aspx" },
     ],
+    related: { label: "Our guide to the Tax Procedures Law amendments", href: "/blog/uae-tax-procedures-law-amendments-november-2026" },
   },
   {
     id: "md-256-2026", date: "2026-12-09", effective: "2027-01-01", category: "vat", kind: "Ministerial Decision",
