@@ -10,6 +10,149 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW VAT IN DESIGNATED ZONES (2026-12-23) ──
+  {
+    title: "VAT in UAE Free Zones: Designated Zones Explained with Examples",
+    seoTitle: "Designated Zone VAT UAE: Is a Free Zone VAT-Free?",
+    seoDescription: "Most UAE free zones are not VAT-free. Only Designated Zones get special rules, and only for some goods. See what is taxed, with examples and the legal rules.",
+    slug: "vat-in-designated-zones-uae-free-zone",
+    excerpt: "Is your free zone company exempt from VAT? Usually not. Here is what a Designated Zone is, which goods move without VAT, why services, office costs and utilities still carry 5%, and what happens when goods go to the mainland.",
+    category: "VAT",
+    readTime: "10 min read",
+    updated: "2026-12-23",
+    cover: {
+      src: "/office-reception.jpg",
+      alt: "Free zone business in the UAE checking how VAT applies to goods and services in a Designated Zone",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "Being in a UAE free zone does not, by itself, take a business out of VAT. For VAT, a free zone is treated as part of the UAE, just like the mainland, unless the Cabinet has listed it as a Designated Zone.\n\nA Designated Zone is treated as outside the UAE, but only for certain supplies of goods. Goods that are traded inside a Designated Zone, or moved between Designated Zones under customs control, can be outside the scope of UAE VAT. Services are taxed in the normal way, even when both the supplier and the customer are in the zone. Goods that are used up (consumed) in the zone, and water and energy, are also taxed at 5%.\n\nA business in a Designated Zone registers for VAT, files returns and recovers input VAT under the same rules as any other UAE business.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Free zone that is not a Designated Zone: treated like the mainland for VAT (FTA Designated Zones VAT Guide, section 2.1)",
+          "Designated Zone: an area listed by Cabinet Decision and treated as outside the UAE if it meets the conditions (VAT Law, Articles 1 and 50; Executive Regulation, Article 51(1))",
+          "Conditions: a fenced area with security and customs controls, internal procedures for keeping, storing and processing goods, and an operator that follows FTA procedures (Executive Regulation, Article 51(1))",
+          "Goods traded within a Designated Zone: generally outside the scope of VAT, unless consumed there (Article 51(5))",
+          "Goods moved between Designated Zones: no VAT if not released, used or altered and moved under customs suspension rules (VAT Law, Article 51; Executive Regulation, Article 51(3))",
+          "Services in a Designated Zone: treated as supplied in the UAE, so normal VAT rules apply (Executive Regulation, Article 51(6))",
+          "Water and energy supplied in a Designated Zone: treated as supplied in the UAE (Article 51(8))",
+          "Goods moved from a Designated Zone to the mainland: an import, so import VAT applies (FTA guide, section 3.5)",
+          "Goods consumed by the owner or missing from stock: treated as imported if no VAT was paid on them (Article 51(9))",
+          "Residence: a business set up in a Designated Zone is treated as resident in the UAE (Article 51(10))",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/designated-zones-vat/vat-in-designated-zones-uae-free-zone.png",
+        alt: "Infographic showing UAE VAT treatment in Designated Zones: goods traded within or between Designated Zones are outside scope, while services, consumed goods, water and energy, and goods moved to the mainland are taxed",
+        caption: "How VAT applies in a UAE Designated Zone (rules as of 23 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "Free Zone vs Designated Zone: What Is the Difference?",
+        body: "\"Free zone\" is a licensing term. It means your company is licensed by a free zone authority rather than by a mainland department of economy. \"Designated Zone\" is a VAT term. It means the Cabinet has listed that area in a decision issued for VAT purposes.\n\nThe two do not always match. Many free zones are not Designated Zones at all. For VAT, a company in one of those zones is in the same position as a mainland company: it charges 5% on its taxable sales in the UAE and pays VAT on its purchases.\n\nThe first list of Designated Zones was issued in Cabinet Decision No. 59 of 2017. It included zones such as the Jebel Ali Free Zone (North-South), Dubai Airport Free Zone and the Free Trade Zone of Khalifa Port. The list is set by Cabinet Decision and can change, so check the current list published by the FTA, and ask your free zone authority whether your exact location is covered.\n\nBeing on the list is not enough on its own. Under Article 51(1) of the VAT Executive Regulation, the zone must be a fenced area with security and customs controls over goods coming in, going out and moving inside, it must have internal procedures for keeping, storing and processing goods, and the operator must follow FTA procedures. If a zone stops meeting these conditions, it is treated as part of the UAE (Article 51(2)).",
+      },
+      {
+        type: "text",
+        heading: "Which Goods Are Outside the Scope of VAT?",
+        body: "The special treatment applies to goods only. A sale of goods by one business to another inside the same Designated Zone is generally outside the scope of UAE VAT, as long as the buyer does not consume the goods there. The same applies to goods that come into a Designated Zone from outside the UAE, and to goods that leave a Designated Zone for a place outside the UAE, provided the zone's controls and your records are in order.\n\nGoods can also move from one Designated Zone to another without VAT. The goods must not be released, used or changed during the move, and the transfer must follow the GCC customs rules for suspending duty. The FTA can ask the owner of the goods for a financial guarantee covering the VAT on these transfers (Executive Regulation, Article 51(4)).\n\nThe FTA's guide gives examples. Trading stock bought to resell is outside the scope of VAT. So is steel bought by a manufacturer and built into equipment that it then sells, and tools used directly to make goods that are sold.",
+      },
+      {
+        type: "text",
+        heading: "When VAT Applies to Goods Consumed in the Zone",
+        body: "If goods are supplied inside a Designated Zone to someone who will consume them, the supply is treated as made in the UAE (Executive Regulation, Article 51(5)). VAT is then charged in the normal way.\n\nThe FTA reads \"consumed\" broadly: using, applying or exploiting the goods. Reselling them is not consumption. In the FTA's guide, an office computer, food, stationery, a company car, fuel and office furniture used to run the business are all consumed, so 5% VAT applies. A computer that a manufacturer uses to draw designs is also treated as consumed, because design work is one step away from production.\n\nThere are three exceptions. VAT does not apply if the goods are built into, attached to or used to make other goods in the same zone that are not themselves consumed. It also does not apply if the goods are delivered outside the UAE and the supplier keeps commercial or official evidence of this, plus customs evidence that they left the zone. The third exception covers goods moved into the mainland where the supplier keeps official evidence that import VAT was paid.\n\nThe supplier is responsible for getting the treatment right. The FTA says that, in most arm's-length sales, a written statement from the buyer that the goods will not be consumed should be enough. Where it is obvious the goods will be consumed, such as food sold by a grocery in the zone, treat the sale as taxable.",
+      },
+      {
+        type: "text",
+        heading: "VAT on Services in a Designated Zone",
+        body: "There is no special rule for services. Under Article 51(6) of the Executive Regulation, services whose place of supply is a Designated Zone are treated as supplied in the UAE. Consulting, accounting, rent of equipment, logistics management, cleaning or security services supplied by one zone company to another normally carry 5% VAT.\n\nThe normal rules still apply, so a service exported to a client abroad may be zero-rated if every condition is met. Our guide to VAT on export of services explains those conditions.\n\nThere is one narrow exception for delivery. Shipping or delivery provided with certain goods can be treated as outside the UAE, but only if the same supplier sells and delivers the goods, that supplier is non-resident and not registered for VAT, the goods are sold through an electronic sales platform, and the platform is owned by someone else (Article 51(7)).",
+      },
+      {
+        type: "text",
+        heading: "Moving Goods Between the Mainland and a Designated Zone",
+        body: "Goods sent from the mainland into a Designated Zone are not exported. The FTA treats the move as a local supply, so a VAT-registered mainland supplier charges VAT under the normal rules. The supplier cannot zero-rate the sale as an export just because the goods went into a Designated Zone.\n\nGoods that leave a Designated Zone for the mainland are treated as imported into the UAE, and import VAT is due. A VAT-registered importer accounts for import VAT in its VAT return. An importer that is not registered must pay it before customs releases the goods.\n\nSometimes VAT is paid twice: once when the goods are bought inside the zone (for example, because they were sold for consumption) and again when the same person imports them into the mainland. The FTA's guide says a registered person can then recover the import VAT in full, whatever its normal recovery rate, if there were no other transactions in between and it keeps evidence of both payments.",
+      },
+      {
+        type: "text",
+        heading: "Stock That Is Used or Goes Missing",
+        body: "Owners of goods in a Designated Zone need good stock records. If you hold goods on which no VAT was paid, they are treated as imported into the UAE in two cases (Executive Regulation, Article 51(9)). The first is when you consume them yourself, unless they become part of other goods in a zone that are not consumed. The second is when there is a shortage, for example goods that are lost or cannot be accounted for. VAT is then due as if you had imported them.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "Trading stock sold inside the zone", body: "A trader in a Designated Zone sells AED 200,000 of spare parts to another company in the same zone, which will resell them. The buyer confirms in writing that it will not consume them. The sale is outside the scope of VAT, so no VAT is charged." },
+          { title: "Office furniture sold to a neighbour", body: "The same trader sells AED 20,000 of office furniture to a company in the zone for its own office. The furniture is consumed, so the sale is treated as made in the UAE. VAT is AED 20,000 x 5% = AED 1,000." },
+          { title: "Consulting between two zone companies", body: "A consultant in a Designated Zone charges another company in the same zone AED 10,000 for advice. Services are taxed normally, so VAT is AED 500." },
+          { title: "Mainland supplier delivering into the zone", body: "A registered mainland supplier sells AED 50,000 of packaging to a company in a Designated Zone. This is a local supply, not an export. VAT is AED 2,500." },
+          { title: "Goods released to the mainland", body: "Goods with a value for VAT of AED 100,000 leave a Designated Zone for a customer's warehouse in Dubai mainland. The move is an import, and the importer accounts for import VAT of AED 5,000. If it is VAT registered, it reports this in its VAT return and can recover it under the normal rules." },
+          { title: "Utility bills", body: "A manufacturer in a Designated Zone receives an electricity bill. Energy supplied in a Designated Zone is treated as supplied in the UAE, so VAT applies even though the power is used in production." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Assuming every free zone is a Designated Zone, or that a free zone licence means no VAT",
+          "Not charging VAT on services because both companies are in the same zone",
+          "Treating office supplies, fuel, vehicles or furniture sold inside the zone as outside the scope of VAT",
+          "Zero-rating goods sent from the mainland into a Designated Zone as if they were exported",
+          "Forgetting import VAT when goods leave the zone for the mainland",
+          "Weak stock records, so missing goods are treated as imported",
+          "Not keeping buyers' written statements, customs documents and proof of import VAT",
+          "Relying on the FTA's 2018 guide alone: clauses 5 to 10 of Article 51 were amended by Cabinet Decision No. 88 of 2021, after the guide was issued",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "Is a free zone company exempt from VAT in the UAE?", body: "No. A free zone licence does not exempt a business from VAT. Only Designated Zones are treated as outside the UAE, and only for certain supplies of goods. Services and consumed goods are taxed in the normal way." },
+          { title: "What is a Designated Zone for VAT?", body: "It is an area listed by Cabinet Decision that is fenced, has security and customs controls over goods, has internal procedures for handling goods, and whose operator follows FTA procedures. If it meets these conditions, it is treated as outside the UAE for certain goods." },
+          { title: "Is Jebel Ali Free Zone (JAFZA) a Designated Zone?", body: "The Jebel Ali Free Zone (North-South) was on the first list in Cabinet Decision No. 59 of 2017. The list can change, so check the FTA's current list and confirm with the zone authority that your premises are inside the designated area." },
+          { title: "Where can I find the list of Designated Zones in the UAE?", body: "The list is issued by Cabinet Decision and published by the FTA. Your free zone authority can also confirm whether your location is a Designated Zone." },
+          { title: "Do companies in a Designated Zone need to register for VAT?", body: "Yes, under the same rules as any UAE business. They are treated as resident in the UAE and can also join a VAT group. Our guide to VAT registration requirements explains the thresholds." },
+          { title: "Is there VAT on services in a Designated Zone?", body: "Yes. Services supplied in a Designated Zone are treated as supplied in the UAE, so 5% VAT normally applies. Exported services may still be zero-rated if all the conditions are met." },
+          { title: "Is there VAT on goods sold from the mainland to a Designated Zone?", body: "Yes. The FTA treats it as a local supply, not an export, so a registered mainland supplier charges VAT in the normal way." },
+          { title: "Is there VAT when goods move from a Designated Zone to the mainland?", body: "Yes. The move is treated as an import, so import VAT is due. A registered importer accounts for it in its VAT return. An unregistered importer pays it before the goods are released." },
+          { title: "Can goods move between two Designated Zones without VAT?", body: "Yes, if the goods are not released, used or altered and the move follows the customs suspension rules. The FTA may ask for a financial guarantee." },
+          { title: "Is there VAT on electricity and water in a Designated Zone?", body: "Yes. Water and all forms of energy supplied in a Designated Zone are treated as supplied in the UAE." },
+          { title: "Can a business in a Designated Zone recover input VAT?", body: "Yes, under the normal rules. It must be registered, and VAT on costs used for exempt supplies cannot be recovered. Costs used for both taxable and exempt supplies are apportioned." },
+          { title: "Does a Designated Zone affect Corporate Tax?", body: "VAT and Corporate Tax are separate. For Corporate Tax, the 0% rate depends on Qualifying Free Zone Person rules, and some distribution activities must take place in or from a Designated Zone. See our Qualifying Free Zone Person checklist." },
+        ],
+      },
+      {
+        type: "links",
+        heading: "Official Sources and Related Guides",
+        items: [
+          { title: "VAT Executive Regulation (Cabinet Decision No. 52 of 2017, as amended)", body: "Ministry of Finance. Article 51 sets the Designated Zone rules.", href: "https://mof.gov.ae/wp-content/uploads/2025/10/Cabinet-Decision-No.-52-of-2017-of-the-Executive-Regulation-of-the-Federal-Decree-Law-No.-8-of-2017-on-Value-Added-Tax-and-its-amendments.pdf" },
+          { title: "VAT Law: Federal Decree-Law No. 8 of 2017", body: "Ministry of Justice legislation portal. Articles 1, 50 and 51.", href: "https://elaws.moj.gov.ae/UAE-MOJ_LC-En/00_TAXES/UAE-LC-En_2017-08-23_00008_Markait.html?val=EL1" },
+          { title: "Designated Zones VAT Guide (VATGDZ1)", body: "Federal Tax Authority, July 2018. Examples of consumed goods and a summary of goods movements.", href: "https://u.ae/-/media/Documents-2023/Designated-Zones-VAT-Guide.ashx" },
+          { title: "Cabinet Decision No. 149 of 2026", body: "Ministry of Finance. The latest Executive Regulation amendments, which do not change Article 51.", href: "https://mof.gov.ae/wp-content/uploads/2026/09/Cabinet-Decision-No.-149-of-2026-Amending-Certain-Provisions-of-The-Executive-Regulation-of-VAT-EN.pdf" },
+          { title: "VAT on export of services in the UAE", body: "Our guide to when 0% applies to foreign clients.", href: "/blog/vat-on-export-of-services-uae" },
+          { title: "Qualifying Free Zone Person checklist", body: "Our guide to the 0% Corporate Tax rate for free zone companies.", href: "/blog/qualifying-free-zone-person-checklist-de-minimis-uae" },
+          { title: "Free Zone Corporate Tax in the UAE", body: "Our complete guide for free zone companies.", href: "/blog/free-zone-corporate-tax-uae-complete-guide" },
+          { title: "VAT registration requirements in the UAE", body: "Our guide to who must register and when.", href: "/blog/vat-registration-requirements-uae" },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects Federal Decree-Law No. 8 of 2017 and Cabinet Decision No. 52 of 2017, as amended up to Cabinet Decision No. 149 of 2026, and the FTA's Designated Zones VAT Guide, as we understood them on 23 December 2026. The FTA guide was issued in 2018, before the 2021 changes to Article 51. English texts are unofficial translations, and the Arabic text prevails. The list of Designated Zones can change, and the result depends on your zone, your goods and your contracts.",
+      },
+      {
+        type: "cta",
+        heading: "Running a Business in a UAE Free Zone?",
+        body: "Marifah Tax Advisory's experienced tax professionals can check whether your location is a Designated Zone, review how you invoice goods and services, set up stock and customs records, and handle your VAT registration, VAT return filing and Corporate Tax compliance. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW VAT ON EXPORT OF SERVICES (2026-12-23) ──
   {
     title: "VAT on Export of Services in the UAE: When 0% Applies to Foreign Clients",
