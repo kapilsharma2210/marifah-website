@@ -4189,6 +4189,7 @@ export const blogs = [
     excerpt: "Mandatory e-invoicing starts on 1 January 2027 for UAE businesses with revenue of AED 50 million or more. Here is who is covered, the exact deadlines, how the Peppol-based system works, and the penalties for getting it wrong.",
     category: "E-Invoicing",
     readTime: "9 min read",
+    updated: "2026-12-23",
     sections: [
       {
         type: "text",
@@ -4199,17 +4200,17 @@ export const blogs = [
         type: "checklist",
         heading: "The Legal Framework at a Glance",
         items: [
-          "Ministerial Decision No. 243 of 2025 (as amended by Ministerial Decision No. 197 of 2026, effective 1 October 2026) — scope, exclusions and the obligations of issuers and recipients",
+          "Ministerial Decision No. 243 of 2025 — scope, exclusions and the obligations of issuers and recipients (amended by No. 197 of 2026 from 1 October 2026, and by No. 269 of 2026, announced on 21 December 2026)",
           "Ministerial Decision No. 244 of 2025 (as amended by Ministerial Decision No. 66 of 2026) — phases, thresholds and deadlines",
           "Ministerial Decision No. 168 of 2026 (which replaced Ministerial Decision No. 64 of 2025) — eligibility and accreditation of service providers",
           "Cabinet Decision No. 173 of 2026 — violations and administrative penalties (announced on 30 October 2026, it replaces Cabinet Decision No. 106 of 2025 from the day after its publication in the Official Gazette)",
-          "UAE Electronic Invoicing Guidelines (Version 2.0, 26 October 2026) and the Mandatory Fields specification — operational guidance",
+          "UAE Electronic Invoicing Guidelines (Version 2.1, 25 November 2026) and the Mandatory Fields specification — operational guidance",
         ],
       },
       {
         type: "text",
         heading: "Who Must Comply?",
-        body: "Ministerial Decision No. 243 applies to any person conducting business in the UAE for every business transaction, unless the person or the transaction is specifically excluded — so the obligation is not limited to VAT-registered businesses. At present the system covers business-to-business (B2B) and business-to-government (B2G) transactions. Which phase you fall into depends on your Revenue, defined as the gross income earned during your most recent accounting period, based on your financial statements (or other documentation acceptable to the FTA if statements are not available). Transactions between members of the same VAT group are treated as excluded for 24 months starting on 1 January 2027 under Ministerial Decision No. 197 of 2026. The Guidelines describe this as a temporary grace period, after which those transactions come into the system.",
+        body: "Ministerial Decision No. 243 applies to any person conducting business in the UAE for every business transaction, unless the person or the transaction is specifically excluded — so the obligation is not limited to VAT-registered businesses. At present the system covers business-to-business (B2B) and business-to-government (B2G) transactions. Which phase you fall into depends on your Revenue, defined as the gross income earned during your most recent accounting period, based on your financial statements (or other documentation acceptable to the FTA if statements are not available). Transactions between members of the same VAT group are treated as excluded for 24 months starting on 1 January 2027 under Ministerial Decision No. 197 of 2026. The Guidelines describe this as a temporary grace period, after which those transactions come into the system. Our guide on who is exempt from e-invoicing in the UAE explains each exclusion with examples.",
       },
       {
         type: "checklist",
@@ -4220,6 +4221,10 @@ export const blogs = [
           "International air transport of goods under an airway bill — excluded for 24 months from the date the system becomes effective",
           "Financial services that are VAT-exempt or zero-rated under Article 42 of the VAT Executive Regulation",
           "Business-to-consumer (B2C) transactions, and persons dealing exclusively with consumers, until the Minister of Finance issues a decision",
+          "Transactions between members of the same VAT Tax Group — excluded for 24 months from 1 January 2027",
+          "Duties a board member performs for the board or its committees (new, Ministerial Decision No. 269 of 2026)",
+          "Business transactions of an individual who is neither registered nor required to register for VAT (new, No. 269 of 2026)",
+          "Imports through a VAT-registered import agent, including the agent's fees, where the customs value is AED 1,000 or less and the goods clear customs by 30 June 2027 (new, No. 269 of 2026)",
           "Any other transaction or category of person the Minister of Finance may determine",
         ],
       },
@@ -4267,7 +4272,7 @@ export const blogs = [
       {
         type: "text",
         heading: "Agents, Self-Billing and the Date of Business Transaction",
-        body: "An agent acting for a principal may issue and transmit e-invoices and e-credit notes on the principal's behalf. A recipient may issue an e-invoice on behalf of the supplier under a self-billing arrangement, provided both parties are VAT registrants and the conditions in the VAT Executive Regulation are met. The Date of Business Transaction, which starts the clock for the 14-business-day rule, is the earlier of the date the transaction occurred or the date payment was received. The Guidelines (Version 2.0, 26 October 2026) also explain how advance payments and retention amounts are treated.",
+        body: "An agent acting for a principal may issue and transmit e-invoices and e-credit notes on the principal's behalf. A recipient may issue an e-invoice on behalf of the supplier under a self-billing arrangement, provided both parties are VAT registrants and the conditions in the VAT Executive Regulation are met. The Date of Business Transaction, which starts the clock for the 14-business-day rule, is the earlier of the date the transaction occurred or the date payment was received. The Guidelines (Version 2.1, 25 November 2026) also explain how advance payments and retention amounts are treated.",
       },
       {
         type: "checklist",
@@ -4297,7 +4302,7 @@ export const blogs = [
         heading: "Frequently Asked Questions",
         items: [
           { title: "Is e-invoicing mandatory for small businesses?", body: "Yes, but later. Businesses with Revenue below AED 50 million must appoint an ASP by 31 March 2027 and implement the system by 1 July 2027." },
-          { title: "Do I need to be VAT registered to be in scope?", body: "No. The decision applies to any person conducting business in the UAE for in-scope transactions, unless excluded. VAT registration status does not by itself take you outside the system." },
+          { title: "Do I need to be VAT registered to be in scope?", body: "No. The decision applies to any person conducting business in the UAE for in-scope transactions, unless excluded. A company that is not VAT registered is still in scope. The exception is an individual who is neither registered nor required to register for VAT, whose business transactions are excluded under Ministerial Decision No. 269 of 2026." },
           { title: "Does e-invoicing apply to sales to consumers?", body: "Not yet. B2C transactions, and persons dealing exclusively with consumers, are outside the system until the Minister of Finance issues a decision setting a date." },
           { title: "Can I keep sending PDF invoices?", body: "For in-scope transactions once your mandatory date applies, no. The invoice must be issued as a structured electronic invoice and transmitted through an Accredited Service Provider. A PDF can still be shared as a copy, but it is not the e-invoice." },
         ],
@@ -4305,7 +4310,7 @@ export const blogs = [
       {
         type: "alert",
         heading: "Rules Are Still Evolving",
-        body: "This article reflects the legislation and Ministry of Finance and FTA guidance available as of 1 November 2026. The system is being rolled out in phases, and further decisions, guidelines and specifications are expected, so always confirm the current position on the Ministry of Finance and FTA websites before acting. This is general information, not legal advice for your specific situation.",
+        body: "This article reflects the legislation and Ministry of Finance and FTA guidance available as of 1 November 2026, updated on 23 December 2026 for the new exclusions in Ministerial Decision No. 269 of 2026. That decision takes effect when it is published in the Official Gazette. The system is being rolled out in phases, and further decisions, guidelines and specifications are expected, so always confirm the current position on the Ministry of Finance and FTA websites before acting. This is general information, not legal advice for your specific situation.",
       },
       {
         type: "cta",
