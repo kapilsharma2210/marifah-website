@@ -21,8 +21,8 @@ export const blogs = [
     readTime: "9 min read",
     updated: "2026-12-23",
     cover: {
-      src: "/team-discussion.jpg",
-      alt: "Business team checking whether UAE e-invoicing applies to their company",
+      src: "/client-meeting.jpg",
+      alt: "Business team in a meeting about whether UAE e-invoicing applies to their company",
     },
     sections: [
       {
@@ -39,10 +39,10 @@ export const blogs = [
           "Board member duties for a board or its committees: excluded (new, No. 269 of 2026)",
           "Small imports through a VAT-registered import agent: excluded if the customs value is AED 1,000 or less and the goods clear customs by 30 June 2027 (new, No. 269 of 2026)",
           "Transactions between members of the same VAT Tax Group: excluded for 24 months from 1 January 2027",
-          "Financial services that are VAT-exempt, or zero-rated, under Article 42 of the VAT Executive Regulation: excluded",
-          "International passenger flights with an electronic ticket, and related passenger services with an Electronic Miscellaneous Document: excluded",
+          "Exempt financial services: excluded where VAT-exempt, or zero-rated, under Article 42 of the VAT Executive Regulation",
+          "International passenger flights: excluded with an electronic ticket, as are related passenger services with an Electronic Miscellaneous Document",
           "International air cargo with an airway bill: excluded for 24 months from the date the system takes effect",
-          "Government activities in a sovereign capacity that do not compete with the private sector: excluded",
+          "Sovereign government activities: excluded if they do not compete with the private sector",
           "Everything else, including companies not registered for VAT: in scope",
         ],
       },
@@ -90,7 +90,7 @@ export const blogs = [
           "Companies not registered for VAT: still in scope for sales to other businesses and government",
           "Free zone companies: there is no free zone exclusion",
           "Exporters: a VAT tax invoice for an export must be an e-invoice, even if the foreign buyer is not on the network",
-          "Sellers of VAT-exempt supplies other than excluded financial services: business invoices for exempt supplies must become e-invoices",
+          "Sellers of VAT-exempt supplies: invoices to businesses must become e-invoices, except for excluded financial services",
           "Foreign businesses that must issue UAE tax invoices: these should be e-invoices",
           "Holding companies that recharge costs: a recharge is a business transaction. A company with only passive income and no business transactions is outside the system",
         ],
