@@ -1,6 +1,6 @@
 // Shared "document" styles so articles and service pages read like one consistent, professional publication.
 import type { ReactNode } from "react";
-import { CheckCircle2, Info } from "lucide-react";
+import { ArrowRight, CheckCircle2, Download, ExternalLink, FileText, Info } from "lucide-react";
 
 /** White page that holds the content; sections inside are separated by thin rules. */
 export function Paper({ children }: { children: ReactNode }) {
@@ -122,6 +122,39 @@ export function DocFaq({ items }: { items: { title: string; body: string }[] }) 
         </div>
       ))}
     </dl>
+  );
+}
+
+/** Clickable list of downloads, official documents and related pages. All open in a new tab. */
+export function DocLinks({ links }: { links: { title: string; body: string; href: string }[] }) {
+  return (
+    <ul className="space-y-3">
+      {links.map((l, i) => {
+        const internal = l.href.startsWith("/");
+        const pdf = /\.pdf($|\?)/i.test(l.href);
+        const LeadIcon = internal && pdf ? Download : pdf ? FileText : internal ? ArrowRight : ExternalLink;
+        const label = internal ? (pdf ? "Download PDF" : "Read guide") : pdf ? "Official PDF" : "Official website";
+        return (
+          <li key={i}>
+            <a
+              href={l.href}
+              target="_blank"
+              rel={internal ? "noopener" : "noopener noreferrer"}
+              className="group flex items-start gap-4 rounded-xl border border-border bg-secondary/30 px-4 py-4 sm:px-5 transition-colors hover:border-primary hover:bg-secondary/60"
+            >
+              <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground">
+                <LeadIcon className="h-4 w-4" aria-hidden />
+              </span>
+              <span className="min-w-0">
+                <span className="block text-[11px] font-bold tracking-widest uppercase text-gold">{label}</span>
+                <span className="block text-base font-semibold leading-snug text-foreground group-hover:text-primary group-hover:underline">{l.title}</span>
+                <span className="mt-1 block text-sm leading-6 text-foreground/75">{l.body}</span>
+              </span>
+            </a>
+          </li>
+        );
+      })}
+    </ul>
   );
 }
 

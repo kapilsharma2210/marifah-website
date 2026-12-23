@@ -5,7 +5,7 @@ import { ArrowRight, ChevronDown, ChevronRight, Clock, MessageCircle } from "luc
 import { AddToCartButton } from "@/components/cart/add-to-cart-button";
 import { BlogCard } from "./blog-index";
 import { toBlocks, type Block } from "./article-blocks";
-import { DocCallout, DocFaq, DocFigure, DocList, DocParagraphs, DocSection, DocSteps, DocTable, DocTimeline, Paper } from "./doc-blocks";
+import { DocCallout, DocFaq, DocFigure, DocLinks, DocList, DocParagraphs, DocSection, DocSteps, DocTable, DocTimeline, Paper } from "./doc-blocks";
 import { formatDate, type BlogPost } from "./types";
 
 /** A single blog article: header, readable body, "On this page" menu, help box and related articles. */
@@ -282,6 +282,12 @@ function BlockView({ block: b }: { block: Block }) {
       return (
         <DocSection id={b.id} heading={b.heading}>
           <DocFaq items={b.items} />
+        </DocSection>
+      );
+    case "links":
+      return (
+        <DocSection id={b.id} heading={b.heading}>
+          <DocLinks links={b.links} />
         </DocSection>
       );
     case "callout":

@@ -16,7 +16,8 @@ export type BlogSection = {
   type: string;
   heading?: string;
   body?: string;
-  items?: (string | { title: string; body: string })[];
+  /** For type "links", items also need `href` (an official page, a PDF, or a page on this site). */
+  items?: (string | { title: string; body: string; href?: string })[];
   /** For type "image": photo URL, alt text and an optional caption. */
   src?: string;
   alt?: string;

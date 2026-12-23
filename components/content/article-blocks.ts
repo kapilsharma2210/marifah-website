@@ -4,7 +4,7 @@
 
 import type { BlogSection } from "./types";
 
-type Item = { title: string; body: string };
+type Item = { title: string; body: string; href?: string };
 
 export type Block =
   | { kind: "text"; id: string; heading?: string; paragraphs: string[] }
@@ -15,6 +15,7 @@ export type Block =
   | { kind: "faq"; id: string; heading?: string; items: Item[] }
   | { kind: "callout"; id: string; heading?: string; body: string }
   | { kind: "image"; id: string; heading?: undefined; src: string; alt: string; caption?: string }
+  | { kind: "links"; id: string; heading?: string; links: { title: string; body: string; href: string }[] }
   | { kind: "cta"; id: string; heading?: string; body: string };
 
 const ABBREVIATIONS = /(?:\b(?:No|Nos|e\.g|i\.e|vs|etc|Dr|Mr|Mrs|Ms|St|Art|approx|Co|Ltd|Inc))\.$/i;
@@ -139,6 +140,9 @@ export function toBlocks(sections: BlogSection[]): Block[] {
           steps: items.map((x, j) => ({ num: j + 1, title: x.title, paragraphs: toParagraphs(x.body) })),
         });
       }
+    } else if (s.type === "links") {
+      const links = ((s.items as Item[] | undefined) ?? []).filter((x): x is Item & { href: string } => !!x && typeof x === "object" && !!x.href);
+      if (links.length) blocks.push({ kind: "links", id: nextId(), heading: s.heading, links });
     } else if (s.type === "image" && s.src) {
       blocks.push({ kind: "image", id: nextId(), src: s.src, alt: s.alt || "", caption: s.caption });
     } else if (s.type === "alert") {
