@@ -10,6 +10,148 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW VAT ON EXPORT OF SERVICES (2026-12-23) ──
+  {
+    title: "VAT on Export of Services in the UAE: When 0% Applies to Foreign Clients",
+    seoTitle: "VAT on Export of Services in UAE: When Is It 0%?",
+    seoDescription: "A foreign client does not always mean 0% VAT. See the conditions for zero-rating the export of services in the UAE, the 30-day rule, evidence and examples.",
+    slug: "vat-on-export-of-services-uae",
+    excerpt: "Do you charge VAT to a client outside the UAE? Exported services can be zero-rated, but only if every condition is met. Here is how to check the client, short visits, UAE property and goods, and what evidence to keep.",
+    category: "VAT",
+    readTime: "10 min read",
+    updated: "2026-12-23",
+    cover: {
+      src: "/office-workspace.jpg",
+      alt: "UAE service business checking whether work for a foreign client can be zero-rated for VAT",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "VAT on the export of services in the UAE can be 0%, but not simply because your client is abroad or pays in a foreign currency. Article 31 of the VAT Executive Regulation (Cabinet Decision No. 52 of 2017, as amended) sets conditions. If you miss one, the rate is normally 5%.\n\nIn most cases, 0% applies when three things are true. Your client has no place of residence in the UAE and is outside the UAE when you do the work. The service is not directly connected with property or movable goods in the UAE. And it is not a type of service that is treated as supplied in the UAE, such as an event or a restaurant meal here.\n\nZero-rated is not the same as exempt. You charge 0%, but you can still recover the VAT on your related costs, and the sales count towards the VAT registration limit.",
+      },
+      {
+        type: "checklist",
+        heading: "Zero-Rating Conditions at a Glance",
+        items: [
+          "Client's residence: no place of establishment or fixed establishment in the UAE that receives the service (Executive Regulation, Article 31(1)(a); VATP019)",
+          "Client's location: outside the UAE when the services are performed (Article 31(1)(a))",
+          "Short visits: fine only if they are under 30 days and not effectively connected with the service (Article 31(2))",
+          "How to count the 30 days: total days in the 12 months before the supply (FTA clarification VATP040)",
+          "UAE property and goods: the service is not directly connected with real estate or movable assets in the UAE (Article 31(1)(a))",
+          "Special services: not treated as supplied in the UAE under Article 30(3) to (8) or Article 31 of the VAT Law (Article 31(1)(a))",
+          "Who receives the service: not another person in the UAE who cannot recover all the VAT (Article 31(3))",
+          "Work done abroad: services actually performed outside the UAE can also be zero-rated (Article 31(1)(b))",
+          "If you cannot prove the conditions: charge 5% (VATP019)",
+          "VAT return: report zero-rated exports in Box 4",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/export-of-services/vat-on-export-of-services-uae-zero-rating-checklist.png",
+        alt: "Infographic with five questions to check whether services for a foreign client are zero-rated for UAE VAT: client residence, client location, UAE property or goods, special services, and who receives the service",
+        caption: "Five checks before you charge 0% to a foreign client (rules as of 23 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "First Check: Is the Supply in the UAE at All?",
+        body: "Zero-rating matters only when the place of supply is the UAE. For most services, the place of supply is where the supplier is resident (VAT Law, Article 29). So advice, design, marketing or accounting work by a UAE business is normally supplied in the UAE, even for a foreign client.\n\nSome services follow their own rules. Services linked to real estate are supplied where the property is. Cultural, sporting, educational and similar services are supplied where they are performed. If you manage a building in London, the supply is outside the UAE and no UAE VAT applies.\n\nElectronic services, such as software downloads or online subscriptions that are delivered automatically, are supplied where the customer uses and enjoys them. A customer who uses them outside the UAE pays no UAE VAT. Advice sent by email is not an electronic service, because a person does the work.",
+      },
+      {
+        type: "text",
+        heading: "The Client Must Be Resident Outside the UAE",
+        body: "Look at the business that really receives your service, not only at the name on the contract. A company is resident in the UAE if it is legally established or centrally managed here, or if it has a fixed establishment here. That includes a branch with enough staff and resources to do business. An individual without a business is resident where he or she usually lives.\n\nIf a foreign company has a UAE branch, ask which one your work is for. In its clarification VATP019, the FTA says you look at the establishment most closely related to the supply. If the work is only for the head office abroad, it can be zero-rated. If it is for the UAE branch, it cannot.\n\nA UAE free zone company is a UAE customer. Invoicing it is not an export of services, even in a Designated Zone.\n\nThe law speaks of clients outside the \"Implementing States\" of the GCC. At present, the UAE does not treat any other GCC country as one, so a client in Saudi Arabia or Oman is checked like any other foreign client.",
+      },
+      {
+        type: "text",
+        heading: "The 30-Day Rule for Client Visits",
+        body: "The client must also be outside the UAE while you perform the service. A short visit does not break this rule if it meets both tests. The client's presence is less than 30 days, and it is not effectively connected with your service.\n\nThe days are added together. In clarification VATP040, the FTA says to count all the days in the 12 months before the supply. For a company, look at the people who represent it. The FTA's example is a foreign company whose director spends more than 30 days here: the company is treated as being in the UAE.\n\nThe second test catches short trips too. If a client flies in for two days to work with you on the project, the visit is connected with your service. In the FTA's example, a foreign client sends a representative to a hearing in the UAE, and the law firm cannot zero-rate its arbitration services for that period. A family holiday or an unrelated conference is not a problem if the total stays under 30 days.",
+      },
+      {
+        type: "checklist",
+        heading: "Services Normally Taxed at 5% Even If the Client Never Visits",
+        items: [
+          "Real estate in the UAE: estate agency, property management, construction, maintenance and design for a UAE property",
+          "Movable goods in the UAE: installing, repairing or physically handling goods that are here",
+          "Hotels, restaurants and catering: when provided in the UAE",
+          "Training, sport and cultural events: when they take place in the UAE",
+          "Transport: when the journey starts in the UAE, unless the separate 0% rule for international transport applies",
+          "Electronic and telecom services: when they are used and enjoyed in the UAE",
+        ],
+      },
+      {
+        type: "text",
+        heading: "What Changed in November 2024",
+        body: "Cabinet Decision No. 100 of 2024 tightened Article 31 from 15 November 2024. It removed the word \"personal\" from the rule on movable assets, so business goods in the UAE are clearly covered. It added the condition on special services, such as hotels, events and electronic services used here. It also replaced \"a month\" with \"30 days\" for client visits. If your contracts or invoice templates are older than this, check them again.",
+      },
+      {
+        type: "text",
+        heading: "When Someone Else in the UAE Receives the Service",
+        body: "Sometimes a foreign company signs the contract, but another person in the UAE receives the service, such as its employee, director or UAE subsidiary. Article 31(3) removes the 0% rate if two things could reasonably be expected when you signed: the service is received in the UAE by that person, and that person cannot recover all of the VAT.\n\nFor example, a foreign parent pays you to advise its UAE subsidiary, which rents out homes. Residential rent is usually exempt, so the subsidiary cannot recover all its VAT, and you charge 5%. If the subsidiary makes only taxable supplies and can recover the VAT in full, this rule does not block the 0% rate.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "Marketing for a German company", body: "A Dubai agency writes a marketing plan for a German company with no UAE presence and no visits. The fee is AED 40,000. All conditions are met, so VAT is 0%. The agency can still recover AED 1,000 of VAT that it paid on costs for the project." },
+          { title: "Same client, but the UAE branch uses the work", body: "The German company opens a UAE branch, and the agency's next plan is only for that branch. VAT is 5%: AED 40,000 x 5% = AED 2,000." },
+          { title: "Interior design for a Dubai villa", body: "A client who lives in Riyadh pays a UAE designer AED 60,000 to design his villa in Dubai. The service is directly connected with UAE real estate, so VAT is AED 3,000." },
+          { title: "Training held in Abu Dhabi", body: "A Kenyan company sends ten employees to a course in Abu Dhabi. The training is an educational service performed in the UAE, so it is not zero-rated as an export. VAT is 5%." },
+          { title: "Consulting work done abroad", body: "A UAE consultant works on site in Kenya for a UAE client. The work is actually performed outside the UAE, so that part can be zero-rated under Article 31(1)(b), even though the client is in the UAE." },
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "How to Zero-Rate an Exported Service Safely",
+        items: [
+          { title: "Ask the client before you invoice", body: "Get the legal name, country of registration and address. Ask in writing if the client has a branch, office or staff in the UAE, and who will use the service." },
+          { title: "Check the type of service", body: "Confirm that it is not connected with UAE property or goods, and is not on the special list above." },
+          { title: "Track visits", body: "Ask about visits to the UAE in the last 12 months and during the project, and note the reason for each visit." },
+          { title: "Keep the evidence", body: "The Regulation does not give a fixed list of documents for services. Keep the contract, the client's registration document, emails, visit confirmations and proof of payment. The FTA expects you to consider all the facts available." },
+          { title: "Charge 5% if you are not sure", body: "If you cannot establish that the conditions are met, VATP019 says you must charge the standard rate. Add a clause to your contracts that VAT will be added if it applies." },
+          { title: "Report it correctly", body: "Put zero-rated services in Box 4 of your VAT return. Do not leave them out or report them as exempt." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Charging 0% only because the client pays from a foreign bank account",
+          "Treating a UAE free zone company as an overseas client",
+          "Ignoring the client's UAE branch or visiting director",
+          "Zero-rating work on a UAE property because the owner lives abroad",
+          "Reporting exported services as exempt, or leaving them out of the VAT return",
+          "Not counting zero-rated sales towards the AED 375,000 registration limit",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "Is there VAT on export of services in the UAE?", body: "The rate is 0% if all the conditions in Article 31 of the VAT Executive Regulation are met. If they are not met, it is normally 5%." },
+          { title: "Do I charge VAT to clients outside the UAE?", body: "You charge 0% if the client is resident and located outside the UAE, the service is not linked to UAE property, goods or events, and nobody else in the UAE receives it. If you cannot prove this, charge 5%." },
+          { title: "Do I need to register for VAT if all my clients are abroad?", body: "Zero-rated sales count towards the AED 375,000 limit, so you may need to register. If all your supplies are zero-rated, you can ask the FTA for an exception from registration under Article 15 of the VAT Law." },
+          { title: "Can I recover input VAT if I only export services?", body: "Yes. Zero-rated supplies are taxable supplies, so you can recover VAT on related costs under the normal rules. You must be registered to do so." },
+          { title: "Is a client in Saudi Arabia treated as an export?", body: "Yes, if the conditions are met. The UAE does not currently treat any other GCC country as an Implementing State." },
+          { title: "What if my client visits the UAE during the project?", body: "A visit is not a problem if it is not connected with your service and the total time in the UAE is less than 30 days in 12 months. A trip to work with you on the project is connected, so 0% may not apply." },
+          { title: "Do I need a tax invoice for zero-rated services?", body: "If the supply is wholly zero-rated, you do not have to issue one as long as you keep sufficient records. This does not apply to invoices that must go through the e-invoicing system." },
+          { title: "Is there VAT on exports of goods?", body: "Goods can also be zero-rated, but under different rules. In general, they must leave the UAE within 90 days, and you must keep official and commercial evidence of export." },
+          { title: "Does 0% VAT mean I pay no Corporate Tax?", body: "No. They are separate taxes. The profit from foreign clients is normally included in the taxable income of a UAE business." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects Federal Decree-Law No. 8 of 2017 and Cabinet Decision No. 52 of 2017, as amended up to Cabinet Decision No. 149 of 2026, and FTA clarifications VATP019 and VATP040, as we understood them on 23 December 2026. English texts are unofficial translations, and the Arabic text prevails. The result depends on the facts of each contract.",
+      },
+      {
+        type: "cta",
+        heading: "Working with Clients Outside the UAE?",
+        body: "Marifah Tax Advisory's experienced tax professionals can review your contracts and invoices, confirm which services can be zero-rated, set up the right evidence, and handle your VAT registration, VAT return filing and VAT refund. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW FTA RECONSIDERATION REQUEST GUIDE (2026-12-23) ──
   {
     title: "FTA Reconsideration Request: How to Challenge a Penalty or Tax Decision",
