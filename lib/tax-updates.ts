@@ -7,7 +7,7 @@
 
 import { slugify } from "./blog-data";
 
-export const LAST_REVIEWED = "2026-12-14";
+export const LAST_REVIEWED = "2026-12-23";
 
 export type UpdateCategory = "vat" | "ct" | "excise" | "customs" | "einv" | "procedures";
 
@@ -91,6 +91,19 @@ export const UPDATES: TaxUpdate[] = [
   },
 
   // ── Published changes ──
+  {
+    id: "md-269-2026", date: "2026-12-21", category: "einv", kind: "Ministerial Decision",
+    title: "More transactions left out of e-invoicing: Ministerial Decision No. 269 of 2026",
+    short: "E-invoicing: board duties and small imports now excluded",
+    summary: "The Ministry of Finance has amended the list of transactions that do not need e-invoices (Ministerial Decision No. 243 of 2025). Three new exclusions are added. First, work a board member does for a board of directors or its committees, in a government entity or a private company; their other services are not covered. Second, business transactions by an individual who is not a taxable person for VAT. Third, imports handled by a VAT-registered import agent (including the agent's fees) where the customs value is AED 1,000 or less and the goods clear customs by 30 June 2027. The earlier exclusions stay, including the 24-month break for transactions inside a VAT group from 1 January 2027. The change affects e-invoicing only: VAT and customs duty still apply as before. The decision takes effect when published in the Official Gazette.",
+    whoIsAffected: "Board members, individuals not registered for VAT, import agents and e-commerce importers of low-value goods",
+    sources: [
+      { label: "Ministry of Finance – Ministerial Decision No. 269 of 2026 (PDF)", url: "https://mof.gov.ae/wp-content/uploads/2026/12/Ministerial-Decision-No.-269-of-2026-amending-MD-No.-243-of-2025-En.pdf" },
+      { label: "Gulf News", url: "https://gulfnews.com/business/tax-news/uae-revises-e-invoicing-rules-excludes-more-transactions-1.500791616" },
+      { label: "Emirates 24|7 (WAM)", url: "https://www.emirates247.com/business/ministry-of-finance-issues-decision-to-amend-electronic-invoicing-system-provisions-to-address-specific-business-scenarios/9041" },
+    ],
+    related: EINV_GUIDE,
+  },
   {
     id: "tpl-amendment-dec-2026", date: "2026-12-11", effective: "2026-11-10", category: "procedures", kind: "Federal Decree-Law",
     title: "Tax Procedures Law amended: corrections, faster audits and penalty settlements",
