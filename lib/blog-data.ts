@@ -10,6 +10,163 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW DEDUCTIBLE AND NON-DEDUCTIBLE EXPENSES (2026-12-23) ──
+  {
+    title: "Deductible and Non-Deductible Expenses Under UAE Corporate Tax",
+    seoTitle: "Deductible & Non-Deductible Expenses: UAE Corporate Tax",
+    seoDescription: "Which expenses are deductible under UAE Corporate Tax? See the lists of allowed, 50% and disallowed expenses, owner salary rules, interest limits and examples.",
+    slug: "deductible-non-deductible-expenses-uae-corporate-tax",
+    excerpt: "Which business costs reduce your UAE Corporate Tax and which must be added back? Lists of deductible, partly deductible and non-deductible expenses, with the rules on client entertainment, owner salaries, fines, donations and interest.",
+    category: "Corporate Tax",
+    readTime: "11 min read",
+    updated: "2026-12-23",
+    cover: {
+      src: "/office-desk.jpg",
+      alt: "Reviewing business expenses to see which are deductible for UAE Corporate Tax",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "An expense is deductible under UAE Corporate Tax if you spent it wholly and exclusively for your business and it is not capital in nature. That is the basic test in Article 28 of the Corporate Tax Law (Federal Decree-Law No. 47 of 2022, as amended). Rent, salaries, software and professional fees normally pass it.\n\nSome costs are only partly deductible. Client entertainment is the best known: you can deduct 50%. Others are never deductible, even when they are in your accounts. These include fines and penalties, dividends, Corporate Tax itself, and donations to bodies that are not Qualifying Public Benefit Entities.\n\nYou start with the profit in your financial statements and add back the costs the law does not allow. This usually makes your taxable income higher than your accounting profit.",
+      },
+      {
+        type: "checklist",
+        heading: "Expenses You Can Normally Deduct",
+        items: [
+          "Rent, utilities, software and professional fees: deductible if they are for the business (Article 28(1))",
+          "Salaries, bonuses and staff benefits: deductible if they are for the business and not excessive (FTA guide, section 4.5.2)",
+          "Staff parties, team days and performance rewards: fully deductible as an employment cost (FTA guide, section 4.5.10)",
+          "Marketing and advertising: deductible, and generally outside the 50% entertainment limit (FTA guide, section 4.5.10)",
+          "Depreciation and amortisation: deductible, although the cost of the asset itself is not (FTA guide, section 4.5.6)",
+          "Bad debts written off: deductible if written off under the accounting standards (FTA guide, section 4.5.8)",
+          "Provisions: deductible if recorded under IFRS or IFRS for SMEs and the underlying expense is deductible (FTA guide, section 4.5.8)",
+          "Costs before incorporation or before your first sale: deductible if they pass the normal tests and no one else has claimed them (FTA guide, section 4.5.7)",
+          "Municipal and property taxes: deductible as a business cost (FTA guide, section 4.5.9)",
+          "VAT you cannot recover: deductible if the expense it relates to is deductible (FTA guide, section 5.3.10)",
+          "Donations to a Qualifying Public Benefit Entity: deductible (Article 33(1))",
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Expenses That Are Only Partly Deductible",
+        items: [
+          "Client and supplier entertainment: 50% (Article 32)",
+          "Costs that are part business, part private: the business part only, split on a fair and reasonable basis (Article 28(3))",
+          "Payments to owners, directors and their relatives: up to Market Value (Article 36)",
+          "Net interest above AED 12 million a year: up to AED 12 million or 30% of adjusted EBITDA, whichever is higher (Article 30; Ministerial Decision No. 126 of 2023)",
+          "Employer contributions to a private pension fund: only when paid, and up to 15% of the employee's pay for the period (Ministerial Decision No. 115 of 2023, Article 5)",
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Non-Deductible Expenses: What You Must Add Back",
+        items: [
+          "Personal and other non-business spending: Article 28(2)(a)",
+          "Costs of earning exempt income, except interest: Articles 28(2)(b) and 29",
+          "Losses not connected with your business: Article 28(2)(c)",
+          "Fines and penalties: Article 33(2), except compensation for damages or breach of contract",
+          "Other donations and gifts: Article 33(1), if the body is not a Qualifying Public Benefit Entity",
+          "Bribes and other illicit payments: Article 33(3)",
+          "Dividends and profit distributions to owners: Article 33(4)",
+          "Money an individual owner or partner takes out: Article 33(5)",
+          "UAE Corporate Tax: Article 33(6)",
+          "Input VAT that you can recover: Article 33(7)",
+          "Income tax paid in another country: Article 33(8), although a Foreign Tax Credit may be available",
+          "Capital expenditure: Article 28(1), although you can normally deduct depreciation",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/deductible-expenses/uae-corporate-tax-deductible-non-deductible-expenses.png",
+        alt: "Infographic of UAE Corporate Tax expenses in three groups: normally deductible, such as rent, salaries and staff events; partly deductible, such as client entertainment at 50%; and not deductible, such as fines, dividends and Corporate Tax",
+        caption: "How common business expenses are treated for UAE Corporate Tax (law as of 23 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "The Basic Test: Wholly and Exclusively for the Business",
+        body: "Ask two questions about each cost. Was it only for the business? Is it a running cost, or did you buy something that lasts? A running cost that is only for the business is deductible in the tax period in which it is incurred.\n\nIf a cost has a business part and a private part, you do not lose all of it. Article 28(3) lets you deduct the part you can identify as business. Where the parts cannot be separated clearly, you can deduct a fair and reasonable share. The FTA guide mentions headcount, floor space and usage as ways to split a cost. Keep a note of your method and use the same one each year.\n\nPrivate costs of the owner's family, such as a holiday or school fees paid from the company account, are not for the business. They must be added back.",
+      },
+      {
+        type: "text",
+        heading: "Entertainment Expenses: When the 50% Rule Applies",
+        body: "Article 32 covers entertainment, amusement and recreation for customers, shareholders, suppliers and other business partners. It names meals, accommodation, transport, admission fees, and facilities and equipment used for entertainment. You deduct 50% and add back the other 50%.\n\nThe rule follows who is being entertained. Entertaining your own staff, for example at an annual party or a team day, is an employment cost and is fully deductible. A private event, such as a family wedding, is not.\n\nThe FTA guide also separates small refreshments from real hospitality. Food and drinks served during a business meeting at your office are incidental and fully deductible. Taking the same client to a restaurant falls under the 50% rule. The name of the account in your books does not matter: a client dinner posted to travel is still entertainment.",
+      },
+      {
+        type: "text",
+        heading: "Owner's Salary, Directors' Pay and Withdrawals",
+        body: "The answer depends on whether you have a company or trade in your own name.\n\nIf you have a company, a salary for work you really do is deductible, but only up to Market Value (Article 36). Market Value is what an unrelated person would be paid for the same work. Anything above it is added back. The same limit covers directors, officers and relatives of the owners. It does not apply to companies listed on a recognised stock exchange or regulated by a competent authority in the UAE.\n\nIf you trade in your own name, for example through a sole establishment, you and the business are the same taxable person. Money you take out is not deductible, even if you call it a salary and even if the amount is fair. Salaries you pay to your employees are still deductible.",
+      },
+      {
+        type: "text",
+        heading: "Equipment, Vehicles and Other Assets",
+        body: "When you buy a laptop, a delivery van or office furniture that your accounts treat as an asset, you do not deduct the price at once. You deduct the depreciation shown in your accounts each year. What counts as capital follows your accounting standards (Ministerial Decision No. 134 of 2023, Article 7).\n\nThere is one trap. If a cost would not have been deductible in the first place, you cannot make it deductible by adding it to an asset. The FTA guide gives the example of a fine that was added to the cost of an asset. The depreciation on that fine is not deductible.\n\nInvestment property held at fair value has its own rule. For tax periods starting on or after 1 January 2025, a business that elects the realisation basis can also elect to deduct up to 4% of the original cost each year (Ministerial Decision No. 173 of 2025). The election has a deadline and cannot be reversed.",
+      },
+      {
+        type: "text",
+        heading: "Interest and Loan Costs",
+        body: "Interest is deductible if the loan is for the business. If your net interest expense for a 12-month period is AED 12 million or less, the general cap does not apply. Above that, you can deduct AED 12 million or 30% of adjusted EBITDA, whichever is higher. Interest that is not allowed can be carried forward for up to 10 tax periods. Banks, insurance providers and individuals in business are outside this cap.\n\nThere is a second rule for loans from a Related Party. Interest is not deductible if the loan paid for a dividend, a return of capital, a capital contribution to a Related Party, or shares in a company that becomes a Related Party. This does not apply if you can show that the main purpose was not to gain a tax advantage. The rule treats you as having no tax advantage if the lender pays tax on the interest at 9% or more (Article 31).\n\nInterest is also the exception to the rule on exempt income. Other costs of earning exempt dividends or gains are not deductible, but interest can be, within the limits above (Article 29).",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "From accounting profit to taxable income", body: "A Dubai LLC shows an accounting profit of AED 1,200,000. Its costs include client dinners of AED 80,000, a staff party of AED 30,000, traffic fines and late VAT penalties of AED 15,000, a gift of AED 20,000 to a charity that is not a Qualifying Public Benefit Entity, a family holiday of AED 45,000 and recoverable input VAT of AED 10,000. It adds back AED 40,000 of the dinners (50%) and all of the fines, gift, holiday and VAT: AED 130,000 in total. The staff party stays deductible. Taxable income is AED 1,330,000. Tax is 9% of the amount above AED 375,000, so 9% of AED 955,000 = AED 85,950. Without the add-backs, the company would have paid AED 74,250, which is AED 11,700 too little." },
+          { title: "Owner paid more than the market rate", body: "An owner manages her own company and is paid AED 50,000 a month. The market rate for the same job is AED 35,000. The excess is AED 15,000 a month, so AED 180,000 for the year is added back." },
+          { title: "Sole establishment owner's salary", body: "A consultant trading in his own name records AED 200,000 as his own salary. None of it is deductible. The AED 90,000 he pays his assistant is deductible." },
+          { title: "Interest above AED 12 million", body: "A group company has net interest expense of AED 20 million and adjusted EBITDA of AED 50 million for the year. 30% of EBITDA is AED 15 million, which is higher than AED 12 million. It deducts AED 15 million and carries forward AED 5 million." },
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "How to Review Your Expenses Before You File",
+        items: [
+          { title: "Finish your accounts first", body: "Taxable income starts from the accounting profit in your financial statements (Article 20). Post all year-end entries, including depreciation and bad debts, before you make tax adjustments." },
+          { title: "Go through the risky accounts line by line", body: "Look at entertainment, travel, marketing, donations, government fees, repairs and miscellaneous expenses." },
+          { title: "Mark each cost as full, partial or not deductible", body: "Use the three lists above. For part-private costs, write down how you worked out the business share." },
+          { title: "Check payments to owners and relatives", body: "Compare salaries, rent and fees with what an unrelated person would be paid, and keep the evidence." },
+          { title: "Enter the adjustments and keep the workings", body: "Add the non-deductible amounts back in your Corporate Tax return on EmaraTax. Keep invoices, contracts and calculations for seven years after the end of the tax period (Article 56)." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Deducting 100% of client meals and hotel stays",
+          "Applying the 50% limit to staff parties, which are fully deductible",
+          "Leaving traffic fines and FTA penalties in the profit figure without adding them back",
+          "Assuming that every donation is deductible",
+          "Deducting your own salary when you trade in your own name",
+          "Deducting the full price of equipment in the year you buy it",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "Which expenses are not deductible under UAE Corporate Tax?", body: "The main ones are private costs, fines and penalties, bribes, dividends, an individual owner's withdrawals, UAE Corporate Tax, recoverable input VAT, foreign income tax, and donations to bodies that are not Qualifying Public Benefit Entities." },
+          { title: "Are entertainment expenses deductible in the UAE?", body: "Client, supplier and shareholder entertainment is 50% deductible under Article 32. Staff entertainment is generally fully deductible because it is an employment cost." },
+          { title: "Are salaries deductible under UAE Corporate Tax?", body: "Yes, if they are for the business and not excessive. Pay to owners, directors and their relatives is deductible only up to Market Value. An individual trading in his or her own name cannot deduct a salary to himself or herself." },
+          { title: "Are traffic fines and FTA penalties deductible?", body: "No. Article 33(2) disallows fines and penalties. The exception is an amount paid as compensation for damages or breach of contract." },
+          { title: "Are donations tax deductible in the UAE?", body: "Only if they go to a Qualifying Public Benefit Entity. These bodies are listed in a Cabinet Decision, so check the current list before you claim. The FTA guide applies the same test to Zakat." },
+          { title: "Are bad debts deductible?", body: "Yes, when they are written off in line with the accounting standards. If the customer pays later, the amount you recover is taxable when you record it." },
+          { title: "Is a company car deductible?", body: "The purchase price is not deducted at once. You deduct depreciation and running costs. If the car is an employee's benefit, the cost is generally deductible as part of pay, as long as it is not excessive. For a sole establishment, only the business share counts." },
+          { title: "Is VAT a deductible expense?", body: "VAT that you can recover from the FTA is not. VAT that you cannot recover can be deducted if the expense it relates to is deductible." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the Corporate Tax Law as amended up to Federal Decree-Law No. 28 of 2025, the Ministerial Decisions named above and the FTA guide on the Determination of Taxable Income (July 2024), as we understood them on 23 December 2026. English texts are unofficial translations, and the Arabic text prevails. How a cost is treated depends on the facts, so check before you file.",
+      },
+      {
+        type: "cta",
+        heading: "Not Sure Which Expenses You Can Claim?",
+        body: "Marifah Tax Advisory's experienced tax professionals can review your expense accounts, work out the add-backs, check owner and related-party payments, and prepare your Corporate Tax return on EmaraTax. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW QFZP CHECKLIST AND DE MINIMIS TEST (2026-12-23) ──
   {
     title: "Qualifying Free Zone Person Checklist: 0% Tax and the De Minimis Test",
@@ -2022,7 +2179,7 @@ export const blogs = [
     excerpt: "Is dividend income taxable in the UAE? For a company, dividends from another UAE company are exempt from Corporate Tax. Foreign dividends and capital gains on selling shares are exempt only under the Participation Exemption. Here are the tests, examples and common mistakes.",
     category: "Corporate Tax",
     readTime: "10 min read",
-    updated: "2026-12-13",
+    updated: "2026-12-23",
     cover: {
       src: "/office-workspace.jpg",
       alt: "Finance team reviewing dividend income and share sale gains for UAE Corporate Tax",
@@ -2046,7 +2203,7 @@ export const blogs = [
           "Profit and liquidation rights: at least 5% of distributable profits and of liquidation proceeds (Article 23(2)(c))",
           "Asset test: no more than 50% of assets in non-qualifying holdings (Article 23(2)(d)); Related Party investees only (Ministerial Decision No. 302 of 2024)",
           "Not exempt: a loss on liquidation of the investee (Article 23(8)); payments the investee can deduct (Article 23(6)(a))",
-          "Costs of earning exempt income: not deductible (Article 28(2)(b))",
+          "Costs of earning exempt income: not deductible (Article 28(2)(b)), except interest, which can be deductible within limits (Articles 29 to 31)",
           "UAE withholding tax on payments to non-residents, such as dividends: 0% (Article 45)",
         ],
       },
@@ -2084,7 +2241,7 @@ export const blogs = [
       {
         type: "text",
         heading: "Expenses Linked to Exempt Dividends and Gains",
-        body: "Under Article 28(2)(b), expenditure incurred in deriving exempt income is not deductible. So interest and fees your company pays only to buy or manage shares with exempt dividends and gains cannot reduce taxable income.\n\nA dividend your company pays to its own shareholders is not a deductible expense (Article 33(4)). No UAE withholding tax is deducted from it, as the rate under Article 45 is 0%.",
+        body: "Under Article 28(2)(b), expenditure incurred in deriving exempt income is not deductible. So fees your company pays only to manage shares with exempt dividends and gains cannot reduce taxable income.\n\nInterest is the exception. Article 29 allows interest to be deducted even when it relates to exempt income, for example on a bank loan used to buy shares. The limits still apply: the general cap on net interest in Article 30, and the rule in Article 31 on loans from a Related Party.\n\nA dividend your company pays to its own shareholders is not a deductible expense (Article 33(4)). No UAE withholding tax is deducted from it, as the rate under Article 45 is 0%.",
       },
       {
         type: "numbered",
@@ -2103,7 +2260,7 @@ export const blogs = [
           { title: "List every shareholding", body: "Record the company, country, percentage owned, profit and liquidation rights, acquisition cost and date for each investment." },
           { title: "Separate UAE and foreign dividends", body: "Dividends from UAE companies are exempt under Article 22(1). Foreign dividends and all share disposals need the Article 23 tests." },
           { title: "Test each holding and keep evidence", body: "Check the 5% or AED 4 million test, the 12-month period, the 9% test in the investee's country and, for Related Party investees, the asset test. Keep the share register and evidence of the investee's tax position." },
-          { title: "Remove non-deductible costs", body: "Add back interest, fees and other costs of earning exempt income (Article 28(2)(b))." },
+          { title: "Remove non-deductible costs", body: "Add back fees and other costs of earning exempt income (Article 28(2)(b)). Interest is not added back for this reason, but check the limits in Articles 30 and 31." },
           { title: "Report in the Corporate Tax return", body: "Take exempt dividends and gains out of taxable income in your return on EmaraTax and keep the working papers with your records." },
         ],
       },
@@ -2116,7 +2273,7 @@ export const blogs = [
           "Forgetting the 9% test for investees in countries with no or low corporate tax",
           "Selling a holding within 12 months and still treating the gain as exempt",
           "Claiming a loss on selling a qualifying shareholding, which is excluded just like a gain",
-          "Deducting interest and fees incurred to earn exempt income",
+          "Deducting fees and other costs of earning exempt income (interest has its own rules in Articles 29 to 31)",
         ],
       },
       {
