@@ -197,7 +197,7 @@ export const blogs = [
       {
         type: "text",
         heading: "Reconsideration, Assessment Review or Penalty Waiver?",
-        body: "These three requests are often confused. Choose the one that matches your reason.\n\nAsk for a reconsideration if you think the FTA decision is wrong in fact or in law. You can use it for any FTA decision.\n\nA Tax Assessment Review is optional and covers only a tax assessment and its related penalties (Article 28). It suits technical, calculation or audit procedure errors. Officials who were not on the audit team check the assessment, using the information you gave during the audit. The FTA's examples include a calculation error, no notice before the audit, or an assessment for a period that was not in the audit notice. Its clarification TAXP008 says to send the request to AssessmentReview@tax.gov.ae.\n\nIf you have new documents, use a reconsideration instead, because the FTA can reject a review request that contains new information. You can ask for a reconsideration within 40 business days of the review decision, or of the end of the FTA's time limit if it does not decide. You cannot do both at the same time, and you cannot ask for a review after you have filed a reconsideration.\n\nAsk for a penalty waiver if you accept that the violation happened but had a serious reason. Cabinet Decision No. 105 of 2021 lists cases such as the owner's illness or death, or a failure in the FTA's or a payment system. The waiver is a separate service on EmaraTax, and the FTA says it can take up to 110 business days.\n\nIf your penalty is for late Corporate Tax registration, check the FTA's waiver initiative first. The penalty is cancelled if you file your first return or annual declaration within seven months of the end of your first tax period.",
+        body: "These three requests are often confused. Choose the one that matches your reason.\n\nAsk for a reconsideration if you think the FTA decision is wrong in fact or in law. You can use it for any FTA decision.\n\nA Tax Assessment Review is optional and covers only a tax assessment and its related penalties (Article 28). It suits technical, calculation or audit procedure errors. Officials who were not on the audit team check the assessment, using the information you gave during the audit. The FTA's examples include a calculation error, no notice before the audit, or an assessment for a period that was not in the audit notice. Its clarification TAXP008 says to send the request to AssessmentReview@tax.gov.ae.\n\nIf you have new documents, use a reconsideration instead, because the FTA can reject a review request that contains new information. You can ask for a reconsideration within 40 business days of the review decision, or of the end of the FTA's time limit if it does not decide. You cannot do both at the same time, and you cannot ask for a review after you have filed a reconsideration.\n\nAsk for a penalty waiver if you accept that the violation happened but had a serious reason. Cabinet Decision No. 105 of 2021 lists cases such as the death or illness of a sole owner or a key employee, or a failure in the FTA's or a payment system, where this directly caused the delay. You must also confirm that the violation has been corrected and will not be repeated. The waiver is a separate service on EmaraTax, and the FTA says it can take up to 110 business days.\n\nIf your penalty is for late Corporate Tax registration, check the FTA's waiver initiative first. The penalty is cancelled if you file your first return or annual declaration within seven months of the end of your first tax period.",
       },
       {
         type: "numbered",
@@ -582,7 +582,7 @@ export const blogs = [
       },
       {
         type: "text",
-        heading: "New for 2026: Extra Report for Free Zone Distributors",
+        heading: "Extra Report for Free Zone Distributors",
         body: "Distribution qualifies only if it is carried on in or from a Designated Zone, goods that enter the UAE are imported through that zone, and the customer resells or processes the goods or is a public benefit entity. A customer that uses the goods itself does not count, even if it is a company. Neither does commission earned as a sales agent, because the distributor must own the goods. Goods that never enter the UAE, such as those shipped from one foreign country to another, can still qualify.\n\nFor tax periods starting on or after 1 January 2026, FTA Decision No. 6 of 2026 adds a report. A company that relies on this distribution activity must get an agreed-upon procedures report from an independent auditor licensed in the UAE. It checks that customers are resellers or processors and that goods came in through a Designated Zone. The report is due within 30 days after the Corporate Tax return deadline.\n\nFor a year ending 31 December 2026, the return is due by 30 September 2027 and the report by 30 October 2027. Without it, the distribution conditions are treated as not met. Start collecting customer trade licences, signed customer declarations and import documents now.",
       },
       {
@@ -1467,13 +1467,13 @@ export const blogs = [
   // ── NEW RECORD KEEPING RULES: VAT AND CORPORATE TAX (2026-12-17) ──
   {
     title: "UAE Record Keeping Rules: How Long to Keep VAT and Corporate Tax Records",
-    seoTitle: "UAE Record Keeping Rules: VAT & Corporate Tax (2026)",
+    seoTitle: "UAE Record Keeping Rules: VAT & Corporate Tax",
     seoDescription: "Keep VAT records 5 years, Corporate Tax records 7 years and VAT real estate records 15 years. What to keep, extensions, digital copies and penalties.",
     slug: "uae-record-keeping-rules-vat-corporate-tax",
     excerpt: "UAE record keeping rules explained: how long to keep VAT and Corporate Tax records (5, 7 and 15 years), when you must keep them longer, which invoices and books to keep, whether digital copies are enough, and the AED 10,000 penalty.",
     category: "Tax Procedures",
     readTime: "9 min read",
-    updated: "2026-12-17",
+    updated: "2026-12-23",
     cover: {
       src: "/document-review.jpg",
       alt: "Reviewing invoices and accounting records kept for UAE VAT and Corporate Tax record keeping requirements",
@@ -1558,7 +1558,7 @@ export const blogs = [
       {
         type: "text",
         heading: "Can You Keep Records Electronically?",
-        body: "Yes. Under Article 4 of the Tax Procedures Executive Regulation, you can keep the original documents, or keep the information from them as a photocopy or electronic copy. A copy is acceptable if it matches the original, stays available for the whole retention period, can be produced in readable form when the FTA asks, and lets the FTA check your tax position.\n\nSo scanned invoices and cloud accounting are fine, as long as the files are complete and readable and you can still open them years later, even after changing software. For VAT, Article 59(8) of the VAT Executive Regulation allows electronic tax invoices only if you can store a secure copy and the invoice's origin and integrity are guaranteed. Our guide to e-invoicing in the UAE covers the new e-invoicing system.",
+        body: "Yes. Under Article 4 of the Tax Procedures Executive Regulation, you can keep the original documents, or keep the information from them as a photocopy or electronic copy. A copy is acceptable if it matches the original, stays available for the whole retention period, can be produced in readable form when the FTA asks, and lets the FTA check your tax position.\n\nFTA Decision No. 4 of 2026, in force since 30 July 2026, adds rules for copies. A copy must include every page of the original, in the same order, so a partial scan is not accepted. It must be easy to read on a screen, and a paper copy must not fade during the retention period. A black-and-white copy of a colour document is fine if every detail stays legible. You must give the FTA access when it asks, including any passwords or encryption keys. Another company can keep your records for you, but you stay legally responsible for them.\n\nSo scanned invoices and cloud accounting are fine, as long as you follow these rules and can still open the files years later, even after changing software. For VAT, Article 59(8) of the VAT Executive Regulation allows electronic tax invoices only if you can store a secure copy and the invoice's origin and integrity are guaranteed. Our guide to e-invoicing in the UAE covers the new e-invoicing system.",
       },
       {
         type: "text",
@@ -1573,7 +1573,7 @@ export const blogs = [
       {
         type: "text",
         heading: "A New Safety Net for Missing Paperwork",
-        body: "The Tax Procedures Law amendment announced on 11 December 2026 gives auditors more flexibility. According to reports in The National and Khaleej Times, documents not provided during an audit can be accepted later if there were reasonable grounds for the delay. Auditors can also decide whether a transaction meets the tax rules on its substance, even where the documents are incomplete or have formal defects.\n\nThis helps businesses with genuine transactions and imperfect paperwork. It does not remove the duty to keep records, and the penalties above still apply.",
+        body: "Federal Decree-Law No. 15 of 2026 changed the Tax Procedures Law from 10 November 2026. If a required document is missing or defective, the auditor may still apply a tax treatment when other evidence shows that its real conditions are met (Article 17(2)). When you ask for a reconsideration, the FTA may also accept documents that you did not give during the audit, if there were reasonable grounds that prevented you from giving them (Article 29(5)).\n\nThis helps businesses with genuine transactions and imperfect paperwork. It does not remove the duty to keep records, and the penalties above still apply.",
       },
       {
         type: "checklist",
@@ -1606,7 +1606,7 @@ export const blogs = [
       {
         type: "alert",
         heading: "Check the Position Before You Act",
-        body: "This guide reflects the Tax Procedures Law and its Executive Regulation as amended by Cabinet Decision No. 17 of 2026, the VAT Law and Executive Regulation, the Corporate Tax Law, and the penalty decisions, as we understood them on 17 December 2026. Details of the December 2026 Tax Procedures Law amendment are based on press reports of the official announcement. English versions of UAE tax legislation are unofficial translations; the Arabic text prevails. Confirm your position with a tax professional before destroying any records.",
+        body: "This guide reflects the Tax Procedures Law and its Executive Regulation as amended by Cabinet Decision No. 17 of 2026, the VAT Law and Executive Regulation, the Corporate Tax Law, and the penalty decisions, as we understood them on 23 December 2026. It includes Federal Decree-Law No. 15 of 2026 and FTA Decision No. 4 of 2026. English versions of UAE tax legislation are unofficial translations; the Arabic text prevails. Confirm your position with a tax professional before destroying any records.",
       },
       {
         type: "cta",
@@ -1761,7 +1761,7 @@ export const blogs = [
   // ── NEW IFRS IN THE UAE: ACCOUNTING STANDARDS (2026-12-16) ──
   {
     title: "IFRS in the UAE: Which Accounting Standards Apply and Why",
-    seoTitle: "IFRS in the UAE: Accounting Standards Explained (2026)",
+    seoTitle: "IFRS in the UAE: Accounting Standards Explained",
     seoDescription: "UAE businesses use IFRS. For Corporate Tax, IFRS for SMEs is allowed up to AED 50m revenue and the cash basis up to AED 3m. What applies and what's new in 2027.",
     slug: "ifrs-in-uae-accounting-standards",
     excerpt: "Which accounting standards apply in the UAE? Companies must use international accounting standards, which in practice means IFRS. For Corporate Tax, you may use IFRS for SMEs if revenue is AED 50 million or less, and the cash basis up to AED 3 million. Here is why, what it changes in your books, and what is new from 2027.",
@@ -2060,7 +2060,7 @@ export const blogs = [
   // ── NEW EXCISE TAX ON SWEETENED DRINKS / SUGAR TAX (2026-12-16) ──
   {
     title: "Excise Tax on Sweetened Drinks in the UAE: The Sugar Tax Explained",
-    seoTitle: "UAE Sugar Tax: Excise Tax on Sweetened Drinks (2026)",
+    seoTitle: "UAE Sugar Tax: Excise Tax on Sweetened Drinks",
     seoDescription: "UAE excise on sweetened drinks since 2026: AED 1.09/litre at 8 g+ sugar per 100 ml, AED 0.79 at 5 g to under 8 g, AED 0 under 5 g.",
     slug: "uae-excise-tax-sweetened-drinks-sugar-tax",
     excerpt: "The UAE sugar tax now depends on how much sugar a drink contains. Since 1 January 2026, excise tax on sweetened drinks is AED 1.09 or AED 0.79 per litre, or nothing at all for low-sugar and diet drinks. Here is who pays it, what is excluded and how to avoid being taxed in the top band.",
@@ -2326,7 +2326,7 @@ export const blogs = [
   // ── NEW TAX INVOICE REQUIREMENTS: FULL AND SIMPLIFIED TAX INVOICES (2026-12-14) ──
   {
     title: "Tax Invoice Requirements in the UAE: Full and Simplified Tax Invoices",
-    seoTitle: "Tax Invoice Requirements UAE: Full vs Simplified (2026)",
+    seoTitle: "Tax Invoice Requirements UAE: Full vs Simplified",
     seoDescription: "A UAE tax invoice must show 'Tax Invoice', TRNs, invoice number, dates, prices and VAT in AED. Simplified invoices: unregistered buyers or AED 10,000 or less.",
     slug: "uae-tax-invoice-requirements-full-simplified",
     excerpt: "What must a tax invoice in the UAE include? The full list of details for a full tax invoice, when a simplified tax invoice is allowed, the 14-day deadline, invoices in foreign currency, tax credit notes, the AED 2,500 penalty and what changes under e-invoicing.",
@@ -2470,7 +2470,7 @@ export const blogs = [
   // ── NEW CORPORATE TAX ON DIVIDENDS AND CAPITAL GAINS: PARTICIPATION EXEMPTION (2026-12-13) ──
   {
     title: "UAE Corporate Tax on Dividends and Capital Gains: Participation Exemption",
-    seoTitle: "UAE Corporate Tax on Dividends and Capital Gains (2026)",
+    seoTitle: "UAE Corporate Tax on Dividends and Capital Gains",
     seoDescription: "Dividends from UAE companies are exempt. Foreign dividends and gains on shares are exempt only if the 5%, 12-month and 9% tax tests of Article 23 are met.",
     slug: "uae-corporate-tax-dividends-capital-gains-participation-exemption",
     excerpt: "Is dividend income taxable in the UAE? For a company, dividends from another UAE company are exempt from Corporate Tax. Foreign dividends and capital gains on selling shares are exempt only under the Participation Exemption. Here are the tests, examples and common mistakes.",
@@ -2770,8 +2770,8 @@ export const blogs = [
   // ── NEW REVERSE CHARGE VAT ON IMPORTED SERVICES (2026-12-12) ──
   {
     title: "Reverse Charge VAT in the UAE: Imported Services Guide for SMEs",
-    seoTitle: "Reverse Charge VAT UAE: Imported Services Guide 2026",
-    seoDescription: "Bought services from abroad? A VAT-registered UAE business pays 5% VAT itself under the reverse charge and usually recovers it. No self-invoice since 2026.",
+    seoTitle: "Reverse Charge VAT UAE: Imported Services Guide",
+    seoDescription: "Bought services from abroad? A VAT-registered UAE business pays 5% VAT itself under the reverse charge and usually recovers it. No self-invoice is needed.",
     slug: "uae-vat-reverse-charge-imported-services",
     excerpt: "Paying a foreign supplier for software, advertising or consulting? Under the UAE reverse charge mechanism, your business accounts for the 5% VAT itself. Here is when it applies, how to report it in Box 3 and Box 10, and what changed on 1 January 2026.",
     category: "VAT",
@@ -2893,7 +2893,7 @@ export const blogs = [
           { title: "What is reverse charge VAT in the UAE?", body: "It is the rule under Article 48 of the VAT Law where a UAE business buying goods or services from abroad accounts for the VAT itself, instead of the foreign supplier charging it." },
           { title: "Who pays reverse charge VAT in the UAE?", body: "The UAE business that receives the service. It declares the VAT in its own return and, where the conditions are met, recovers it as input VAT in the same return." },
           { title: "Is VAT applicable on imported services in the UAE?", body: "Yes, where the place of supply is in the UAE and the service would not be exempt if supplied in the UAE. For a VAT-registered business, the VAT is accounted for under the reverse charge." },
-          { title: "Do I need to issue a self-invoice for reverse charge in 2026?", body: "No. Since 1 January 2026, Article 48(1) of the VAT Law says a business importing Concerned Goods or Concerned Services does not have to issue a tax invoice to itself. You must still account for the VAT and keep the supporting documents." },
+          { title: "Do I need to issue a self-invoice for reverse charge?", body: "No. Since 1 January 2026, Article 48(1) of the VAT Law says a business importing Concerned Goods or Concerned Services does not have to issue a tax invoice to itself. You must still account for the VAT and keep the supporting documents." },
           { title: "Which boxes of the VAT return are used for reverse charge?", body: "Box 3 on the output side and Box 10 on the input side. Both are labelled \"Supplies subject to the reverse charge provisions\"." },
           { title: "Can I recover reverse charge VAT?", body: "Yes, to the extent the service is used for taxable supplies and the normal input VAT conditions are met. A business with exempt income can only recover part of it." },
           { title: "Is there VAT on foreign software subscriptions and online ads?", body: "Usually yes for a UAE business. If the provider is outside the UAE and does not charge UAE VAT, the business accounts for 5% VAT under the reverse charge. If the provider charges UAE VAT with a UAE Tax Registration Number, treat it as a normal purchase." },
@@ -3089,7 +3089,7 @@ export const blogs = [
       },
       {
         type: "text",
-        heading: "The UAE AML Law in 2026",
+        heading: "The UAE AML Law",
         body: "The UAE replaced its 2018 AML law with Federal Decree-Law No. 10 of 2025, issued on 30 September 2025. It covers money laundering, terrorism financing and, as a separate offence, proliferation financing (funding weapons of mass destruction). The law says who is a DNFBP is set out in the Executive Regulation. The old Executive Regulation (Cabinet Decision No. 10 of 2019) was repealed and replaced by Cabinet Resolution No. 134 of 2025, which took effect on 14 December 2025.\n\nFor DNFBPs supervised by the Ministry of Economy and Tourism (MoET, formerly the Ministry of Economy) and the Ministry of Justice, the list of violations and fines is in Cabinet Resolution No. 71 of 2024. The MoET lists it on its AML page as current legislation, and on 8 December 2026 it issued Circular No. 3 of 2026, asking DNFBPs to strengthen suspicious transaction reporting and to send their compliance officer to MoET training sessions.\n\nThe AML rules are federal, so they apply in Dubai, Abu Dhabi, Sharjah and every other emirate, on the mainland and in free zones. Companies in the DIFC and ADGM follow the same federal law, but are supervised by the DFSA and the FSRA, which add their own rulebooks.",
       },
       {
@@ -3949,7 +3949,7 @@ export const blogs = [
 
   // ── NEW UAE CORPORATE TAX LOSSES: CARRY FORWARD AND TRANSFER (2026-12-04) ─
   {
-    title: "UAE Corporate Tax Losses: Carry Forward and Transfer Rules (2026)",
+    title: "UAE Corporate Tax Losses: Carry Forward and Transfer Rules",
     slug: "uae-corporate-tax-losses-carry-forward-transfer",
     excerpt: "A Corporate Tax loss in the UAE can be carried forward with no time limit, but it can only cover 75% of a later year's taxable income. Moving it to another company needs 75% common ownership. How the rules work, with worked examples and the FTA's November 2026 clarifications.",
     category: "Corporate Tax",
@@ -4224,7 +4224,7 @@ export const blogs = [
     excerpt: "Since 1 October 2026, UAE businesses are expected to check their suppliers and purchases before deducting input VAT. What FTA Decision No. 13 of 2026 and Public Clarification VATP048 require, the AED 10,000, AED 100,000 and AED 375,000 thresholds, and how to protect your input VAT if a supplier turns out to be part of tax evasion.",
     category: "VAT",
     readTime: "10 min read",
-    updated: "2026-11-26",
+    updated: "2026-12-23",
     cover: {
       src: "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=1400&q=80&auto=format&fit=crop",
       alt: "Two business people shaking hands over a new supplier agreement",
@@ -4337,7 +4337,7 @@ export const blogs = [
           { title: "Does this apply to purchases made before 1 October 2026?", body: "The checks in FTA Decision No. 13 of 2026 apply from 1 October 2026. The rule allowing the FTA to reject input VAT where you should have been aware of tax evasion has been in the VAT Law since 1 January 2026, so good records matter for earlier purchases as well." },
           { title: "Do I need to check suppliers I have used for years?", body: "Yes. A regular supplier must be verified if it has not been verified in the previous 12 months, so long-standing suppliers need a check too and then a yearly review." },
           { title: "Does the bank letter have to be addressed to my company?", body: "No. The decision says the confirmation does not have to be issued to the buyer. A letter from a UAE bank to the supplier, such as an IBAN letter, confirming its account without reservations or conditions is enough." },
-          { title: "Can I still pay a supplier in cash?", body: "Only with care. The decision expects electronic payment. A cash payment needs a documented commercial reason, must be within the thresholds in the tax legislation and must be easy to verify. VATP048 says the cash thresholds will be set by a decision of the Minister of Finance." },
+          { title: "Can I still pay a supplier in cash?", body: "Only with care. The decision expects electronic payment. A cash payment needs a documented commercial reason, must be within the thresholds in the tax legislation and must be easy to verify. From 1 January 2027, you cannot recover input VAT on a supply over AED 100,000 that is paid, or meant to be paid, in cash. The total of the supplies you pay for in cash must also not go over AED 1 million in any 12 consecutive months (Ministerial Decision No. 256 of 2026)." },
           { title: "What happens if the FTA rejects my input VAT?", body: "You lose the deduction for the affected purchases, so the VAT you claimed becomes payable to the FTA, and the usual penalties for underpaid tax can apply on top. That is why the evidence of your checks is worth keeping." },
           { title: "Is a supplier's valid TRN enough?", body: "No. Checking the TRN on the FTA's TRN verification service is a sensible step, but the decision lists other checks: identity, place of business, risk indicators and, for larger suppliers, the bank letter and reputation review." },
         ],
@@ -4345,7 +4345,7 @@ export const blogs = [
       {
         type: "alert",
         heading: "Check the Position Before You Act",
-        body: "This guide reflects FTA Decision No. 13 of 2026 (the FTA's English text is an unofficial translation of the Arabic original), Public Clarification VATP048 and the VAT Law as they stood on 26 November 2026. When VATP048 was published, the cash payment thresholds were still to be set by a decision of the Minister of Finance. It is general information rather than advice on your particular facts, so confirm the current position before you rely on it.",
+        body: "This guide reflects FTA Decision No. 13 of 2026 (the FTA's English text is an unofficial translation of the Arabic original), Public Clarification VATP048 and the VAT Law as they stood on 26 November 2026, updated on 23 December 2026 for the cash payment limits in Ministerial Decision No. 256 of 2026. It is general information rather than advice on your particular facts, so confirm the current position before you rely on it.",
       },
       {
         type: "cta",
@@ -4357,7 +4357,7 @@ export const blogs = [
 
   // ── NEW BUSINESS BANK ACCOUNT: UAE RESIDENTS (2026-11-17) ───────────────
   {
-    title: "How to Open a Business Bank Account in the UAE as a Resident (2026 Guide)",
+    title: "How to Open a Business Bank Account in the UAE as a Resident",
     slug: "open-business-bank-account-uae-residents",
     excerpt: "For company owners with an Emirates ID: the documents banks ask for, the new 3-business-day rule, what you receive when the account opens, minimum balances and monthly fees at six UAE banks, and which accounts suit trading and service companies.",
     category: "Business Banking",
@@ -4527,7 +4527,7 @@ export const blogs = [
   },
   // ── NEW BUSINESS BANK ACCOUNT: NON-RESIDENTS (2026-11-17) ───────────────
   {
-    title: "How to Open a UAE Business Bank Account as a Non-Resident Without an Emirates ID (2026 Guide)",
+    title: "How to Open a UAE Business Bank Account as a Non-Resident Without an Emirates ID",
     slug: "open-business-bank-account-uae-non-residents",
     excerpt: "For company owners who live outside the UAE: your three routes to a business account, the extra documents banks ask non-residents for, realistic timelines, minimum balances and monthly fees, and the right type of bank for trading and service companies.",
     category: "Business Banking",
@@ -4719,8 +4719,9 @@ export const blogs = [
   },
   // ── NEW UAE TAX PENALTIES 2026 (2026-11-05) ────────────────────────────
   {
-    title: "UAE Tax Penalties 2026: Every FTA Fine Explained and What Changed on 14 April",
-    seoTitle: "UAE Tax Penalties 2026: FTA Fines for VAT & Corporate Tax",
+    title: "UAE Tax Penalties: Every FTA Fine Explained",
+    slug: "uae-tax-penalties-2026-every-fta-fine-explained-and-what-changed-on-14-april",
+    seoTitle: "UAE Tax Penalties: FTA Fines for VAT & Corporate Tax",
     seoDescription: "Every FTA penalty in one place: late registration, returns and payment, voluntary disclosures and e-invoicing, with worked examples and the April 2026 changes.",
     excerpt: "A plain-English guide to every FTA penalty for VAT, Corporate Tax, Excise Tax and e-invoicing, with worked examples, the 14 April 2026 changes, and practical ways to keep penalties down.",
     category: "Tax Procedures",
@@ -4734,7 +4735,7 @@ export const blogs = [
     sections: [
       {
         type: "text",
-        heading: "Why UAE Tax Penalties Matter More in 2026",
+        heading: "Why UAE Tax Penalties Matter",
         body: "The Federal Tax Authority (FTA) charges administrative penalties when a business registers late, files or pays late, makes an error, or doesn't keep proper records. On 14 April 2026, the penalties for VAT and Excise Tax changed under Cabinet Decision No. 129 of 2025. Some became smaller, and the way late payment is charged changed completely.\n\nThis guide explains every penalty in simple language, shows what being late actually costs, and covers the practical ways to keep penalties down. To work out your own figure, down to a single day late, use our free UAE Tax Penalty Calculator at marifahtax.com/uae-tax-penalty-calculator.",
       },
       {
@@ -4812,7 +4813,7 @@ export const blogs = [
       {
         type: "text",
         heading: "Corporate Tax Deadlines to Remember",
-        body: "Your Corporate Tax return and any tax due must be filed and paid within 9 months of the end of your tax period. For a financial year ending 31 December 2025, the deadline was 30 September 2026. For a year ending 31 March 2026, it is 31 December 2026. A return is due even if you made a loss or elected Small Business Relief, so a missed return is penalised even when no tax is owed.",
+        body: "Your Corporate Tax return and any tax due must be filed and paid within 9 months of the end of your tax period. For a financial year ending 31 December, the deadline is 30 September of the next year. For a year ending 31 March, it is 31 December of the same year. A return is due even if you made a loss or elected Small Business Relief, so a missed return is penalised even when no tax is owed.",
       },
       {
         type: "image",
@@ -4867,7 +4868,7 @@ export const blogs = [
           { title: "What is the penalty for filing a Corporate Tax return one day late?", body: "AED 500, because the penalty is charged for each month or part of a month. It rises by AED 500 a month for the first 12 months, then by AED 1,000 a month." },
           { title: "How is the 14% late payment penalty worked out?", body: "Divide 14% by 12 to get about 1.17% a month. Multiply that by the unpaid tax, then by the number of months or part months it stays unpaid, counting from the day after the due date." },
           { title: "Do the new VAT penalties apply to delays before 14 April 2026?", body: "The new amounts apply from 14 April 2026. For any part of a delay before that date, the previous rules may apply, so the FTA's figure can differ from a calculation using only today's rules." },
-          { title: "Did Corporate Tax penalties change in 2026?", body: "No. Corporate Tax penalties are set by Cabinet Decision No. 75 of 2023, as amended by Cabinet Decision No. 10 of 2024. The April 2026 reform covered VAT and Excise Tax." },
+          { title: "Did the April 2026 penalty changes affect Corporate Tax?", body: "No. Corporate Tax penalties are set by Cabinet Decision No. 75 of 2023, as amended by Cabinet Decision No. 10 of 2024. The April 2026 reform covered VAT and Excise Tax." },
           { title: "If I make a voluntary disclosure, do I still pay the tax?", body: "Yes. The penalty is added to the tax difference, which you still have to pay. Tax due under a voluntary disclosure must generally be paid within 20 business days of submitting it." },
           { title: "Can I calculate my exact penalty?", body: "Yes. Our free UAE Tax Penalty Calculator works out every FTA penalty for VAT, Corporate Tax, Excise Tax and e-invoicing to the day, using the rules in force today." },
         ],
@@ -5229,7 +5230,7 @@ export const blogs = [
           "Ministerial Decision No. 243 of 2025 — scope, exclusions and the obligations of issuers and recipients (amended by No. 197 of 2026 from 1 October 2026, and by No. 269 of 2026, announced on 21 December 2026)",
           "Ministerial Decision No. 244 of 2025 (as amended by Ministerial Decision No. 66 of 2026) — phases, thresholds and deadlines",
           "Ministerial Decision No. 168 of 2026 (which replaced Ministerial Decision No. 64 of 2025) — eligibility and accreditation of service providers",
-          "Cabinet Decision No. 173 of 2026 — violations and administrative penalties (announced on 30 October 2026, it replaces Cabinet Decision No. 106 of 2025 from the day after its publication in the Official Gazette)",
+          "Cabinet Decision No. 173 of 2026 — violations and administrative penalties (in force since 15 October 2026, it replaces Cabinet Decision No. 106 of 2025)",
           "UAE Electronic Invoicing Guidelines (Version 2.1, 25 November 2026) and the Mandatory Fields specification — operational guidance",
         ],
       },
@@ -5308,7 +5309,7 @@ export const blogs = [
           "Failing to issue and transmit an e-invoice on time — AED 100 per invoice, capped at AED 5,000 per calendar month",
           "Failing to issue and transmit an e-credit note on time — AED 100 per credit note, capped at AED 5,000 per calendar month",
           "Failing to notify your ASP of changes to registered data on time — AED 250 for each day of delay or part of a day, capped at AED 5,000 per calendar month",
-          "Cabinet Decision No. 173 of 2026 takes effect on the day after it is published in the Official Gazette. Until then, the penalties in Cabinet Decision No. 106 of 2025 continue to apply.",
+          "Cabinet Decision No. 173 of 2026 has been in force since 15 October 2026 and replaced the penalties in Cabinet Decision No. 106 of 2025.",
         ],
       },
       {
@@ -5336,7 +5337,7 @@ export const blogs = [
       {
         type: "alert",
         heading: "Rules Are Still Evolving",
-        body: "This article reflects the legislation and Ministry of Finance and FTA guidance available as of 1 November 2026, updated on 23 December 2026 for the new exclusions in Ministerial Decision No. 269 of 2026. That decision takes effect when it is published in the Official Gazette. The system is being rolled out in phases, and further decisions, guidelines and specifications are expected, so always confirm the current position on the Ministry of Finance and FTA websites before acting. This is general information, not legal advice for your specific situation.",
+        body: "This article reflects the legislation and Ministry of Finance and FTA guidance available as of 1 November 2026, updated on 23 December 2026 for the start date of the penalties in Cabinet Decision No. 173 of 2026 and the new exclusions in Ministerial Decision No. 269 of 2026. Decision No. 269 takes effect when it is published in the Official Gazette. The system is being rolled out in phases, and further decisions, guidelines and specifications are expected, so always confirm the current position on the Ministry of Finance and FTA websites before acting. This is general information, not legal advice for your specific situation.",
       },
       {
         type: "cta",
@@ -5354,7 +5355,7 @@ export const blogs = [
     excerpt: "When your input VAT is higher than your output VAT, you can claim the difference back. How VAT311 works on EmaraTax, what the FTA checks, how long it takes, and the new five-year limit on old credits.",
     category: "VAT",
     readTime: "9 min read",
-    updated: "2026-11-01",
+    updated: "2026-12-23",
     cover: {
       src: "https://images.unsplash.com/photo-1580674684081-7617fbf3d745?w=1400&q=80&auto=format&fit=crop",
       alt: "High-rise office and residential towers beside the water in Dubai during the day",
@@ -5456,7 +5457,7 @@ export const blogs = [
           "Staff benefits that no longer qualify. From 1 October 2026, Cabinet Decision No. 149 of 2026 limits recovery on benefits given under a contract or policy to the cases in FTA Decision No. 17 of 2026.",
           "Input tax relating to exempt supplies or non-business activity, or a weak apportionment calculation.",
           "Purchases linked to tax evasion. New Article 54 bis lets the FTA refuse input tax where you knew, or should have known, of the link. Skipping the supplier and transaction checks set by FTA Decision No. 13 of 2026 from 1 October 2026 counts as 'should have known'.",
-          "Cash payments. Cabinet Decision No. 149 of 2026 blocks input tax on cash-paid supplies above a value to be set by the Minister of Finance, so check whether that decision has been issued and covers your periods.",
+          "Cash payments. From 1 January 2027, input tax cannot be recovered on a supply over AED 100,000 that is paid, or meant to be paid, in cash. The total of the supplies you pay for in cash must also not go over AED 1 million in any 12 consecutive months (Ministerial Decision No. 256 of 2026).",
           "Figures that do not reconcile across the claim, the returns, the tax report, your ledger and customs import data.",
           "Overdue returns or bank details that fail validation, which hold up payment even when the claim is sound.",
         ],
@@ -5513,7 +5514,7 @@ export const blogs = [
       {
         type: "alert",
         heading: "Before You Rely on This Guide",
-        body: "This guide reflects UAE VAT and Tax Procedures legislation and FTA guidance in force on 1 November 2026. Several of these rules changed during 2026 and more decisions are expected, so confirm the current position on the FTA website before you claim. It is general information, not advice on your particular circumstances.",
+        body: "This guide reflects UAE VAT and Tax Procedures legislation and FTA guidance in force on 1 November 2026, updated on 23 December 2026 for the new cash payment limits. Several of these rules changed during 2026 and more decisions are expected, so confirm the current position on the FTA website before you claim. It is general information, not advice on your particular circumstances.",
       },
       {
         type: "cta",
@@ -5855,7 +5856,7 @@ export const blogs = [
       },
       {
         type: "alert",
-        heading: "The Late Deregistration Penalty Did Not Change in 2026",
+        heading: "The Late Deregistration Penalty Has Not Changed",
         body: "Missing the 3-month deadline costs AED 1,000, then a further AED 1,000 on the same date each month the application is still outstanding, up to AED 10,000. This comes from Cabinet Decision No. 75 of 2023, the Corporate Tax penalty schedule. Cabinet Decision No. 129 of 2025, in force since 14 April 2026, reworked the penalties in Cabinet Decision No. 40 of 2017, which covers the Tax Procedures Law, VAT and Excise Tax. It did not amend the Corporate Tax schedule, so this penalty is unchanged. It applies even when no tax is due, and the FTA's waiver initiative for late registration penalties does not cover it.",
       },
       {
@@ -6129,12 +6130,12 @@ export const blogs = [
       },
       {
         type: "text",
-        heading: "2025–2026 Penalty Waiver — Act Now",
+        heading: "Penalty Waiver for Late Registration",
         body: "The FTA introduced a penalty waiver initiative effective from 14 April 2025. If you missed your registration deadline, you can have the AED 10,000 penalty waived — provided you file your first Corporate Tax return (or annual declaration if exempt) within 7 months from the end of your first tax period. The initiative has no announced end date and applies to a first tax period whether past or future: for example, a business whose first tax period ends on 31 December 2026 would need to file by 31 July 2027. The waiver applies even if you have already received the penalty. After the waiver window closes, the AED 10,000 fine remains and is not automatically reversible.",
       },
       {
         type: "text",
-        heading: "2026 Penalty Framework Update",
+        heading: "Late Payment Penalties",
         body: "Cabinet Decision No. 129 of 2025, effective 14 April 2026, restructured the VAT and Excise Tax penalties, including a new late payment penalty of 14% per annum in place of the previous 2% plus 4% monthly structure. It did not change Corporate Tax penalties, which are set by Cabinet Decision No. 75 of 2023: late payment of Corporate Tax has attracted a monthly penalty at 14% per annum since 1 August 2023, and the AED 10,000 late registration penalty is unchanged. All businesses must also pay any tax due within the same 9-month filing window — there are no instalment options in the standard regime.",
       },
       {
@@ -6153,7 +6154,7 @@ export const blogs = [
   // ── ARTICLE 2 ──────────────────────────────────────────────────
   {
     title: "VAT Registration Requirements UAE",
-    excerpt: "VAT registration is mandatory once your taxable turnover exceeds AED 375,000. Here is every requirement, document, threshold, and deadline — fully updated for 2026.",
+    excerpt: "VAT registration is mandatory once your taxable turnover exceeds AED 375,000. Here is every requirement, document, threshold and deadline.",
     category: "VAT",
     readTime: "5 min read",
     sections: [
@@ -6199,7 +6200,7 @@ export const blogs = [
       },
       {
         type: "text",
-        heading: "2026 VAT Law Update — Federal Decree-Law No. 16 of 2025",
+        heading: "No More Self-Invoices for Imports — Federal Decree-Law No. 16 of 2025",
         body: "From 1 January 2026, the requirement to issue a self-invoice for standard reverse charge imports has been removed under Federal Decree-Law No. 16 of 2025. However, the obligation to declare and pay the VAT on reverse charge transactions remains fully in force. Record-keeping penalties were not reduced by Cabinet Decision No. 129 of 2025: they remain AED 10,000 for each violation and AED 20,000 for a repeat within 24 months.",
       },
       {
@@ -6221,6 +6222,7 @@ export const blogs = [
     excerpt: "A complete step-by-step guide to filing your UAE VAT return on EmaraTax — deadlines, boxes explained, common errors, and penalties to avoid.",
     category: "VAT",
     readTime: "7 min read",
+    updated: "2026-12-23",
     sections: [
       {
         type: "text",
@@ -6257,7 +6259,7 @@ export const blogs = [
       {
         type: "text",
         heading: "Step 4 — Review the Net VAT Position",
-        body: "EmaraTax will automatically calculate your net VAT due (output VAT minus input VAT). If output exceeds input, you owe that amount to the FTA. If input exceeds output, you have a VAT credit — you may carry it forward to the next period or submit a refund request. Always cross-check the calculated figure against your own accounting records before submitting.",
+        body: "EmaraTax will automatically calculate your net VAT due (output VAT minus input VAT). If output exceeds input, you owe that amount to the FTA. If input exceeds output, you have a VAT credit — you may carry it forward to the next period or submit a refund request. Since 1 January 2026, a credit that you do not use or claim within five years from the end of the tax period in which it arose is normally lost. If the five years have already passed, or end during 2026, you can still claim or use the credit until 31 December 2026. Always cross-check the calculated figure against your own accounting records before submitting.",
       },
       {
         type: "text",
@@ -6292,7 +6294,7 @@ export const blogs = [
   // ── ARTICLE 4 ──────────────────────────────────────────────────
   {
     title: "Free Zone Corporate Tax UAE — Complete Guide",
-    excerpt: "Free zone companies are NOT automatically exempt from UAE Corporate Tax. Here is the complete guide to Qualifying Free Zone Person (QFZP) status, the 5 conditions, and what happens if you fail.",
+    excerpt: "Free zone companies are NOT automatically exempt from UAE Corporate Tax. Here is the complete guide to Qualifying Free Zone Person (QFZP) status, the conditions, and what happens if you fail.",
     category: "Corporate Tax",
     readTime: "8 min read",
     updated: "2026-12-23",
@@ -6300,12 +6302,12 @@ export const blogs = [
       {
         type: "text",
         heading: "The Core Misconception",
-        body: "Many free zone business owners assume their free zone licence automatically exempts them from UAE Corporate Tax. It does not. Under Federal Decree-Law No. 47 of 2022, free zone entities are subject to UAE Corporate Tax. However, entities that qualify as a Qualifying Free Zone Person (QFZP) can access a 0% Corporate Tax rate on their qualifying income. The 0% rate is earned through compliance with five specific conditions — it is not automatic.",
+        body: "Many free zone business owners assume their free zone licence automatically exempts them from UAE Corporate Tax. It does not. Under Federal Decree-Law No. 47 of 2022, free zone entities are subject to UAE Corporate Tax. However, entities that qualify as a Qualifying Free Zone Person (QFZP) can access a 0% Corporate Tax rate on their qualifying income. The 0% rate depends on meeting every condition in the law. It is not automatic.",
       },
       {
         type: "text",
-        heading: "The 5 QFZP Conditions (All Must Be Met)",
-        body: "To be treated as a QFZP and access the 0% rate on qualifying income, a free zone entity must satisfy all five of the following conditions every year: (1) Maintain adequate substance in the UAE free zone — real offices, employees, and management decisions made locally. (2) Derive qualifying income as defined in Cabinet Decision No. 100 of 2023 — income from transactions with free zone persons that are the beneficial recipients, income from the Qualifying Activities listed in Ministerial Decision No. 229 of 2025, and qualifying intellectual property income, in each case excluding Excluded Activities. Services to foreign clients do not qualify just because the client is abroad. (3) Pass the De Minimis test — non-qualifying income must not exceed the lower of AED 5 million or 5% of total revenue. (4) No mainland election — the entity must not have elected to be treated as a standard mainland taxable person. (5) Comply with transfer pricing rules under Article 34 (arm's-length transactions with related parties) and Article 55 (transfer pricing documentation) of the CT Law.",
+        heading: "The QFZP Conditions (All Must Be Met)",
+        body: "To be treated as a QFZP and access the 0% rate on qualifying income, a free zone entity must satisfy all of the following conditions every year: (1) Maintain adequate substance in the free zone: carry out its core income-generating activities there, with adequate assets, qualified full-time employees and operating spending (for distribution, in a Designated Zone). These activities can be outsourced to others in a free zone if you supervise them adequately. (2) Derive qualifying income as defined in Cabinet Decision No. 100 of 2023 — income from transactions with free zone persons that are the beneficial recipients, income from the Qualifying Activities listed in Ministerial Decision No. 229 of 2025, and qualifying intellectual property income, in each case excluding Excluded Activities. Services to foreign clients do not qualify just because the client is abroad. (3) Pass the De Minimis test — non-qualifying revenue must not exceed the lower of AED 5 million or 5% of total revenue. (4) No mainland election — the entity must not have elected to be treated as a standard mainland taxable person. (5) Comply with transfer pricing rules under Article 34 (arm's-length transactions with related parties) and Article 55 (transfer pricing documentation) of the CT Law. (6) Prepare audited financial statements (Ministerial Decision No. 84 of 2025).",
       },
       {
         type: "text",
@@ -6355,7 +6357,7 @@ export const blogs = [
       {
         type: "text",
         heading: "Corporate Tax Return Deadlines for Free Zone Companies",
-        body: "Free zone entities must file their Corporate Tax return within 9 months of the end of their tax period. For a company with a financial year ending 31 December 2025, the return deadline is 30 September 2026. The return must accurately declare QFZP status, distinguish qualifying and non-qualifying income, and be supported by audited financials. Records must be retained for at least 7 years.",
+        body: "Free zone entities must file their Corporate Tax return within 9 months of the end of their tax period. For a company with a financial year ending 31 December, the return deadline is 30 September of the next year. The return must accurately declare QFZP status, distinguish qualifying and non-qualifying income, and be supported by audited financials. Records must be retained for at least 7 years.",
       },
       {
         type: "alert",
@@ -6378,12 +6380,12 @@ export const blogs = [
     excerpt: "DMCC companies are not automatically exempt from UAE Corporate Tax. Here is a clear, accurate guide to QFZP eligibility, DMCC-specific activities, and your filing and payment deadlines.",
     category: "Corporate Tax",
     readTime: "6 min read",
-    updated: "2026-12-02",
+    updated: "2026-12-23",
     sections: [
       {
         type: "text",
         heading: "DMCC and UAE Corporate Tax",
-        body: "The Dubai Multi Commodities Centre (DMCC) is one of the UAE's largest and most prestigious free zones. However, DMCC membership does not exempt a company from UAE Corporate Tax under Federal Decree-Law No. 47 of 2022. DMCC entities are subject to the same Corporate Tax framework as all other UAE businesses. The 0% rate on qualifying income is available — but only if the entity qualifies as a Qualifying Free Zone Person (QFZP) under the five-condition test administered by the Federal Tax Authority.",
+        body: "The Dubai Multi Commodities Centre (DMCC) is one of the UAE's largest and most prestigious free zones. However, DMCC membership does not exempt a company from UAE Corporate Tax under Federal Decree-Law No. 47 of 2022. DMCC entities are subject to the same Corporate Tax framework as all other UAE businesses. The 0% rate on qualifying income is available — but only if the entity qualifies as a Qualifying Free Zone Person (QFZP) by meeting every condition in the law, which is administered by the Federal Tax Authority.",
       },
       {
         type: "text",
@@ -6394,12 +6396,11 @@ export const blogs = [
         type: "checklist",
         heading: "DMCC QFZP Compliance Checklist",
         items: [
-          "Physical office space in DMCC (not a virtual/flexi-desk arrangement)",
-          "Employed staff in the UAE with sufficient expertise for the business activities",
-          "Board meetings and key management decisions made in the UAE",
+          "Core income-generating activities carried out in the free zone, or outsourced to others in a free zone with adequate supervision",
+          "Adequate assets, qualified full-time employees and operating spending in the free zone for those activities",
           "Non-qualifying revenue no more than the lower of AED 5 million or 5% of total revenue (de minimis)",
           "Audited IFRS financial statements prepared for the tax period",
-          "Transfer pricing documentation for all related-party transactions",
+          "Arm's length prices with related parties, and the transfer pricing documents the law requires",
           "Corporate Tax return filed within 9 months of financial year-end",
         ],
       },
@@ -6411,7 +6412,7 @@ export const blogs = [
       {
         type: "text",
         heading: "Filing and Payment Deadlines",
-        body: "Every DMCC company registered for Corporate Tax must file its return on EmaraTax within 9 months of the end of its financial year, and pay any tax due by the same date. There are no instalments. A Qualifying Free Zone Person must file a return too, even when all of its income is taxed at 0%. A financial year ending 31 March 2026 must be filed and paid by 31 December 2026, a year ending 30 June 2026 by 31 March 2027, and a calendar year 2026 by 30 September 2027. The deadline for calendar year 2025 was 30 September 2026. Filing late costs AED 500 for each month or part of a month for the first 12 months, then AED 1,000 a month. Paying late adds a monthly penalty at 14% a year on the unpaid tax. Both penalties come from Cabinet Decision No. 75 of 2023, as amended, and the April 2026 penalty changes did not alter them.",
+        body: "Every DMCC company registered for Corporate Tax must file its return on EmaraTax within 9 months of the end of its financial year, and pay any tax due by the same date. There are no instalments. A Qualifying Free Zone Person must file a return too, even when all of its income is taxed at 0%. A financial year ending 31 March must be filed and paid by 31 December of the same year, a year ending 30 June by 31 March of the next year, and a calendar year by 30 September of the next year. Filing late costs AED 500 for each month or part of a month for the first 12 months, then AED 1,000 a month. Paying late adds a monthly penalty at 14% a year on the unpaid tax. Both penalties come from Cabinet Decision No. 75 of 2023, as amended, and the April 2026 penalty changes did not alter them.",
       },
       {
         type: "alert",
@@ -6421,17 +6422,19 @@ export const blogs = [
       {
         type: "cta",
         heading: "DMCC Corporate Tax — Get It Right",
-        body: "Marifah Tax Advisory specialises in Corporate Tax compliance for DMCC and other UAE free zone entities. We assess your QFZP eligibility, prepare audited-aligned documentation, and file your return accurately before the September deadline. Contact us for a free consultation.",
+        body: "Marifah Tax Advisory specialises in Corporate Tax compliance for DMCC and other UAE free zone entities. We assess your QFZP eligibility, prepare audited-aligned documentation, and file your return accurately before your deadline. Contact us for a free consultation.",
       },
     ],
   },
 
   // ── ARTICLE 6 ──────────────────────────────────────────────────
   {
-    title: "UAE Corporate Tax for Small Business — Complete Guide 2025",
+    title: "UAE Corporate Tax for Small Business — Complete Guide",
+    slug: "uae-corporate-tax-for-small-business-complete-guide-2025",
     excerpt: "Small Business Relief allows eligible UAE businesses to pay 0% Corporate Tax. Here is who qualifies, how to elect it, and what changes after 31 December 2029.",
     category: "Corporate Tax",
     readTime: "5 min read",
+    updated: "2026-12-23",
     sections: [
       {
         type: "text",
@@ -6451,7 +6454,7 @@ export const blogs = [
           "Revenue for the current tax period must not exceed AED 3 million",
           "Revenue in each previous tax period since 1 June 2023 must also not have exceeded AED 3 million",
           "Must actively elect SBR in the Corporate Tax return — it is not applied automatically",
-          "Large multinationals subject to Pillar Two rules (Qualifying MNE Groups) are not eligible for SBR",
+          "Members of multinational groups with consolidated revenue above AED 3.15 billion cannot elect SBR",
         ],
       },
       {
@@ -6488,6 +6491,7 @@ export const blogs = [
     excerpt: "Late VAT registration in the UAE carries an automatic AED 10,000 penalty — plus retroactive VAT liability. Here is exactly what the FTA charges, and how to avoid it.",
     category: "VAT",
     readTime: "5 min read",
+    updated: "2026-12-23",
     sections: [
       {
         type: "text",
@@ -6516,7 +6520,7 @@ export const blogs = [
       {
         type: "text",
         heading: "Is There a Waiver for Late VAT Registration?",
-        body: "Unlike Corporate Tax (which has a formal waiver initiative for late registration penalties), there is no automatic waiver for late VAT registration penalties. Businesses that have received a penalty may submit a formal reconsideration request (Ta'arrud) to the FTA, but these are assessed on a case-by-case basis and are not guaranteed. The strongest grounds for reconsideration are genuine force majeure circumstances — not administrative oversight. Prevention is the only reliable strategy.",
+        body: "Unlike Corporate Tax (which has a formal waiver initiative for late registration penalties), there is no automatic waiver for late VAT registration penalties. You have two separate options.\n\nIf you think the penalty is wrong, for example because you applied on time, you can file a reconsideration request within 40 business days of being notified. If the penalty is correct but you had a serious reason, you can apply for a penalty waiver under Cabinet Decision No. 105 of 2021. The listed reasons include the illness of a sole owner or a key employee, or a failure in the FTA's system, where this directly caused the delay. You must also confirm that the violation has been corrected and will not be repeated. Each request is decided on its own facts. Our guide to FTA reconsideration requests explains both routes.",
       },
       {
         type: "text",
@@ -6541,14 +6545,15 @@ export const blogs = [
     title: "Difference Between VAT Exempt and Zero Rated in UAE",
     seoTitle: "VAT Exempt vs Zero-Rated in the UAE: Differences & Examples",
     seoDescription: "Both mean no VAT on the invoice, but only zero-rated sales let you reclaim input VAT. See which supplies are exempt, zero-rated or out of scope, with examples.",
-    excerpt: "Zero-rated and VAT-exempt supplies are both charged at 0% — but they are completely different in law. Getting this wrong can cost you thousands in disallowed input VAT.",
+    excerpt: "Zero-rated and VAT-exempt sales both mean no VAT on the invoice, but they are completely different in law. Getting this wrong can cost you input VAT that you were entitled to recover.",
     category: "VAT",
     readTime: "5 min read",
+    updated: "2026-12-23",
     sections: [
       {
         type: "text",
         heading: "Why the Difference Matters",
-        body: "Both zero-rated and VAT-exempt supplies result in 0% VAT being charged to the customer. However, they are treated very differently under UAE VAT law, and misclassifying a supply can result in disallowed input VAT deductions, incorrect VAT returns, and FTA penalties. Understanding the distinction is fundamental to accurate VAT compliance.",
+        body: "With both zero-rated and VAT-exempt supplies, the customer pays no VAT. However, they are treated very differently under UAE VAT law, and misclassifying a supply can result in disallowed input VAT deductions, incorrect VAT returns, and FTA penalties. Understanding the distinction is fundamental to accurate VAT compliance.",
       },
       {
         type: "text",
@@ -6562,7 +6567,7 @@ export const blogs = [
           "Exports of goods outside the UAE",
           "International transport of goods and passengers",
           "Certain means of transport (such as aircraft, ships, trains and trams) and related goods and services",
-          "Supply of certain medicines and medical equipment (as listed by the Ministry of Health)",
+          "Medicines and medical equipment that meet the registration or import approval test in Cabinet Decision No. 56 of 2017",
           "Investment-grade precious metals (gold, silver, platinum of 99%+ purity)",
           "First supply of residential buildings (within 3 years of completion)",
           "Educational services and related goods/services (qualifying institutions)",
@@ -6593,7 +6598,7 @@ export const blogs = [
       {
         type: "text",
         heading: "Out-of-Scope Supplies — A Third Category",
-        body: "There is a third category that is neither zero-rated nor exempt: out-of-scope supplies. These are supplies that fall entirely outside the UAE VAT framework — for example, salaries, grants, or supplies made outside the UAE. Out-of-scope supplies are not reported in your VAT return. Input VAT on costs related to out-of-scope activities is generally not recoverable.",
+        body: "There is a third category that is neither zero-rated nor exempt: out-of-scope supplies. These are supplies that fall entirely outside the UAE VAT framework — for example, salaries, grants, or supplies made outside the UAE. Out-of-scope supplies are not reported in your VAT return. Whether you can recover the input VAT on related costs depends on the activity. If you make a supply outside the UAE that would be taxable if it were made in the UAE, you can recover it (Article 54(1)(b) of the VAT Law). Input VAT on non-business activities generally cannot be recovered.",
       },
       {
         type: "alert",
@@ -6616,6 +6621,7 @@ export const blogs = [
     excerpt: "EmaraTax is the FTA's official portal for all UAE tax registrations and filings. Here is a complete, current guide to creating your account and navigating it correctly.",
     category: "VAT",
     readTime: "5 min read",
+    updated: "2026-12-23",
     sections: [
       {
         type: "text",
@@ -6653,7 +6659,7 @@ export const blogs = [
       {
         type: "text",
         heading: "Step 4 — Register for VAT or Corporate Tax",
-        body: "Once your entity profile is set up in EmaraTax, you can apply for VAT registration, Corporate Tax registration, or both. Click on the relevant registration type from your dashboard. Complete the application form accurately — errors in the form can delay approval or result in the FTA requesting additional documents. The FTA aims to process complete VAT registration applications within 20 working days.",
+        body: "Once your entity profile is set up in EmaraTax, you can apply for VAT registration, Corporate Tax registration, or both. Click on the relevant registration type from your dashboard. Complete the application form accurately — errors in the form can delay approval or result in the FTA requesting additional documents. For Corporate Tax registration, the FTA aims to respond to a complete application within 20 business days.",
       },
       {
         type: "text",
@@ -6692,6 +6698,7 @@ export const blogs = [
     excerpt: "UAE freelancers with annual business income above AED 1 million must register for Corporate Tax. Here is exactly what applies, what doesn't, and how to stay compliant.",
     category: "Corporate Tax",
     readTime: "6 min read",
+    updated: "2026-12-23",
     sections: [
       {
         type: "text",
@@ -6712,14 +6719,14 @@ export const blogs = [
           "First tax period for natural persons: Gregorian calendar year 2024",
           "Registration deadline (if above AED 1 million in 2024): 31 March 2025",
           "Later years: register by 31 March of the year after the calendar year in which your turnover first exceeds AED 1 million (non-resident individuals: within 3 months)",
-          "Tax return due: 9 months after the end of the calendar year (i.e., 30 September 2026 for FY 2025)",
-          "Personal employment income, dividends as an employee, and investment income are NOT business income",
+          "Tax return due: 9 months after the end of the calendar year, which is 30 September of the next year",
+          "Salary, personal investment income such as dividends, and personal real estate income from activity that does not need a licence are NOT business income",
         ],
       },
       {
         type: "text",
         heading: "What Income Counts for the AED 1 Million Test?",
-        body: "Business income that counts toward the AED 1 million threshold includes income from freelance services, consulting, contracting, rental income from real estate held as a business activity, and any other income from carrying on a business. Income that does NOT count includes salary from employment, investment returns on personal assets (dividends, interest on personal savings), and income from one-time personal asset sales. If you are unsure whether your income constitutes 'business income', the FTA's guidance recommends considering whether the activity is conducted with regularity, continuity, and for profit.",
+        body: "Business income that counts toward the AED 1 million threshold includes income from freelance services, consulting, contracting, rental income only where the activity is carried on through a licence or needs one, and any other income from carrying on a business. Income that does NOT count includes salary from employment, investment returns on personal assets (dividends, interest on personal savings), and income from one-time personal asset sales. If you are unsure whether your income constitutes 'business income', the FTA's guidance recommends considering whether the activity is conducted with regularity, continuity, and for profit.",
       },
       {
         type: "text",
@@ -6755,6 +6762,7 @@ export const blogs = [
     excerpt: "Your Corporate Tax return must be filed within 9 months of your financial year-end. Here is exactly how to file on EmaraTax — boxes explained, deadlines, and common mistakes to avoid.",
     category: "Corporate Tax",
     readTime: "7 min read",
+    updated: "2026-12-23",
     sections: [
       {
         type: "text",
@@ -6764,7 +6772,7 @@ export const blogs = [
       {
         type: "text",
         heading: "Filing Deadline — 9 Months from Year-End",
-        body: "You must file your Corporate Tax return and pay any tax due within 9 months from the end of your financial year. For example: if your financial year ends 31 December 2025, your return is due by 30 September 2026. If your year ends 31 March 2026, your return is due by 31 December 2026. There is no general extension (the FTA can direct a different date, but has only done so in specific cases it has announced) — late filing triggers a fixed AED 500 penalty per month for the first 12 months, and AED 1,000 per month thereafter.",
+        body: "You must file your Corporate Tax return and pay any tax due within 9 months from the end of your financial year. For example: if your financial year ends on 31 December, your return is due by 30 September of the next year. If your year ends on 31 March, your return is due by 31 December of the same year. There is no general extension (the FTA can direct a different date, but has only done so in specific cases it has announced) — late filing triggers a fixed AED 500 penalty per month for the first 12 months, and AED 1,000 per month thereafter.",
       },
       {
         type: "checklist",
@@ -6775,7 +6783,7 @@ export const blogs = [
           "List of related party transactions (transfer pricing disclosure)",
           "Details of exempt income (dividends, capital gains under Participation Exemption)",
           "Depreciation schedule and fixed asset register",
-          "Loan agreements (for interest deduction capping under 30% EBITDA rule)",
+          "Loan agreements (to check the interest limitation rules)",
           "Free zone income breakdown (qualifying vs non-qualifying) if applicable",
         ],
       },
@@ -6806,7 +6814,7 @@ export const blogs = [
           "Filing late — the 9-month deadline is fixed unless the FTA directs otherwise in specific cases",
           "Not electing Small Business Relief when eligible",
           "Claiming 100% of entertainment expenses (only 50% is deductible)",
-          "Not applying the 30% EBITDA cap on net interest expenses",
+          "Not checking the interest cap when net interest expense is above AED 12 million",
           "Missing related party disclosures — FTA can impose penalties for incomplete transfer pricing documentation",
           "Free zone companies filing as mainland — losing QFZP status unnecessarily",
           "Forgetting to carry forward prior-year losses in the return",

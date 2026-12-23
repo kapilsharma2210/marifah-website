@@ -31,7 +31,7 @@ const faqSchema = {
                   "name": "What documents are needed for Corporate Tax registration in UAE?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "For UAE Corporate Tax registration, you need: Trade Licence copy, Memorandum of Association (MOA), Emirates ID and passport copies of all owners/directors, company bank account details, and financial year start date. Our team guides you through the exact checklist and submits everything to the FTA on your behalf."
+                    "text": "For UAE Corporate Tax registration, you need: the trade licence, the passport of the authorised signatory, proof of their authority such as the Memorandum of Association or a power of attorney, and the passport of any individual who directly owns 25% or more. UAE residents also need their Emirates ID. The FTA can ask for more information. Our team guides you through the checklist."
                   }
                 },
                 {
@@ -39,7 +39,7 @@ const faqSchema = {
                   "name": "Can free zone companies avoid Corporate Tax in UAE?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Free zone companies are NOT automatically exempt from UAE Corporate Tax. To qualify for the 0% Qualifying Free Zone Person (QFZP) rate, your company must meet 5 specific conditions set by the FTA — including deriving income only from qualifying activities and maintaining adequate substance. We assess your eligibility and structure your compliance accordingly."
+                    "text": "Free zone companies are NOT automatically exempt from UAE Corporate Tax. To qualify for the 0% Qualifying Free Zone Person (QFZP) rate, your company must meet every condition in the law, including adequate substance, qualifying income, a limit on non-qualifying revenue, audited financial statements and transfer pricing rules. Income that does not qualify is taxed at 9%. We assess your eligibility before you file."
                   }
                 },
                 {
@@ -47,7 +47,7 @@ const faqSchema = {
                   "name": "What happens if I file VAT returns late in UAE?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Late VAT return filing in UAE attracts an immediate penalty of AED 1,000 for the first offence, rising to AED 2,000 for repeated violations within 24 months. Additional penalties of 2% per month apply on any unpaid VAT. The FTA may also block your EmaraTax account. Marifah handles all filing deadlines proactively so you never face these penalties."
+                    "text": "Late VAT return filing in UAE attracts an immediate penalty of AED 1,000 for the first offence, rising to AED 2,000 for repeated violations within 24 months. VAT paid late has its own penalty: 14% a year on the unpaid tax, charged monthly. Marifah tracks your deadlines and helps you file on time."
                   }
                 }
               ]

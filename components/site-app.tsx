@@ -67,7 +67,7 @@ const services = [
     sections: [
       {
         title: "Corporate Tax Registration",
-        body: "Register your business with the Federal Tax Authority before the deadline. Penalties for non-registration start at AED 10,000.",
+        body: "Register your business with the Federal Tax Authority before the deadline. The penalty for late registration is AED 10,000.",
       },
       {
         title: "Return Filing",
@@ -204,9 +204,9 @@ const process = [
 const faqs = [
   { q: "Is Corporate Tax mandatory for all UAE businesses?", a: "Yes. Every UAE business that is a taxable person must register for Corporate Tax with the FTA and file a return, whatever its profit. Profit up to AED 375,000 is taxed at 0% and profit above that at 9%. Even exempt businesses may need to register. The penalty for late registration is AED 10,000." },
   { q: "How long does VAT registration take?", a: "With Marifah, VAT registration (TRN) is typically completed within 3–5 working days once all documents are submitted. We guide you through every step." },
-  { q: "What documents are needed for Corporate Tax registration?", a: "Trade License, Emirates ID of owner/manager, Memorandum of Association, financial statements, and EmaraTax portal access. We provide a full checklist after your free consultation." },
+  { q: "What documents are needed for Corporate Tax registration?", a: "Your trade licence, the passport of the authorised signatory, proof of their authority such as the Memorandum of Association, and the passport of any individual who directly owns 25% or more. UAE residents also need their Emirates ID, and the FTA can ask for more. We provide a full checklist after your free consultation." },
   { q: "Can free zone companies avoid Corporate Tax?", a: "Qualifying Free Zone Persons (QFZPs) can enjoy 0% on qualifying income — but strict FTA conditions apply. Non-qualifying income is taxed at 9%. Our experts assess your eligibility." },
-  { q: "What happens if I file VAT returns late?", a: "Late VAT filing attracts penalties starting at AED 1,000 for the first offence, increasing to AED 2,000 for subsequent offences. Interest also applies on unpaid VAT amounts." },
+  { q: "What happens if I file VAT returns late?", a: "Late VAT filing attracts penalties starting at AED 1,000 for the first offence, increasing to AED 2,000 if it is repeated within 24 months. VAT paid late also has a penalty of 14% a year on the unpaid amount, charged monthly." },
 ];
 
 const pageContent: Record<string, { title: string; sections: { heading: string; body: string }[] }> = {
@@ -222,7 +222,7 @@ const pageContent: Record<string, { title: string; sections: { heading: string; 
       { heading: "UAE VAT Services", body: "VAT at 5% applies to most goods and services in UAE. Whether you need VAT registration, quarterly return filing, VAT refund assistance, or deregistration — our team has you covered. We review your invoices, reconcile your VAT accounts, and file accurate returns so you are always compliant with FTA." },
       { heading: "Accounting & Bookkeeping", body: "Clean books are the foundation of a healthy business. Our accounting team provides monthly bookkeeping, financial statement preparation, MIS reporting, and accounting review services. We use modern accounting software to give you real-time visibility of your business finances." },
       { heading: "Tax Consultancy & Advisory", body: "Every business is unique, and so is its tax situation. Our senior advisors provide personalised tax planning strategies to legally minimise your tax liability, structure your business efficiently, and protect your profits." },
-      { heading: "Why Act Now?", body: "FTA penalties for non-compliance start at AED 1,000 and can go up to AED 50,000 or more. Every day of delay increases your risk. Our team is ready to get your business fully compliant — quickly and affordably. Book a free consultation today." },
+      { heading: "Why Act Now?", body: "Late registration alone costs AED 10,000, and some FTA penalties can reach AED 50,000 or more. Penalties for late payment and for a late Corporate Tax return grow every month. Our team is ready to get your business fully compliant — quickly and affordably. Book a free consultation today." },
     ],
   },
   packages: {
@@ -1712,9 +1712,9 @@ export function SiteApp({
           <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-transparent pointer-events-none" />
           <div className="relative z-10">
             <p className="text-xs font-bold tracking-widest uppercase text-gold mb-4">Act Now — Don't Risk Penalties</p>
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">FTA Penalties Start at AED 1,000</h2>
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">Late Registration Costs AED 10,000</h2>
             <p className="text-muted-foreground mb-8 max-w-xl mx-auto">
-              Non-compliance penalties can reach AED 50,000+. Get your business fully compliant today with a free consultation from our experts.
+              Some FTA penalties can reach AED 50,000 or more. Get your business fully compliant today with a free consultation from our experts.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button onClick={() => setConsultancyOpen(true)} className="bg-primary text-primary-foreground rounded-full px-8 py-3 hover:bg-primary/90 text-base font-medium shadow-lg hover:scale-105 transition-all">

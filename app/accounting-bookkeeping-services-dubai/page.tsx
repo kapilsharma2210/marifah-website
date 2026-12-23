@@ -30,7 +30,7 @@ const config: LandingConfig = {
     },
     {
       title: "Financial statements",
-      body: "Your profit and loss statement and balance sheet are prepared regularly under the accounting standards accepted in the UAE (IFRS, or IFRS for SMEs where your revenue is below AED 50 million).",
+      body: "Your profit and loss statement and balance sheet are prepared regularly under the accounting standards accepted in the UAE (IFRS, or IFRS for SMEs where your revenue is AED 50 million or less).",
     },
     {
       title: "MIS and management reporting",
@@ -52,7 +52,7 @@ const config: LandingConfig = {
       ["Corporate Tax records", "Keep for 7 years after the tax period"],
       ["VAT records", "Keep for at least 5 years"],
       ["Corporate Tax starting point", "Your accounting net profit"],
-      ["Accounting standard", "IFRS, or IFRS for SMEs (revenue under AED 50M)"],
+      ["Accounting standard", "IFRS, or IFRS for SMEs (revenue up to AED 50M)"],
       ["Audited accounts", "Revenue over AED 50M, free zone (QFZP) or tax group"],
     ],
     note: "Even businesses below the VAT threshold or electing Small Business Relief must keep records that support their Corporate Tax return.",
@@ -70,7 +70,7 @@ const config: LandingConfig = {
     },
     {
       q: "Which accounting standard should my business use?",
-      a: "Businesses in the UAE prepare their accounts under IFRS. If your revenue is below AED 50 million, you can use IFRS for SMEs instead, which is simpler. We tell you which applies in your free consultation.",
+      a: "Businesses in the UAE prepare their accounts under IFRS. If your revenue is AED 50 million or less, you can use IFRS for SMEs instead, which is simpler. We tell you which applies in your free consultation.",
     },
     {
       q: "How long must I keep my accounting records?",

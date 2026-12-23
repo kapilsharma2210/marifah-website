@@ -39,11 +39,11 @@ const whoMustRegister = [
 const faqs = [
   { q: "Is Corporate Tax registration mandatory for all UAE businesses?", a: "Every UAE company, including mainland LLCs, free zone companies and branches of foreign companies, must register for Corporate Tax with the Federal Tax Authority (FTA) and file a return each year, even if no tax is due. Individuals (including sole proprietors and freelancers) must register when their business turnover exceeds AED 1 million in a calendar year. Late registration carries an AED 10,000 penalty." },
   { q: "What is the Corporate Tax rate in the UAE?", a: "For resident businesses, taxable income up to AED 375,000 is taxed at 0% and income above AED 375,000 at 9%. A Qualifying Free Zone Person pays 0% on qualifying income and 9% on other taxable income. Separately, large multinational groups with global revenue of EUR 750 million or more may be subject to the 15% Domestic Minimum Top-up Tax." },
-  { q: "When is the Corporate Tax return due?", a: "The return must be filed, and any tax paid, within 9 months of the end of your tax period. For a year ending 31 December 2025 the deadline is 30 September 2026; for a year ending 31 March 2026 it is 31 December 2026." },
+  { q: "When is the Corporate Tax return due?", a: "The return must be filed, and any tax paid, within 9 months of the end of your tax period. For a year ending 31 December, the deadline is 30 September of the next year. For a year ending 31 March, it is 31 December of the same year." },
   { q: "What is the penalty for filing a Corporate Tax return late?", a: "AED 500 for each month (or part of a month) of delay in the first 12 months, then AED 1,000 per month after that. Tax paid late attracts a late payment penalty as well." },
   { q: "What is Small Business Relief and who can claim it?", a: "Resident businesses whose revenue is AED 3 million or less in the tax period, and in every earlier tax period, can elect Small Business Relief and be treated as having no taxable income. It is available for tax periods ending on or before 31 December 2029. It must be elected in the return; it is not automatic. Qualifying Free Zone Persons and members of large multinational groups cannot use it." },
   { q: "Do free zone companies pay Corporate Tax?", a: "They must register and file. A free zone company that meets all the Qualifying Free Zone Person conditions (adequate substance, qualifying income, the de minimis test, audited financial statements and transfer pricing compliance) pays 0% on qualifying income; other income is taxed at 9%. If a condition is not met, the company loses the 0% rate." },
-  { q: "Do I need audited financial statements for Corporate Tax?", a: "Audited financial statements are required if your revenue in the tax period exceeds AED 50 million, or if you are a Qualifying Free Zone Person. Other businesses must still keep proper financial statements and records." },
+  { q: "Do I need audited financial statements for Corporate Tax?", a: "Audited financial statements are required if your revenue in the tax period exceeds AED 50 million, if you are a Qualifying Free Zone Person, or if you file as a tax group. Other businesses must still keep proper financial statements and records." },
   { q: "How long must I keep Corporate Tax records?", a: "Records and documents that support your Corporate Tax return must be kept for 7 years after the end of the tax period they relate to." },
   { q: "What documents do you need from me?", a: "Usually your trade licence, Memorandum of Association, the owner's or manager's Emirates ID and passport, your EmaraTax login, and your financial statements or accounting records for the year. We send a full checklist after your free consultation." },
   { q: "How much do Corporate Tax consultants charge in the UAE?", a: "Our Corporate Tax registration costs AED 499 and return filing starts from AED 1,999, with no hidden charges. Complex cases such as free zone or transfer pricing reviews are quoted after a free consultation." },
@@ -205,8 +205,8 @@ export default function CorporateTaxConsultantsUAE() {
           <div className="rounded-2xl border border-primary/20 overflow-hidden">
             {[
               ["Return filing and tax payment", "Within 9 months after the end of your tax period"],
-              ["Year ending 31 March 2026", "Return due by 31 December 2026"],
-              ["Year ending 31 December 2025", "Return due by 30 September 2026"],
+              ["Year ending 31 March", "Return due by 31 December of the same year"],
+              ["Year ending 31 December", "Return due by 30 September of the next year"],
               ["Late registration", "AED 10,000 penalty"],
               ["Late return", "AED 500 per month for the first 12 months, then AED 1,000 per month"],
               ["Record keeping", "Keep records for 7 years after the end of the tax period"],

@@ -38,7 +38,7 @@ const config: LandingConfig = {
     },
     {
       title: "Interest and tax losses",
-      body: "Net interest expense above AED 12 million a year is deductible only up to 30% of adjusted EBITDA. Tax losses can be carried forward and set against up to 75% of taxable income in later years. We show how these rules affect you.",
+      body: "If your net interest expense is above AED 12 million a year, you can deduct up to AED 12 million or 30% of adjusted EBITDA, whichever is higher. Banks, insurance providers and individuals are outside this cap. Tax losses can be carried forward and set against up to 75% of taxable income in later years. We show how these rules affect you.",
     },
     {
       title: "Your records and accounts",

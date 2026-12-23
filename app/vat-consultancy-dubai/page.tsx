@@ -39,16 +39,16 @@ const penalties = [
   { violation: "Late VAT return filing (1st offence)", penalty: "AED 1,000" },
   { violation: "Late VAT return filing (repeat)", penalty: "AED 2,000" },
   { violation: "Late VAT payment", penalty: "14% per annum" },
-  { violation: "Incorrect VAT return", penalty: "AED 3,000 – 5,000" },
-  { violation: "Failure to display TRN", penalty: "AED 10,000" },
+  { violation: "Incorrect VAT return", penalty: "AED 500, plus a percentage if tax was underpaid" },
+  { violation: "Tax invoice not issued on time", penalty: "AED 2,500 for each case" },
 ];
 
 const faqs = [
   { q: "What is the VAT registration threshold in UAE?", a: "AED 375,000 in taxable turnover in the previous 12 months triggers mandatory VAT registration. Voluntary registration is possible above AED 187,500." },
   { q: "How long does VAT registration take?", a: "3–5 working days when documents are correctly submitted. We manage the full process end to end." },
-  { q: "What is a Tax Registration Number (TRN)?", a: "A TRN is your unique 15-digit VAT identification number issued by the FTA. You must display it on all tax invoices. Failure to do so attracts an AED 10,000 penalty." },
+  { q: "What is a Tax Registration Number (TRN)?", a: "A TRN is your unique 15-digit VAT identification number issued by the FTA. You must show it on your VAT returns and tax invoices. Your customers need a valid tax invoice to recover the VAT you charge them." },
   { q: "Can I claim back VAT paid on business expenses?", a: "Yes. Input VAT on business expenses can be offset against output VAT you collect. This is calculated in your VAT return. We ensure you claim every dirham you are entitled to." },
-  { q: "Do free zone companies pay UAE VAT?", a: "Generally yes, unless operating in a Designated Zone. The treatment depends on where your customers are based and the nature of your supply." },
+  { q: "Do free zone companies pay UAE VAT?", a: "Yes. Free zone companies follow the same VAT registration rules as mainland companies. In a Designated Zone, some sales of goods can be treated as made outside the UAE if strict conditions are met. Services supplied there are generally treated as made in the UAE." },
 ];
 
 export default function VATConsultancyDubai() {

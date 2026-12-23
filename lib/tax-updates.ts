@@ -206,7 +206,7 @@ export const UPDATES: TaxUpdate[] = [
     sources: [{ label: "FTA – VAT legislation (Directive 2026-06)", url: FTA_VAT }],
   },
   {
-    id: "cd-173-2026", date: "2026-10-30", category: "einv", kind: "Cabinet Decision",
+    id: "cd-173-2026", date: "2026-10-30", effective: "2026-10-15", category: "einv", kind: "Cabinet Decision",
     title: "New e-invoicing penalties: Cabinet Decision No. 173 of 2026 replaces No. 106 of 2025",
     short: "New e-invoicing penalties under Cabinet Decision No. 173 of 2026",
     summary: "Failing to implement e-invoicing or appoint a service provider costs AED 5,000 plus AED 5,000 a month (maximum AED 50,000 in 12 months). Each e-invoice or e-credit note not issued on time costs AED 100, up to AED 5,000 a month. Not telling your provider about data changes costs AED 250 a day, up to AED 5,000 a month.",
@@ -321,7 +321,18 @@ export const UPDATES: TaxUpdate[] = [
     summary: "Late payment is now 14% a year charged monthly instead of 2% + 4% + 1% a day. Voluntary disclosures cost 1% a month instead of 5%–40%, an error found after an audit notice is 15% plus 1% a month, and an incorrect return is AED 500.",
     whoIsAffected: "VAT and Excise Tax registrants",
     sources: [{ label: "FTA announcement", url: "https://tax.gov.ae/en/media.centre/news/federal.tax.authority.announces.entry.into.force.of.the.decision.amending.administrative.penalties.imposed.for.violations.of.tax.legislation.and.calls.on.registrants.to.benefit.from.the.advantages.of.the.new.decision.aspx" }],
-    related: { label: "Our UAE tax penalties guide", href: blog("UAE Tax Penalties 2026: Every FTA Fine Explained and What Changed on 14 April") },
+    related: { label: "Our UAE tax penalties guide", href: "/blog/uae-tax-penalties-2026-every-fta-fine-explained-and-what-changed-on-14-april" },
+  },
+  {
+    id: "rd-tax-credit-2026", date: "2026-03-18", effective: "2026-01-01", category: "ct", kind: "Ministerial Decision",
+    title: "Research and development (R&D) tax credit: Ministerial Decision No. 24 of 2026",
+    summary: "Businesses can claim a tax credit of 15%, 35% or 50% of qualifying R&D spending, depending on how much they spend and how many R&D staff they have. Qualifying spending is capped at AED 5 million per tax period, so the largest credit is AED 2 million. The credit is non-refundable and is set against Corporate Tax or Top-up Tax. Each project needs pre-approval from the Emirates Research and Development Council and at least AED 500,000 of qualifying spending per tax period. It is not available if you elect Small Business Relief. Applies to tax periods starting on or after 1 January 2026.",
+    whoIsAffected: "Companies that carry out qualifying R&D activities",
+    sources: [
+      { label: "Cabinet Decision No. 215 of 2025 (MoF)", url: "https://mof.gov.ae/wp-content/uploads/2026/03/Cabinet-Decision-No.-215-of-2025-on-Research-Development-Tax-Credit-en.pdf" },
+      { label: "Ministerial Decision No. 24 of 2026 (MoF)", url: "https://mof.gov.ae/wp-content/uploads/2026/03/Ministerial-Decision-No.-24-of-2026-on-the-Implementation-of-Certain-Provisions-of-Cabinet-Decision-No.-215-of-2025-on-Research-Development-Tax-Credit-en.pdf" },
+      { label: "Ministry of Finance announcement", url: "https://mof.gov.ae/en/news/uae-launches-phase-1-of-research-and-development-tax-incentives-programme/" },
+    ],
   },
   {
     id: "fdl-16-2025", date: "2026-01-01", category: "vat", kind: "Federal Decree-Law",

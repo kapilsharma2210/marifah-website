@@ -46,7 +46,7 @@ const config: LandingConfig = {
     columns: ["Item", "Rule"],
     rows: [
       ["Filing deadline", "Within 9 months of your tax period end"],
-      ["Example", "Year ending 31 Dec 2025 → due by 30 Sep 2026"],
+      ["Example", "Year ending 31 December → due by 30 September of the next year"],
       ["Tax rate", "0% up to AED 375,000; 9% above"],
       ["Who must file", "Every registered business, even with no tax due"],
       ["Late filing penalty", "AED 500/month (first 12 months), then AED 1,000/month"],
@@ -62,7 +62,7 @@ const config: LandingConfig = {
   faqs: [
     {
       q: "When is my UAE Corporate Tax return due?",
-      a: "Within 9 months of the end of your tax period, which is normally your financial year. If your financial year ends on 31 December 2025, your return and any tax due must be submitted by 30 September 2026.",
+      a: "Within 9 months of the end of your tax period, which is normally your financial year. If your financial year ends on 31 December, your return and any tax due must be submitted by 30 September of the next year.",
     },
     {
       q: "Do I need to file if my business made a loss or owes no tax?",
