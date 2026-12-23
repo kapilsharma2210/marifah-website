@@ -77,6 +77,7 @@ export const blogs = [
           "Training, sport and cultural events: when they take place in the UAE",
           "Transport: when the journey starts in the UAE, unless the separate 0% rule for international transport applies",
           "Electronic and telecom services: when they are used and enjoyed in the UAE",
+          "Vehicle rental: when the vehicle is handed over in the UAE to a customer who is not registered or required to register for VAT",
         ],
       },
       {
@@ -87,7 +88,7 @@ export const blogs = [
       {
         type: "text",
         heading: "When Someone Else in the UAE Receives the Service",
-        body: "Sometimes a foreign company signs the contract, but another person in the UAE receives the service, such as its employee, director or UAE subsidiary. Article 31(3) removes the 0% rate if two things could reasonably be expected when you signed: the service is received in the UAE by that person, and that person cannot recover all of the VAT.\n\nFor example, a foreign parent pays you to advise its UAE subsidiary, which rents out homes. Residential rent is usually exempt, so the subsidiary cannot recover all its VAT, and you charge 5%. If the subsidiary makes only taxable supplies and can recover the VAT in full, this rule does not block the 0% rate.",
+        body: "Sometimes a foreign company signs the contract, but another person in the UAE receives the service, such as its employee, director or UAE subsidiary. Article 31(3) removes the 0% rate if two things could reasonably be expected when you signed: the service is received in the UAE by that person, and that person cannot recover all of the VAT.\n\nFor example, a foreign parent pays you to advise its UAE subsidiary, which rents out homes. Residential rent is usually exempt, so the subsidiary cannot recover all its VAT, and you charge 5%. If the subsidiary makes only taxable supplies and can recover the VAT in full, this rule does not block the 0% rate. The same is true if the UAE recipient is a government entity or charity that can recover the VAT in full under Article 57 of the VAT Law.",
       },
       {
         type: "numbered",
@@ -135,7 +136,7 @@ export const blogs = [
           { title: "Is a client in Saudi Arabia treated as an export?", body: "Yes, if the conditions are met. The UAE does not currently treat any other GCC country as an Implementing State." },
           { title: "What if my client visits the UAE during the project?", body: "A visit is not a problem if it is not connected with your service and the total time in the UAE is less than 30 days in 12 months. A trip to work with you on the project is connected, so 0% may not apply." },
           { title: "Do I need a tax invoice for zero-rated services?", body: "If the supply is wholly zero-rated, you do not have to issue one as long as you keep sufficient records. This does not apply to invoices that must go through the e-invoicing system." },
-          { title: "Is there VAT on exports of goods?", body: "Goods can also be zero-rated, but under different rules. In general, they must leave the UAE within 90 days, and you must keep official and commercial evidence of export." },
+          { title: "Is there VAT on exports of goods?", body: "Goods can also be zero-rated, but under different rules. In general, they must leave the UAE within 90 days, and you must keep the right pair of documents, such as a customs declaration with an air waybill." },
           { title: "Does 0% VAT mean I pay no Corporate Tax?", body: "No. They are separate taxes. The profit from foreign clients is normally included in the taxable income of a UAE business." },
         ],
       },
@@ -196,7 +197,7 @@ export const blogs = [
       {
         type: "text",
         heading: "Reconsideration, Assessment Review or Penalty Waiver?",
-        body: "These three requests are often confused. Choose the one that matches your reason.\n\nAsk for a reconsideration if you think the FTA decision is wrong in fact or in law. You can use it for any FTA decision.\n\nA Tax Assessment Review is optional and covers only a tax assessment and its related penalties (Article 28). It suits technical, calculation or audit procedure errors. Officials who were not on the audit team check the assessment, using the information you gave during the audit. The FTA's clarification TAXP008 says to send it to AssessmentReview@tax.gov.ae. If you have new documents, use a reconsideration instead. You can still ask for a reconsideration after a review, but not while the review is pending.\n\nAsk for a penalty waiver if you accept that the violation happened but had a serious reason. Cabinet Decision No. 105 of 2021 lists cases such as the owner's illness or death, or a failure in the FTA's or a payment system. The waiver is a separate service on EmaraTax, and the FTA says it can take up to 110 business days.\n\nIf your penalty is for late Corporate Tax registration, check the FTA's waiver initiative first. The penalty is cancelled if you file your first return or annual declaration within seven months of the end of your first tax period.",
+        body: "These three requests are often confused. Choose the one that matches your reason.\n\nAsk for a reconsideration if you think the FTA decision is wrong in fact or in law. You can use it for any FTA decision.\n\nA Tax Assessment Review is optional and covers only a tax assessment and its related penalties (Article 28). It suits technical, calculation or audit procedure errors. Officials who were not on the audit team check the assessment, using the information you gave during the audit. The FTA's examples include a calculation error, no notice before the audit, or an assessment for a period that was not in the audit notice. Its clarification TAXP008 says to send the request to AssessmentReview@tax.gov.ae.\n\nIf you have new documents, use a reconsideration instead, because the FTA can reject a review request that contains new information. You can ask for a reconsideration within 40 business days of the review decision, or of the end of the FTA's time limit if it does not decide. You cannot do both at the same time, and you cannot ask for a review after you have filed a reconsideration.\n\nAsk for a penalty waiver if you accept that the violation happened but had a serious reason. Cabinet Decision No. 105 of 2021 lists cases such as the owner's illness or death, or a failure in the FTA's or a payment system. The waiver is a separate service on EmaraTax, and the FTA says it can take up to 110 business days.\n\nIf your penalty is for late Corporate Tax registration, check the FTA's waiver initiative first. The penalty is cancelled if you file your first return or annual declaration within seven months of the end of your first tax period.",
       },
       {
         type: "numbered",
@@ -700,7 +701,7 @@ export const blogs = [
       {
         type: "text",
         heading: "VAT on Exports to Customers Abroad",
-        body: "Goods in the UAE that you ship to a customer outside the UAE can be zero-rated. The goods must leave within 90 days of the date of supply. You also need official evidence, such as customs export documents, and commercial evidence, such as an airway bill. If you cannot prove the export, the sale carries 5% VAT.\n\nWhat about Saudi Arabia, Oman and other GCC countries? The law keeps special rules for GCC states that count as Implementing States of the common VAT agreement. The Federal Tax Authority's (FTA's) e-commerce guide of August 2020 says none of them counted as one at that time, so sales to them were treated like other exports. Check that this is still the position before you rely on it.\n\nAlso check whether you have to register for VAT in the country you sell to. That depends on its law, not on UAE law.",
+        body: "Goods in the UAE that you ship to a customer outside the UAE can be zero-rated. The goods must leave within 90 days of the date of supply. You also need the right pair of documents. Since 15 November 2024, this is a customs declaration with commercial evidence, such as an air waybill, or a shipping certificate with official evidence, such as a customs exit certificate. If you cannot prove the export, the sale carries 5% VAT.\n\nWhat about Saudi Arabia, Oman and other GCC countries? The law keeps special rules for GCC states that count as Implementing States of the common VAT agreement. The Federal Tax Authority's (FTA's) e-commerce guide of August 2020 says none of them counted as one at that time, so sales to them were treated like other exports. Check that this is still the position before you rely on it.\n\nAlso check whether you have to register for VAT in the country you sell to. That depends on its law, not on UAE law.",
       },
       {
         type: "text",
@@ -733,7 +734,7 @@ export const blogs = [
         items: [
           { title: "VAT on the full price, not the payout", body: "You sell an item on a marketplace for AED 1,050, including VAT. The marketplace is your disclosed agent. It keeps a commission of AED 150 plus AED 7.50 VAT, and pays you AED 892.50. Your sale is AED 1,000 plus AED 50 VAT. You report the AED 50 and can recover the AED 7.50, so you owe AED 42.50." },
           { title: "Passing the threshold", body: "An Instagram shop in Sharjah sold AED 390,000 of clothes in the past 12 months. Its profit was only AED 60,000. The shop must register for VAT, because the test looks at sales, not profit." },
-          { title: "Export order", body: "You sell an AED 2,000 watch from your Dubai stock to a customer in the UK. It ships after five days, and you keep the customs export document and airway bill. The sale is zero-rated. Without that evidence, VAT is due." },
+          { title: "Export order", body: "You sell an AED 2,000 watch from your Dubai stock to a customer in the UK. It ships after five days, and you keep the customs declaration and the air waybill. The sale is zero-rated. Without that evidence, VAT is due." },
           { title: "Returned item", body: "A customer returns a dress bought for AED 420, including AED 20 VAT, and you refund the full amount. You issue a tax credit note within 14 days and reduce your output VAT by AED 20." },
           { title: "Foreign seller with UAE stock", body: "A company abroad stores goods in a Dubai warehouse and sells them online to UAE consumers. The goods are in the UAE, so its sales carry 5% VAT. It must register from the first sale, even if its sales are small." },
         ],
