@@ -10,6 +10,166 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW VAT EXEMPT ITEMS: FULL LIST (2026-12-23) ──
+  {
+    title: "What Is Exempt from VAT in the UAE? Full List with Examples",
+    seoTitle: "What Is Exempt from VAT in the UAE? Full List of Items",
+    seoDescription: "Only four things are VAT-exempt in the UAE: some financial services, homes, bare land and local transport. See the VAT on food, rent, petrol and medicines.",
+    slug: "vat-exempt-items-uae-full-list",
+    excerpt: "Which items are exempt from VAT in the UAE? See the full list, plus the VAT on food, rent, petrol, medicines, school fees, insurance, gold and salaries, with the law behind each one and what an exemption means for your business.",
+    category: "VAT",
+    readTime: "10 min read",
+    updated: "2026-12-23",
+    cover: {
+      src: "/document-review.jpg",
+      alt: "Reviewing invoices to check which items are exempt from VAT in the UAE",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "Only four types of supply are exempt from VAT in the UAE. They are certain financial services, residential property, bare land and local passenger transport. They are listed in Article 46 of the VAT Law (Federal Decree-Law No. 8 of 2017).\n\nMany things that people call exempt are not. School tuition and most medical treatment are zero-rated, which means VAT applies at 0%. Food, restaurant meals and petrol carry the standard 5% VAT. Salaries are outside VAT altogether.\n\nFor a customer, exempt and zero-rated look the same, because no VAT is added. For a business they are very different. A business that makes exempt supplies generally cannot recover the VAT on the costs behind them.",
+      },
+      {
+        type: "checklist",
+        heading: "The Four VAT-Exempt Categories",
+        items: [
+          "Financial services: exempt when there is no explicit fee, such as loan interest. Also life insurance, and issuing or transferring shares and debt securities (Executive Regulation, Article 42)",
+          "Residential property: sale and rent of homes, except first supplies that are zero-rated (Article 43)",
+          "Bare land: land with no completed or part-completed buildings or civil engineering works (Article 44)",
+          "Local passenger transport: taxis, buses, metro, trams, abras and domestic flights (Article 45)",
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "VAT Rates for Common Items in the UAE",
+        items: [
+          "Food and groceries: 5%",
+          "Restaurant meals: 5%",
+          "Petrol at the pump: 5%",
+          "Rent for a home: Exempt, if the lease is over 6 months or the tenant holds an Emirates ID",
+          "Rent for an office or shop: 5%",
+          "Hotel and serviced apartments: 5%",
+          "New home, first sale within 3 years of completion: 0%",
+          "Resale of a home: Exempt",
+          "School and nursery tuition: 0%",
+          "Private university tuition: 5%",
+          "School uniforms and stationery: 5%",
+          "Medical and dental treatment: 0%",
+          "Cosmetic treatment not prescribed by a doctor: 5%",
+          "Listed medicines and medical equipment: 0%",
+          "Other medicines and medical supplies: 5%",
+          "Health and motor insurance: 5%",
+          "Life insurance: Exempt",
+          "Loan interest: Exempt",
+          "Bank fees and commissions: 5%",
+          "Taxi, bus and metro fares: Exempt",
+          "International flights: 0%",
+          "Gold bars of 99% purity or more: 0%",
+          "Gold jewellery sold to consumers: 5%",
+          "Mobile and internet services: 5%",
+          "Employee salaries: Outside VAT",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/vat-exempt-list/what-is-exempt-from-vat-uae.png",
+        alt: "Infographic list of items exempt from VAT in the UAE, zero-rated items at 0% and items taxed at 5%, including food, rent, petrol, medicines, school fees and insurance",
+        caption: "VAT-exempt, zero-rated and 5% items in the UAE at a glance (position as of 23 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "Exempt, Zero-Rated or Outside VAT: What Is the Difference?",
+        body: "A zero-rated supply is a taxable supply with a rate of 0%. It counts towards the VAT registration threshold, and the business can recover the VAT on related costs. Exports, international transport, school education and most healthcare are examples.\n\nAn exempt supply is not taxable. No VAT is charged, it does not count towards the threshold, and the VAT on related costs is generally lost.\n\nSomething outside VAT is not a taxable supply at all. Salaries paid to employees are the best-known example. Our guide on the difference between VAT exempt and zero-rated in the UAE goes into more detail.",
+      },
+      {
+        type: "text",
+        heading: "VAT-Exempt Financial Services",
+        body: "The test is how the bank or lender is paid. If it earns interest or a margin, and there is no explicit fee, commission, discount or rebate, the service is exempt. Interest on a loan is the usual example. If the bank charges a clear fee or commission, such as a loan processing fee, that fee carries 5% VAT.\n\nSome financial services are exempt by name. These are life insurance and its reinsurance, issuing or transferring shares and debt securities, managing certain investment funds, and transferring or converting virtual assets. Islamic finance products that are certified as Shariah-compliant are treated in the same way as similar conventional products.\n\nGeneral insurance is not exempt. Health, motor and property insurance carry 5% VAT.",
+      },
+      {
+        type: "text",
+        heading: "VAT on Rent and Property",
+        body: "Rent for a home is exempt if one of two conditions is met. Either the lease is longer than six months, or the tenant holds an Emirates ID. Short stays by visitors usually do not meet the test. Hotels, hotel apartments and serviced apartments are not residential buildings for VAT, so they carry 5%.\n\nThe first sale or lease of a new home within three years of completion is zero-rated. Later sales and leases are exempt. Offices, shops and warehouses carry 5% on both sale and rent.\n\nBare land is exempt. Land with buildings or civil engineering works on it does not count as bare land. Our guide to VAT on residential and commercial property covers these rules with examples.",
+      },
+      {
+        type: "text",
+        heading: "VAT on Taxis, Buses and Flights",
+        body: "Passenger transport from one place in the UAE to another is exempt. This includes taxis, buses, trains, trams, ferries and abras, and flights within the UAE.\n\nThere are two exceptions. A trip that is mainly for sightseeing, catering or entertainment, such as a tour bus or dinner cruise, is not exempt. And a domestic flight that is part of an international journey can be zero-rated instead.\n\nThe exemption is for passengers only. Moving goods within the UAE is not covered.",
+      },
+      {
+        type: "text",
+        heading: "Is There VAT on Food, Petrol, Medicines and School Fees?",
+        body: "Food and drinks carry 5% VAT. The VAT Law has no exemption or zero rate for groceries, bread, milk or restaurant meals. Petrol at the pump also carries 5%.\n\nMedical treatment and preventive care by a licensed provider are zero-rated. Treatment for cosmetic reasons is taxed at 5%, unless a doctor prescribes it. Medicines are zero-rated only if they are on the list set by a Cabinet Decision. That list has been in Cabinet Decision No. 56 of 2017, which covers medicines and medical equipment registered with the Ministry of Health and Prevention or imported with its approval. Since 1 October 2026, the VAT rules use the wider term medical product, so check whether a newer list applies to your goods.\n\nSchool and nursery education is zero-rated when it follows a recognised curriculum at a recognised institution. Higher education is zero-rated only if the institution is owned by the government or gets more than half of its yearly funding from it. Uniforms, electronic devices, food and paid extra activities carry 5%.",
+      },
+      {
+        type: "text",
+        heading: "Which Companies Are Exempt from VAT in the UAE?",
+        body: "There is no list of exempt companies. What matters is what a business sells and how much. A business must register for VAT if its taxable supplies and imports go over AED 375,000 in the past 12 months, or are expected to in the next 30 days. It may register voluntarily above AED 187,500. This is what people usually mean by the VAT exemption limit.\n\nExempt income does not count towards these limits, but zero-rated sales do. So a landlord whose only income is exempt residential rent does not normally need to register, however high the rent. A business that makes only zero-rated supplies can ask the Federal Tax Authority (FTA) for an exception from registration.\n\nFree zone companies are not exempt. The usual VAT rules apply to them, with special rules for goods in designated zones.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "Landlord with apartments", body: "A landlord earns AED 1,200,000 a year from yearly leases on older apartments. The rent is exempt, so it does not count towards the AED 375,000 threshold. He pays AED 40,000 plus AED 2,000 VAT for repairs. He cannot recover the AED 2,000." },
+          { title: "Bank loan", body: "A business pays AED 10,000 in interest and a processing fee of AED 1,000. The interest is exempt. The fee carries AED 50 VAT, so the total is AED 11,050." },
+          { title: "School bill", body: "A private school charges AED 45,000 for tuition and AED 600 for uniforms. VAT is 0% on the tuition and AED 30 on the uniforms. The total is AED 45,630." },
+          { title: "Mixed income", body: "In the past 12 months, a company earned AED 400,000 of exempt residential rent and AED 300,000 of taxable consultancy fees. Only the AED 300,000 counts, so registration is not compulsory yet. It is above AED 187,500, so the company may register voluntarily." },
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "What to Do If Your Business Makes Exempt Supplies",
+        items: [
+          { title: "Classify every income stream", body: "Mark each one as 5%, 0%, exempt or outside VAT. Keep a note of the legal reason." },
+          { title: "Track the registration threshold", body: "Add up taxable and zero-rated sales and taxable imports only. Check the total every month." },
+          { title: "Separate your costs", body: "Record which costs relate to exempt supplies, taxable supplies or both. VAT on shared costs has to be split." },
+          { title: "Check bundles", body: "If one price covers parts that cannot be separated, the main part decides the VAT treatment. Get advice on mixed packages." },
+          { title: "Correct past errors", body: "If you charged or recovered VAT wrongly, check whether you need a voluntary disclosure." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Treating food as exempt or zero-rated, as in some other countries",
+          "Assuming that all bank charges are exempt",
+          "Treating hotel or serviced apartments as residential property",
+          "Assuming that every medicine or health product is at 0%",
+          "Recovering VAT on costs linked to exempt rent",
+          "Leaving zero-rated sales out of the registration threshold",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "Which items are exempt from VAT in the UAE?", body: "Certain financial services, including life insurance and loan interest, residential property that is not zero-rated, bare land and local passenger transport. Everything else is taxed at 5% or 0%, or is outside VAT." },
+          { title: "Is there VAT on food in the UAE?", body: "Yes, 5%. It applies to groceries as well as restaurant meals." },
+          { title: "Is there VAT on rent in the UAE?", body: "Not on a home, if the lease is longer than six months or the tenant holds an Emirates ID. Office, shop and warehouse rent carries 5% VAT." },
+          { title: "Is there VAT on petrol in the UAE?", body: "Yes. Petrol at the pump carries 5% VAT. Only crude oil and natural gas are zero-rated." },
+          { title: "Is there VAT on medicines in the UAE?", body: "Medicines on the list set by a Cabinet Decision are at 0%. Other medicines and health products carry 5%." },
+          { title: "Is there VAT on salaries in the UAE?", body: "No. Work done by an employee under an employment contract is outside VAT." },
+          { title: "Is there VAT on imports into the UAE?", body: "Generally yes, at 5%, unless the goods would be exempt or zero-rated. A VAT-registered business usually accounts for it in its VAT return under the reverse charge." },
+          { title: "Are school fees exempt from VAT?", body: "Tuition at recognised schools and nurseries is zero-rated, not exempt. Private university tuition carries 5%." },
+          { title: "Is health insurance exempt from VAT?", body: "No. Health insurance carries 5% VAT. Only life insurance is exempt." },
+          { title: "What is the VAT exemption limit in the UAE?", body: "Businesses with taxable supplies and imports of AED 375,000 or less do not have to register for VAT. They can register voluntarily above AED 187,500." },
+          { title: "Can I recover VAT if I make exempt supplies?", body: "Generally not on costs linked to those supplies. If you make both taxable and exempt supplies, the VAT on shared costs is split." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the VAT Law (Federal Decree-Law No. 8 of 2017, as amended) and its Executive Regulation (Cabinet Decision No. 52 of 2017, as amended up to Cabinet Decision No. 149 of 2026) as we understood them on 23 December 2026. Some rates in the list are from the official UAE government guidance on VAT by sector, which is undated. English versions of UAE tax legislation are unofficial translations and the Arabic text prevails. The treatment can change with the facts, so get advice on your own supplies before you invoice.",
+      },
+      {
+        type: "cta",
+        heading: "Not Sure Which VAT Rate Applies?",
+        body: "Marifah Tax Advisory's experienced tax professionals can classify your sales, check your VAT registration position, work out how much input VAT you can recover, and prepare and file your VAT returns. Ask us about our VAT consultancy, VAT registration and VAT return filing services, or contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW E-INVOICING EXCLUSIONS, MINISTERIAL DECISION 269 OF 2026 (2026-12-23) ──
   {
     title: "Who Is Exempt from E-Invoicing in the UAE? The Full List of Exclusions",
