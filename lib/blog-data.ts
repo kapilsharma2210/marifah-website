@@ -10,6 +10,145 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW TAX PROCEDURES LAW AMENDMENTS, 10 NOVEMBER 2026 (2026-12-23) ──
+  {
+    title: "UAE Tax Procedures Law Amendments 2026: What Changed on 10 November",
+    seoTitle: "UAE Tax Procedures Law Amendments 2026: What Changed",
+    seoDescription: "From 10 November 2026: new limits on voluntary disclosures, 6 months to fix estimated assessments, 5 business days to pay, and penalty settlements in court.",
+    slug: "uae-tax-procedures-law-amendments-november-2026",
+    excerpt: "The UAE Tax Procedures Law amendments published on 11 December 2026 apply from 10 November 2026. Here is what changed for voluntary disclosures, tax audits, estimated assessments, the five-business-day payment order and settling penalties challenged in court.",
+    category: "Tax Procedures",
+    readTime: "9 min read",
+    updated: "2026-12-23",
+    cover: {
+      src: "/office-desk.jpg",
+      alt: "Business owner reviewing the UAE Tax Procedures Law amendments of November 2026",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "The UAE Government has issued a new Federal Decree-Law that amends the Tax Procedures Law (Federal Decree-Law No. 28 of 2022). It was announced on 11 December 2026 and applies from 10 November 2026. The Tax Procedures Law sets the rules for how the Federal Tax Authority (FTA) registers, audits, assesses and collects tax, so the changes affect Corporate Tax, VAT and Excise Tax alike.\n\nFor most businesses, six changes matter. A voluntary disclosure that corrects a return where you overstated your tax can no longer reduce tax already fixed in an FTA assessment for that return. The FTA must amend an estimated assessment if new information comes up within six months. Auditors can accept documents you could not give in time for a good reason, and can look at the substance of a transaction when the paperwork has gaps. If you miss a payment deadline, the FTA can order you to pay within five business days, and that order can be enforced. Finally, the FTA can settle penalties you are challenging in court, before the court rules.",
+      },
+      {
+        type: "checklist",
+        heading: "The Changes at a Glance",
+        items: [
+          "Law amended: Federal Decree-Law No. 28 of 2022 on Tax Procedures",
+          "Announced: 11 December 2026 (the FTA lists the updated text as issued on 2 October 2026 and published on 11 December 2026)",
+          "Applies from: 10 November 2026",
+          "Taxes covered: Corporate Tax, VAT and Excise Tax",
+          "Voluntary disclosure for overstated tax: still allowed, but cannot reduce tax fixed in an FTA assessment for the same return",
+          "Estimated assessments: the FTA must amend them if new information comes up within six months of issue",
+          "Late documents in an audit: may be accepted if there were reasonable grounds for not giving them earlier",
+          "Substance over form: auditors can judge a transaction on its substance even if documents are incomplete or defective",
+          "Unpaid tax and penalties: payment can be ordered within five business days of notification, and the order is enforceable",
+          "Penalties challenged in court: the FTA can settle them before a final judgment (instalments, or a full or partial waiver or refund), on conditions a Cabinet Decision will set",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/tax-procedures-2026/uae-tax-procedures-law-amendments-2026.png",
+        alt: "Infographic of the UAE Tax Procedures Law amendments effective 10 November 2026: voluntary disclosure limit, six months to amend estimated assessments, late documents, substance over form, five business days to pay, and settlement of penalties challenged in court",
+        caption: "The main changes to the UAE Tax Procedures Law that apply from 10 November 2026 (position as of 23 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "Why the Tax Procedures Law Matters for Every Business",
+        body: "The Corporate Tax Law, the VAT Law and the Excise Tax Law say what is taxed and at what rate. The Tax Procedures Law covers everything around that: tax records, voluntary disclosures, tax audits, tax assessments, refunds, payment and collection, objections and criminal cases. If you are registered for any federal tax in the UAE, these rules apply to you.\n\nThe law has already changed several times in 2026. Federal Decree-Law No. 17 of 2025 took effect on 1 January 2026 and brought in a five-year limit on refunds of credit balances, with a transitional window for old balances. Amendments to the Executive Regulation took effect on 1 April 2026, covering voluntary disclosure procedures, refunds and record keeping. The new administrative penalties under Cabinet Decision No. 129 of 2025 have applied since 14 April 2026. The November 2026 amendment is the latest step.",
+      },
+      {
+        type: "text",
+        heading: "Voluntary Disclosure When You Overstated Your Tax",
+        body: "A voluntary disclosure is the form you file on EmaraTax to correct a return you have already submitted. Under Article 10 of the Tax Procedures Law, a disclosure is required in set cases where an error means you paid too little tax. When the error goes the other way, for example you declared too much output VAT or overstated your taxable income, a disclosure has been optional. That is still the case.\n\nThe amendment adds a limit. If the FTA has already issued a tax assessment for that return, for example after a tax audit, you cannot use a voluntary disclosure to reduce the tax fixed in that assessment. If you think an assessment is wrong, the route is to challenge the FTA's decision through a reconsideration request, within the time allowed. Our guide to voluntary disclosure in the UAE explains when a disclosure is required and how to file one.",
+      },
+      {
+        type: "text",
+        heading: "FTA Tax Audits: Late Documents and Substance Over Form",
+        body: "Two changes make tax audits more practical for businesses that have the facts on their side but imperfect paperwork.\n\nFirst, the FTA may now accept documents and evidence that were not given during the tax audit, if there were reasonable grounds that prevented you from giving them earlier. This is not automatic. You will need to explain why the documents were late and show the reason was genuine.\n\nSecond, tax auditors can decide whether a transaction meets the substantive conditions of the tax law even where the supporting documents are incomplete or have formal defects. This must follow the FTA's internal procedures and controls. It does not remove the need for proper records. A missing or defective tax invoice is still a risk, and record keeping duties are unchanged. Our guide to UAE record keeping rules sets out what to keep and for how long.\n\nThe amendment also widens who can approve an auditor's entry to business premises. Before, only the FTA's Director General or the person acting for them could give this permission. Now a person the Director General authorises can also give it, which the announcement says is meant to make audits faster.",
+      },
+      {
+        type: "text",
+        heading: "Estimated Tax Assessments: Six Months to Bring New Information",
+        body: "The FTA issues an estimated tax assessment when it cannot work out the actual tax due, for example because a business did not file a return or did not provide its records.\n\nUnder the amendment, if relevant new information or documents come up within six months of the estimated assessment being issued, the FTA must amend it. The new information can come from the business itself or from any other source. In practice, this gives a business a clear six-month window to put its records in order and send them in. Do not wait for the end of the window, and keep a record of what you sent and when.",
+      },
+      {
+        type: "text",
+        heading: "Unpaid Tax: Five Business Days to Pay",
+        body: "If a person does not pay tax and administrative penalties by the legal deadline, the FTA's Director General, or a person they authorise, can now issue a decision requiring payment within five business days of being notified. The decision is an executory instrument. This means it can be enforced directly through the execution procedures of the competent court.\n\nThe law already allowed the FTA to issue enforceable payment decisions. What is new is the short five-business-day period and the wider group of officials who can issue the decision. The government's announcement does not say how the five days are counted. The safest approach is to treat the decision as urgent the day it arrives, and to pay or speak to the FTA at once.",
+      },
+      {
+        type: "text",
+        heading: "Settling Penalties You Are Challenging in Court",
+        body: "There was already a route to ask for instalments, or a waiver or refund, of administrative penalties. The FTA's service page for this route, based on Cabinet Decision No. 105 of 2021, says penalties under dispute before the Tax Disputes Resolution Committee or the courts cannot be included in an instalment request.\n\nThe amendment adds a new option for penalties under court challenge. Before the court gives its final judgment, the FTA can settle the dispute. A settlement may allow the penalties to be paid in instalments, or waived or refunded in full or in part. A Cabinet Decision will set the cases, conditions, controls and procedures. As of 23 December 2026, we have not seen that Cabinet Decision published, so the details of who can settle and how are not yet known. Watch the FTA's legislation page and our UAE tax updates page for it.",
+      },
+      {
+        type: "text",
+        heading: "Criminal Cases, Precautionary Measures and E-Invoicing Revenue",
+        body: "Criminal proceedings for offences under the Tax Procedures Law or a tax law can now start on a written request from the Director General or a person they authorise, not only the Director General. The same officials can ask the Federal Public Prosecution for precautionary measures. A precautionary attachment on its own does not count as starting criminal proceedings.\n\nA new provision also says that revenue from the Electronic Invoicing System, and the related administrative penalties, will be shared between the Federal Government and the emirates in the same way as VAT revenue and penalties. This affects government finances, not what businesses must do. Your own e-invoicing deadlines are unchanged, as our guide to e-invoicing in the UAE explains.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "Overstated VAT, no assessment", body: "A trading company declared AED 8,000 of output VAT twice in its VAT return for one quarter. The FTA has not audited that period. The company may file a voluntary disclosure to correct the error and bring its tax down by AED 8,000. It is optional, because the error was in the FTA's favour." },
+          { title: "Overstated VAT after an audit", body: "Now suppose the FTA had already audited that quarter and issued a tax assessment fixing the VAT payable. The company cannot use a voluntary disclosure to cut the AED 8,000 from the assessed amount. If it believes the assessment is wrong, it must challenge the assessment through a reconsideration request within the time allowed." },
+          { title: "Estimated assessment, records found later", body: "A company that did not file a Corporate Tax return receives an estimated assessment on 1 December 2026. Six months from that date is 1 June 2027. In April 2027 the company finishes its financial statements and sends them to the FTA. Because the new information came up within six months, the FTA must amend the estimated assessment." },
+          { title: "Payment order", body: "A business is notified on Monday 4 January 2027 of a decision to pay overdue VAT and penalties. If the five business days run from the day after notification and Saturday and Sunday are not counted, the fifth business day is Monday 11 January 2027. Check the date stated in the decision itself, and do not leave payment to the last day." },
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "What to Do Now",
+        items: [
+          { title: "Check open voluntary disclosures", body: "If you plan to correct a return where you overstated tax, check first whether the FTA has issued an assessment for it. If it has, use the reconsideration route instead." },
+          { title: "Act on any estimated assessment", body: "Note the date of each estimated assessment and send complete records well within six months." },
+          { title: "Get audit-ready", body: "Keep tax invoices, contracts, bank records and working papers organised, so you can answer FTA requests on time. Write down why any document is late." },
+          { title: "Watch payment deadlines", body: "Pay tax and penalties by the legal due date. If you receive a payment decision, deal with it the same day." },
+          { title: "Review penalty disputes", body: "If you are challenging penalties in court, keep an eye out for the Cabinet Decision on settlements, and take advice on whether settling makes sense." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Filing a voluntary disclosure to reduce tax that the FTA has already fixed in an assessment",
+          "Ignoring an estimated assessment until the six-month window has passed",
+          "Assuming substance over form means tax invoices and records no longer matter",
+          "Treating a five-business-day payment decision like an ordinary reminder",
+          "Assuming the court settlement option is already available before the Cabinet Decision is published",
+          "Reading news summaries instead of checking the FTA's updated text of the law",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "What is the UAE Tax Procedures Law?", body: "It is Federal Decree-Law No. 28 of 2022 on Tax Procedures. It sets the procedural rules for all federal taxes, including Corporate Tax, VAT and Excise Tax: registration, records, returns, voluntary disclosures, audits, assessments, refunds, payment, objections and penalties." },
+          { title: "When do the new Tax Procedures Law amendments apply?", body: "From 10 November 2026. They were announced on 11 December 2026, after that date. The FTA lists the updated text of the law as issued on 2 October 2026 and published on 11 December 2026." },
+          { title: "Do the amendments apply to Corporate Tax as well as VAT?", body: "Yes. The Tax Procedures Law applies to all federal taxes administered by the FTA, so the changes cover Corporate Tax, VAT and Excise Tax." },
+          { title: "Can I still file a voluntary disclosure if I paid too much tax?", body: "Yes. A disclosure to correct a return that overstated your tax is still allowed and optional. But it cannot reduce tax already fixed in an FTA assessment for the same return." },
+          { title: "What if I disagree with an FTA tax assessment?", body: "You can ask the FTA to reconsider its decision within the time allowed, and if you are still not satisfied, take the dispute to the Tax Disputes Resolution Committee and then the courts. A voluntary disclosure cannot be used to reduce assessed tax." },
+          { title: "Can the FTA change an estimated tax assessment?", body: "Yes. If relevant new information or documents come up within six months of the estimated assessment, the FTA must amend it, whether the information comes from you or from another source." },
+          { title: "Will the FTA accept documents after a tax audit has ended?", body: "It may, if you had reasonable grounds for not giving them during the audit. Explain the reason clearly and send the documents as soon as you can." },
+          { title: "How long do I have to pay after an FTA payment decision?", body: "If you missed the legal deadline for paying tax and penalties, the FTA can order you to pay within five business days of being notified. The decision can be enforced through the courts." },
+          { title: "Can FTA penalties be waived or paid in instalments?", body: "There is an existing route on EmaraTax to request instalments, a waiver or a refund of administrative penalties, under Cabinet Decision No. 105 of 2021. The amendment adds settlements for penalties challenged in court, on conditions a Cabinet Decision will set." },
+          { title: "Have UAE tax penalty amounts changed with this amendment?", body: "No. The amendment does not change the penalty amounts. VAT and Excise Tax penalties follow Cabinet Decision No. 129 of 2025 from 14 April 2026, and Corporate Tax penalties follow Cabinet Decision No. 75 of 2023 as amended. Our UAE tax penalties guide lists them." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the Tax Procedures Law (Federal Decree-Law No. 28 of 2022, as amended) and official announcements as we understood them on 23 December 2026. It is based on the UAE Government's announcement of the amendment and the FTA's listing of the updated law; the details of how each change works will depend on the full text and any Executive Regulation, Cabinet Decision or FTA guidance issued later. English versions of UAE tax legislation are unofficial translations; the Arabic text prevails. Get advice on your own situation before acting.",
+      },
+      {
+        type: "cta",
+        heading: "Facing an FTA Audit, Assessment or Penalty?",
+        body: "Marifah Tax Advisory's experienced tax professionals can review your position under the amended Tax Procedures Law, prepare voluntary disclosures, help you answer FTA audit requests and estimated assessments, prepare reconsideration requests and penalty waiver applications, and keep your VAT and Corporate Tax records in order. Ask us about our VAT consultancy, Corporate Tax services and tax health checks, or contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW VAT ON GOLD AND PRECIOUS METALS: REVERSE CHARGE (2026-12-18) ──
   {
     title: "VAT on Gold in the UAE: Jewellery, Bullion and the Reverse Charge",
