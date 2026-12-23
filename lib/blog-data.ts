@@ -10,6 +10,181 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW QFZP CHECKLIST AND DE MINIMIS TEST (2026-12-23) ──
+  {
+    title: "Qualifying Free Zone Person Checklist: 0% Tax and the De Minimis Test",
+    seoTitle: "Qualifying Free Zone Person UAE: Conditions & Checklist",
+    seoDescription: "Free zone companies pay 0% Corporate Tax only if they pass every QFZP condition. See qualifying income, the 5% de minimis test, examples and a checklist.",
+    slug: "qualifying-free-zone-person-checklist-de-minimis-uae",
+    excerpt: "Are free zone companies exempt from Corporate Tax in the UAE? Only a Qualifying Free Zone Person pays 0%. Here are the conditions, what counts as qualifying income, how to calculate the de minimis test, and what to check before your year-end.",
+    category: "Corporate Tax",
+    readTime: "11 min read",
+    updated: "2026-12-23",
+    cover: {
+      src: "/document-review.jpg",
+      alt: "Checking a free zone company's figures against the Qualifying Free Zone Person conditions in the UAE",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "Free zone companies are not exempt from UAE Corporate Tax. They pay 0% only on qualifying income, and only if they are a Qualifying Free Zone Person (QFZP). To be one, a company must meet every condition in the Corporate Tax Law for the whole tax period.\n\nThe condition that is easy to miss is the de minimis test. Your non-qualifying revenue must not be more than 5% of total revenue or AED 5 million, whichever is lower. If you go over, you lose the 0% rate for that tax period and the next four.\n\nMany free zone companies have a tax year that ends on 31 December. If yours does, work out this figure now, because it cannot be changed after the year has closed.",
+      },
+      {
+        type: "checklist",
+        heading: "Qualifying Free Zone Person Conditions at a Glance",
+        items: [
+          "Legal form: a company or other legal entity registered in a UAE free zone, not an individual",
+          "Adequate substance: core activities, staff, assets and spending in the free zone (Corporate Tax Law, Article 18; Cabinet Decision No. 100 of 2023, Article 8)",
+          "Qualifying income: the company earns income of the types set by the Cabinet (Cabinet Decision No. 100 of 2023, Article 3)",
+          "De minimis test: non-qualifying revenue within 5% of total revenue or AED 5 million, whichever is lower (Ministerial Decision No. 229 of 2025, Article 3)",
+          "Audited financial statements: required at any revenue level (Ministerial Decision No. 84 of 2025)",
+          "Transfer pricing: arm's length prices with related parties, and the required documents (Corporate Tax Law, Articles 34 and 55)",
+          "No election: the company has not chosen to pay the normal rates (Corporate Tax Law, Article 19)",
+          "Tax rates: 0% on qualifying income, 9% on other taxable income (Corporate Tax Law, Article 3(2))",
+          "If any condition fails: status is lost for that tax period and the next four (Ministerial Decision No. 229 of 2025, Article 5)",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/qfzp-checklist/qualifying-free-zone-person-de-minimis-test-uae.png",
+        alt: "Infographic of the Qualifying Free Zone Person de minimis test in the UAE: what counts as qualifying revenue, what counts as non-qualifying revenue, what is left out, and the limit of 5% of revenue or AED 5 million",
+        caption: "How to sort revenue for the free zone de minimis test (position as of 23 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "What Is Qualifying Income in the UAE?",
+        body: "There are three main routes to the 0% rate. The first is income from other free zone companies. The activity does not have to be on the official list, as long as it is not an excluded activity. But the customer must be the Beneficial Recipient. This means it uses the goods or services itself and has no duty to pass them on. The Federal Tax Authority (FTA) guide says you can rely on a written statement from the customer, unless you have reason to doubt it.\n\nThe second route is income from anyone else, in the mainland or abroad, but only from a Qualifying Activity on the official list.\n\nThe third is income from qualifying intellectual property, such as patents and copyrighted software. Trademarks do not count.\n\nIf you pass the de minimis test, your other small amounts of non-qualifying income also get the 0% rate. The exceptions are certain property income, income of a mainland or foreign branch, and non-qualifying intellectual property income. These are taxed at 9%.",
+      },
+      {
+        type: "checklist",
+        heading: "Qualifying Activities List (Ministerial Decision No. 229 of 2025)",
+        items: [
+          "Manufacturing of goods or materials",
+          "Processing of goods or materials",
+          "Trading of Qualifying Commodities that have a quoted price",
+          "Holding shares and other securities for investment, for at least 12 months",
+          "Owning, managing and operating ships used in international transport",
+          "Reinsurance services",
+          "Fund management services under UAE regulatory oversight",
+          "Wealth and investment management services under UAE regulatory oversight",
+          "Headquarter services to related parties",
+          "Treasury and financing services to related parties or for its own account",
+          "Financing and leasing of aircraft, engines and rotable components",
+          "Distribution of goods in or from a Designated Zone, on conditions",
+          "Logistics services",
+          "Activities that are ancillary to those above",
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "What Is Non-Qualifying Income?",
+        items: [
+          "Services to mainland customers: non-qualifying, unless the service is a Qualifying Activity",
+          "Services to foreign customers: the same rule. Being an export does not make it 0%",
+          "Sales to individuals: an excluded activity, except for certain ship, fund, wealth management and aircraft business",
+          "Banking and insurance: excluded, although reinsurance and some group captive insurance can qualify",
+          "Finance and leasing: excluded, except where it falls within a Qualifying Activity",
+          "Property outside a free zone: an excluded activity",
+          "Free zone customers that must pass it on: non-qualifying, because they are not the Beneficial Recipient",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "How to Calculate the De Minimis Test",
+        items: [
+          { title: "Start with all revenue for the tax period", body: "Use gross income from your accounting records, not profit." },
+          { title: "Take out what does not belong in the test", body: "Remove revenue of a mainland or foreign branch that is a permanent establishment, free zone property revenue that is taxed at 9%, and intellectual property revenue that does not qualify. The result is your total revenue for the test." },
+          { title: "Add up non-qualifying revenue", body: "Include excluded activities, non-listed activities for customers outside free zones, and sales to free zone companies that are not the Beneficial Recipient." },
+          { title: "Find your limit", body: "Work out 5% of total revenue. Your limit is that figure or AED 5 million, whichever is lower." },
+          { title: "Compare", body: "If non-qualifying revenue is at or below the limit, you pass. If it is even slightly above, you fail." },
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "De Minimis Test Examples",
+        items: [
+          { title: "Pass", body: "A free zone consultancy has revenue of AED 8,000,000. Of this, AED 7,650,000 is from free zone companies that use the services themselves, and AED 350,000 is from mainland clients. The limit is AED 400,000 (5%). It passes, so all of this income is at 0%, if the other conditions are met." },
+          { title: "Fail", body: "The mainland work is AED 450,000 instead, and total revenue is still AED 8,000,000. That is 5.6%, over the AED 400,000 limit. The company loses the 0% rate for 2026 and the next four years. If its taxable income for 2026 is AED 2,000,000, the tax is AED 146,250, which is 9% of the amount above AED 375,000." },
+          { title: "Large company", body: "A group company has revenue of AED 200 million, with AED 6 million of non-qualifying revenue. This is only 3%, but the limit is AED 5 million, not 5% (AED 10 million). It fails." },
+          { title: "Renting out a warehouse", body: "A logistics company in a free zone also rents its spare free zone warehouse to a mainland company. The rent is left out of the test on both sides. The profit from it is taxed at 9%. If that profit is AED 400,000, the tax is AED 36,000." },
+          { title: "Online shop in a free zone", body: "A free zone company sells only to consumers in the UAE. Sales to individuals are an excluded activity, so all its revenue is non-qualifying. It fails the test and pays Corporate Tax at the normal rates." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "What Happens If You Fail a Condition?",
+        body: "You stop being a Qualifying Free Zone Person from the start of that tax period, and for the four tax periods after it. That is five in total. A company that fails for 2026 can be tested again for 2031. This applies to any condition, not only the de minimis test. A missing audit can have the same result.\n\nDuring those years, the company is taxed like a mainland company: 0% on the first AED 375,000 of taxable income and 9% above that. A Qualifying Free Zone Person does not get this AED 375,000 band on its 9% income.\n\nNew companies need care too. The FTA guide says a new company with no revenue can still be a Qualifying Free Zone Person. But it gives the example of a start-up whose only revenue was AED 100 from selling a chair to an employee. That sale was more than 5% of its revenue, so it failed.",
+      },
+      {
+        type: "text",
+        heading: "What Is Adequate Substance?",
+        body: "Your core income-generating activities must take place in a free zone. For distribution, this can be a Designated Zone. You also need enough assets, full-time qualified employees and operating spending there. The law does not give a fixed number. It depends on the size and type of business.\n\nYou can outsource core activities to another person in a free zone or Designated Zone, if you supervise them properly and can prove it. The FTA guide says the same employee cannot be counted for two activities. For a holding company with no staff, it says board decisions made in the free zone can be enough. Keep signed minutes that show where and how decisions were made.",
+      },
+      {
+        type: "text",
+        heading: "New for 2026: Extra Report for Free Zone Distributors",
+        body: "Distribution qualifies only if it is carried on in or from a Designated Zone, goods that enter the UAE are imported through that zone, and the customer resells or processes the goods or is a public benefit entity.\n\nFor tax periods starting on or after 1 January 2026, FTA Decision No. 6 of 2026 adds a report. A distributor must get an agreed-upon procedures report from an independent auditor licensed in the UAE. It checks that customers are resellers or processors and that goods came in through a Designated Zone. The report is due within 30 days after the Corporate Tax return deadline.\n\nFor a year ending 31 December 2026, the return is due by 30 September 2027 and the report by 30 October 2027. Without it, the distribution conditions are treated as not met. Start collecting customer trade licences, signed customer declarations and import documents now.",
+      },
+      {
+        type: "numbered",
+        heading: "QFZP Checklist Before 31 December",
+        items: [
+          { title: "Sort your revenue by customer and activity", body: "Mark each customer as free zone, mainland, foreign or individual, and match each activity to the official list." },
+          { title: "Run the de minimis test on year-to-date figures", body: "Include invoices you expect to record before the year-end. Do not leave it until the tax return." },
+          { title: "Collect Beneficial Recipient statements", body: "Ask free zone customers to confirm in writing that they use the goods or services themselves." },
+          { title: "Review your substance", body: "Check staff, premises, spending, outsourcing contracts and board minutes for the year." },
+          { title: "Appoint your auditor", body: "You need audited financial statements whatever your revenue. Distributors should plan the extra report at the same time." },
+          { title: "Check related-party prices", body: "Make sure prices are at arm's length and that your transfer pricing records are up to date." },
+          { title: "Decide whether 0% status suits you", body: "If much of your income is non-qualifying, compare it with the normal rates before the return is due." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "When the Normal Rates May Be Better",
+        body: "A free zone company can choose to pay the normal rates under Article 19. The FTA guide says this must be done by the due date of the tax return. The choice then applies to that tax period and the next four.\n\nIt can suit a small company with mostly mainland or consumer sales. A Qualifying Free Zone Person cannot use Small Business Relief, transfer tax losses to or from group companies, or join a Corporate Tax group. A company taxed at the normal rates may be able to, if it meets the conditions. Our Free Zone Corporate Tax guide and Small Business Relief guide explain the options.",
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes",
+        items: [
+          "Assuming that a free zone licence means 0% tax",
+          "Treating services to foreign clients as qualifying because they are exports",
+          "Using 5% as the limit when AED 5 million is lower",
+          "Testing profit instead of revenue",
+          "Counting sales to free zone agents or middlemen as qualifying",
+          "Skipping the audit because the company is small",
+          "Not filing a Corporate Tax return because the tax is zero",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "Are free zone companies exempt from Corporate Tax in the UAE?", body: "No. They must register and file returns. A company that is a Qualifying Free Zone Person pays 0% on qualifying income and 9% on other taxable income." },
+          { title: "What is the de minimis rule in UAE Corporate Tax?", body: "It lets a Qualifying Free Zone Person have a small amount of non-qualifying revenue. The limit is 5% of total revenue or AED 5 million, whichever is lower." },
+          { title: "What is non-qualifying income in UAE Corporate Tax?", body: "Mainly income from excluded activities, such as sales to individuals, and income from customers outside free zones for activities that are not on the Qualifying Activities list." },
+          { title: "Is income from foreign clients taxed at 0% in a free zone?", body: "Only if it comes from a Qualifying Activity. Consultancy, marketing or software development services for a foreign client are not on the list, so this income is normally non-qualifying." },
+          { title: "Can a free zone company work with mainland clients?", body: "For Corporate Tax, yes. But the income counts towards the de minimis limit unless it comes from a Qualifying Activity. Check separately what your licence allows." },
+          { title: "Does a Qualifying Free Zone Person need an audit?", body: "Yes, at any revenue level, under Ministerial Decision No. 84 of 2025." },
+          { title: "Can a Qualifying Free Zone Person claim Small Business Relief?", body: "No. The Ministry of Finance says this relief is not available to Qualifying Free Zone Persons." },
+          { title: "How long do I lose the 0% rate if I fail?", body: "For the tax period in which you fail and the four after it. You can qualify again after that if you meet all the conditions." },
+          { title: "Can a freelancer in a free zone be a Qualifying Free Zone Person?", body: "No. Only legal entities can. An individual with a free zone permit is taxed under the rules for natural persons." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the Corporate Tax Law (Federal Decree-Law No. 47 of 2022, as amended), Cabinet Decision No. 100 of 2023, Ministerial Decisions No. 84 and No. 229 of 2025, and FTA Decision No. 6 of 2026, as we understood them on 23 December 2026. Some explanations use the FTA's Free Zone Persons guide of May 2024, which was issued before Ministerial Decision No. 229 and is not binding law. English versions of UAE tax legislation are unofficial translations and the Arabic text prevails. A mistake here can cost five years of the 0% rate, so get advice on your own figures.",
+      },
+      {
+        type: "cta",
+        heading: "Find Out If You Pass Before Your Year-End",
+        body: "Marifah Tax Advisory's experienced tax professionals can sort your revenue, run the de minimis test, review your substance and related-party prices, coordinate your audit, and prepare and file your Corporate Tax return. Ask us about our Corporate Tax services for free zone companies, or contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW VAT FOR E-COMMERCE AND ONLINE SELLERS (2026-12-23) ──
   {
     title: "VAT for E-Commerce in the UAE: A Guide for Online Sellers",
