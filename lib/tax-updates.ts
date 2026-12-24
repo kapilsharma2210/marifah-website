@@ -7,7 +7,7 @@
 
 import { slugify } from "./blog-data";
 
-export const LAST_REVIEWED = "2026-12-23";
+export const LAST_REVIEWED = "2026-12-24";
 
 export type UpdateCategory = "vat" | "ct" | "excise" | "customs" | "einv" | "procedures";
 
@@ -75,6 +75,18 @@ export const UPDATES: TaxUpdate[] = [
     related: { label: "Our guide to the 31 December 2026 deadline", href: "/blog/uae-vat-credit-balance-deadline-31-december-2026" },
   },
   {
+    id: "dubai-customs-fine-reduction-deadline", date: "2026-12-31", category: "customs", kind: "Deadline",
+    title: "Last day to apply for the 80% cut on old Dubai Customs fines",
+    short: "Dubai Customs: apply for 80% off old fines by 31 December",
+    summary: "Under Dubai Customs Notice No. 15/2026, businesses can ask for an 80% reduction on eligible customs fines issued before 28 February 2026. Applications close on 31 December 2026. Only the fine is reduced: customs duty, service fees and other charges are not, fines already paid do not qualify, and cases before a court or other authority are excluded unless approved. The reduction is confirmed only once you pay the remaining 20% and any other amounts you owe (in exceptional cases the 20% can be paid in instalments by 30 June 2027). It cannot be combined with a settlement under Article 151 of the GCC Common Customs Law.",
+    whoIsAffected: "Importers, exporters and clearing agents with unpaid Dubai Customs fines issued before 28 February 2026",
+    sources: [
+      { label: "Deloitte summary", url: "https://www.deloitte.com/middle-east/en/services/tax/perspectives/uae-80-percent-reduction-on-eligible-customs-case-fines.html" },
+      { label: "Gulf News", url: "https://gulfnews.com/uae/dubai-customs-unveils-duty-instalment-plan-80-cut-on-eligible-fines-to-boost-trade-1.500589166" },
+      { label: "Al Tamimi & Co", url: "https://www.tamimi.com/law-update/the-transport-and-insurance-issue-2026/articles/dubai-customs-80-fine-reduction-scheme-requirements-and-practical-considerations/" },
+    ],
+  },
+  {
     id: "ct-march-ye-deadline", date: "2026-12-31", category: "ct", kind: "Deadline",
     title: "Corporate Tax returns due for financial years ending 31 March 2026",
     summary: "Returns and payment are due within 9 months of the end of the tax period. For a year ending 31 March 2026, the deadline is 31 December 2026. A late return costs AED 500 for the first month, even if only one day late.",
@@ -91,6 +103,19 @@ export const UPDATES: TaxUpdate[] = [
   },
 
   // ── Published changes ──
+  {
+    id: "cd-194-2026", date: "2026-12-23", category: "ct", kind: "Cabinet Decision",
+    title: "Top-up Tax rules simplified: Cabinet Decision No. 194 of 2026",
+    short: "Top-up Tax: new safe harbours for large multinational groups",
+    summary: "The Ministry of Finance has announced Cabinet Decision No. 194 of 2026, which amends the UAE Domestic Minimum Top-up Tax rules (Cabinet Decision No. 142 of 2024). It brings in the OECD 'Side-by-Side Package' agreed in January 2026. There are three main changes. A new Simplified ETR Safe Harbour lets eligible groups avoid the detailed Top-up Tax calculations if they meet the conditions. The Transitional Country-by-Country Reporting (CbCR) Safe Harbour is extended by one year, to financial years starting on or before 31 December 2027 (it previously ended with years starting on or before 31 December 2026). A new safe harbour gives better treatment to certain tax incentives linked to real business activity, such as incentives based on spending or output. The 15% minimum rate does not change. Check the decision text for the exact conditions and start dates of each safe harbour.",
+    whoIsAffected: "Members of multinational groups with revenue of EUR 750 million or more",
+    sources: [
+      { label: "Gulf News", url: "https://gulfnews.com/business/tax-news/uae-simplifies-minimum-tax-rules-for-multinational-companies-1.500793842" },
+      { label: "Ministry of Finance announcement (republished)", url: "https://mid-east.info/ministry-of-finance-announces-amendments-to-cabinet-decision-on-top-up-tax-for-multinational-enterprises/" },
+      { label: "Economy Middle East", url: "https://economymiddleeast.com/news/uae-simplifies-top-up-tax-rules-for-multinational-enterprises-to-ease-compliance/" },
+      { label: "Ministry of Finance – legislation", url: "https://mof.gov.ae/en/financial-legislation/" },
+    ],
+  },
   {
     id: "md-269-2026", date: "2026-12-21", category: "einv", kind: "Ministerial Decision",
     title: "More transactions left out of e-invoicing: Ministerial Decision No. 269 of 2026",
@@ -117,6 +142,28 @@ export const UPDATES: TaxUpdate[] = [
       { label: "FTA – Tax Procedures legislation (updated consolidated text)", url: "https://tax.gov.ae/en/legislation/tax.procedures.aspx" },
     ],
     related: { label: "Our guide to the Tax Procedures Law amendments", href: "/blog/uae-tax-procedures-law-amendments-november-2026" },
+  },
+  {
+    id: "tpgpc1-dec-2026", date: "2026-12-11", category: "procedures", kind: "Announcement",
+    title: "Private clarifications now cover Top-up Tax questions (updated guide TPGPC1)",
+    short: "FTA private clarifications now cover Top-up Tax matters",
+    summary: "The FTA has published a new edition of its Private Clarifications guide (TPGPC1), replacing the July 2026 version. You can now ask the FTA for a private clarification on substantive Top-up Tax (Pillar Two) questions, not only registration. Applicants generally need to be registered for Top-up Tax; where a group has appointed a designated filing entity, only that entity can apply for the members it represents. Applications go through EmaraTax with a cover letter setting out the facts and your analysis. The fee is AED 1,500 for one tax type or AED 2,250 for more than one. A clarification applies only to the applicant and the facts given.",
+    whoIsAffected: "Members of large multinational groups in scope of Top-up Tax, and their tax advisers",
+    sources: [
+      { label: "FTA – Corporate Tax guides and clarifications", url: "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.guides.references.aspx" },
+      { label: "RegFollower", url: "https://regfollower.com/uae-fta-revises-private-clarifications-guide-to-cover-substantive-pillar-two-top-up-tax-matters/" },
+    ],
+  },
+  {
+    id: "ttggle1", date: "2026-12-09", category: "ct", kind: "Announcement",
+    title: "New FTA guide on Top-up Tax for government entities (TTGGLE1)",
+    short: "FTA guide: when government entities are outside Top-up Tax",
+    summary: "The FTA has published its first Top-up Tax guide for government entities (TTGGLE1). It explains when a government body, or a company it owns, counts as an 'Excluded Entity' that does not pay Top-up Tax or file its own returns. Government ownership alone is not enough: the body must mainly carry out government functions or manage government assets, must not run a trade or business, and must meet conditions on accountability, reporting and use of profits. Being exempt from Corporate Tax does not automatically mean the entity is excluded, so it must check the conditions itself. Excluded entities still count towards the group's EUR 750 million revenue threshold and must appear in the group's information return. The guide does not change the law.",
+    whoIsAffected: "Government bodies, state-owned companies and their subsidiaries that belong to large groups",
+    sources: [
+      { label: "FTA – Corporate Tax guides and clarifications", url: "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.guides.references.aspx" },
+      { label: "RegFollower", url: "https://regfollower.com/uae-fta-clarifies-qdmtt-exclusion-for-governmental-entities/" },
+    ],
   },
   {
     id: "md-256-2026", date: "2026-12-09", effective: "2027-01-01", category: "vat", kind: "Ministerial Decision",
