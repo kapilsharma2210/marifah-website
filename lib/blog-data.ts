@@ -10,6 +10,158 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW UAE R&D TAX CREDIT GUIDE (2026-12-24) ──
+  {
+    title: "UAE R&D Tax Credit: Rates, Who Qualifies and How to Claim",
+    seoTitle: "UAE R&D Tax Credit 2026: Rates, Rules and How to Claim",
+    seoDescription: "The UAE R&D tax credit is 15%, 35% or 50% of qualifying spend, up to AED 2 million a year. See who qualifies, Council pre-approval, deadlines and examples.",
+    slug: "uae-rd-tax-credit",
+    excerpt: "The UAE R&D tax credit cuts Corporate Tax by 15%, 35% or 50% of qualifying research and development spending, up to AED 2 million a year. Here is who qualifies, which costs count, the pre-approval step and the first deadlines.",
+    category: "Corporate Tax",
+    readTime: "11 min read",
+    updated: "2026-12-24",
+    cover: {
+      src: "/document-review.jpg",
+      alt: "UAE business reviewing research and development costs for the R&D tax credit under Corporate Tax",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "The UAE now has a research and development (R&D) tax credit. It reduces the Corporate Tax (or Top-up Tax) a business pays by a percentage of what it spends on qualifying R&D done in the UAE. The rules are in Cabinet Decision No. 215 of 2025 and Ministerial Decision No. 24 of 2026. They apply to tax periods starting on or after 1 January 2026.\n\nThe rate is 15%, 35% or 50%, depending on how much you spend and how many R&D staff you have. Credit is calculated on up to AED 5 million of spending per tax period, so the largest credit is AED 2 million a year. The credit is non-refundable: it can reduce your tax to zero, but nothing is paid out. Unused credit can be carried forward.\n\nEach project needs pre-approval from the Emirates Research and Development Council and at least AED 500,000 of qualifying spending in the tax period. If you elect Small Business Relief, you cannot claim.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Law: Cabinet Decision No. 215 of 2025 and Ministerial Decision No. 24 of 2026, under the Corporate Tax Law (Federal Decree-Law No. 47 of 2022)",
+          "Start date: tax periods or financial years starting on or after 1 January 2026 (Cabinet Decision, Article 13; Ministerial Decision, Article 17)",
+          "15% rate: on the first AED 1 million of qualifying spending, with an average of at least 2 R&D staff (Ministerial Decision, Article 2)",
+          "35% rate: on spending from AED 1 million to AED 2 million, with at least 6 R&D staff (Article 2)",
+          "50% rate: on spending from AED 2 million to AED 5 million, with at least 14 R&D staff (Article 2)",
+          "Largest credit: AED 2 million per entity or Tax Group per tax period",
+          "Minimum spend: AED 500,000 of qualifying spending per R&D project per tax period (Cabinet Decision, Article 5)",
+          "Pre-approval: required for each project from the Emirates Research and Development Council (Cabinet Decision, Article 3; Ministerial Decision, Article 4)",
+          "Refund: none. The credit reduces Corporate Tax or Top-up Tax only (Ministerial Decision, Article 2)",
+          "Unused credit: carried forward, oldest first, subject to an ownership or same-business test (Cabinet Decision, Article 6; Ministerial Decision, Article 5)",
+          "Excluded: businesses that elect Small Business Relief under Article 21 of the Corporate Tax Law (Cabinet Decision, Article 4)",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/rd-tax-credit/uae-rd-tax-credit-rates-rules.png",
+        alt: "Infographic of the UAE R&D tax credit rates: 15% on the first AED 1 million with 2 R&D staff, 35% from AED 1 to 2 million with 6 staff, 50% from AED 2 to 5 million with 14 staff, maximum credit AED 2 million, Council pre-approval and AED 500,000 minimum per project",
+        caption: "UAE R&D tax credit rates and main conditions (rules as of 24 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "What Is the UAE R&D Tax Credit?",
+        body: "A deduction lowers your taxable income, but a credit is taken off the tax itself. So an R&D tax credit of AED 150,000 reduces your Corporate Tax bill by AED 150,000.\n\nThe Ministry of Finance launched the credit on 18 March 2026 as Phase 1 of its R&D Tax Incentives Programme. The Ministry has said it may consider a refundable credit or a higher spending cap in a later phase, but no such change has been made.\n\nThe Emirates Research and Development Council approves the R&D projects. The Federal Tax Authority (FTA) handles the claim in your Corporate Tax return.",
+      },
+      {
+        type: "text",
+        heading: "Who Can Claim the R&D Tax Credit?",
+        body: "The credit is for legal persons that are subject to Corporate Tax or Top-up Tax. That includes UAE companies and foreign companies with a taxable permanent establishment in the UAE. The business must bear the cost of the R&D and share in the income from the results.\n\nFree zone companies need extra care. A Free Zone Person can claim only if the income linked to the R&D is taxed at 9%, or if it is subject to Top-up Tax. A Qualifying Free Zone Person paying 0% on that income cannot use the credit. If a business becomes a Qualifying Free Zone Person within five years after the period of its last claim, the credit is clawed back.\n\nA business that elects Small Business Relief cannot claim, so smaller businesses must choose one or the other. A clawback also applies if, within five years after the period of the last claim, the business elects Small Business Relief, stops being a Taxable Person, goes into liquidation or moves its domicile out of the UAE.\n\nIndividuals (natural persons) cannot claim, even if they run a business, because the credit is only for legal persons. Businesses that are not subject to Corporate Tax or Top-up Tax are also outside the scheme.",
+      },
+      {
+        type: "text",
+        heading: "What Counts as Qualifying R&D?",
+        body: "The work must be done in the UAE; if a project runs partly abroad, only the UAE part counts. The activity must meet all five tests in the Ministerial Decision. It must be new (novel). It must be creative. Its outcome must be uncertain. It must be systematic, which means planned and budgeted. And its results must be transferable or reproducible.\n\nThe Council uses the OECD's Frascati Manual as guidance. R&D in the social sciences, humanities and the arts does not qualify.\n\nRoutine work, such as building a normal website, adding standard app features or testing against known standards, is usually not R&D, because there is no real uncertainty to solve.",
+      },
+      {
+        type: "checklist",
+        heading: "Which R&D Costs Qualify?",
+        items: [
+          "Staff costs: salary, allowances, medical insurance, pension, end-of-service gratuity, bonuses, benefits in kind and training for UAE-based R&D staff under your direct control, plus a 30% uplift for overheads (Ministerial Decision, Article 8)",
+          "Consumables: materials used up in the R&D, including utilities, non-capital licence fees and payments to clinical trial participants (Article 9)",
+          "Subcontracting: work by a UAE-based subcontractor done in the UAE and not passed on to another subcontractor (Article 10)",
+          "Cost-sharing: your arm's length share of a cost contribution arrangement, for the part done in the UAE (Article 11)",
+          "Intangibles: capitalised costs of intangible assets you develop yourself (Cabinet Decision, Article 5)",
+          "Not allowed: employee stock options, staff costs, consumables or subcontracting bought from group companies, and items you sell in the normal course of business",
+          "Not allowed: spending funded by a grant recorded in your financial statements, or that gets another tax incentive",
+          "Must also be: incurred wholly and exclusively for R&D (or fairly split) and deductible for Corporate Tax",
+        ],
+      },
+      {
+        type: "text",
+        heading: "How the R&D Staff Test Works",
+        body: "The rate you get depends on both your spending and your R&D headcount. R&D staff means full-time employees, or the full-time equivalent, and certain externally provided workers who work directly on qualifying R&D. Part-time R&D work is counted in proportion.\n\nThe headcount is a monthly average over the months of R&D activity in the tax period.\n\nYou must meet both tests for a rate. If you do not, Article 2 says the rate is adjusted down to the highest rate for which both the spending and staff thresholds are met. For example, a company that spends AED 3 million with an average of 8 R&D staff meets the staff test for 35% but not for 50%. The decision does not show exactly how the lower rate then applies across the bands, so take advice before budgeting on such a case.\n\nThe spending and staff of all members of a Tax Group are added together. Our guide to Tax Groups in the UAE explains how groups work.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "Software developer with one project", body: "A Dubai company spends AED 800,000 on a qualifying R&D project and has an average of 3 R&D staff. The 15% rate applies: AED 800,000 x 15% = AED 120,000. If its Corporate Tax for the year is AED 90,000, the credit reduces that to zero, and the remaining AED 30,000 is carried forward. Nothing is refunded." },
+          { title: "Manufacturer spending AED 1.8 million", body: "A company has qualifying spending of AED 1,800,000 and an average of 7 R&D staff, so it meets the tests for 35%. The credit is AED 1,000,000 x 15% = AED 150,000, plus AED 800,000 x 35% = AED 280,000. Total: AED 430,000." },
+          { title: "Large group at the maximum", body: "A group spends AED 6,000,000 and has an average of 20 R&D staff. The credit is AED 150,000 (15% of the first AED 1 million) + AED 350,000 (35% of the next AED 1 million) + AED 1,500,000 (50% of AED 3 million) = AED 2,000,000. The table gives no rate for the last AED 1 million." },
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "How to Claim the R&D Tax Credit, Step by Step",
+        items: [
+          { title: "Check eligibility early", body: "Confirm that you pay Corporate Tax or Top-up Tax on the R&D income, will not elect Small Business Relief, and that each project meets the five tests and the AED 500,000 minimum." },
+          { title: "Apply for Council pre-approval", body: "Apply to the Emirates Research and Development Council for each project, for each tax period. According to Deloitte and PwC, applications are made on the Council's online platform, TAWWER (tawwer.gov.ae). Apply before the deadline in the Key Dates list below." },
+          { title: "Keep project records as you go", body: "Record the objectives, uncertainty, method, experiments, results, time sheets and how each cost links to the project. Keep the records for seven years after the tax period." },
+          { title: "Confirm your actual spending", body: "After the year ends, the Council's guide requires an Expenditure Confirmation of your actual R&D activities, staff and costs, as reported by Deloitte and PwC. They say it is due within six months of the end of the tax period." },
+          { title: "Get your financial statements audited", body: "The claim must include audited financial statements, even if you would not otherwise need an audit. See our guide to Audited Financial Statements for Corporate Tax." },
+          { title: "Claim in your Corporate Tax return", body: "File the claim with the Corporate Tax return (or Top-up Tax return) for the period. Include proof of pre-approval, a declaration from senior management and a breakdown of the qualifying spending. A late claim is not considered unless the FTA accepts it." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Key Dates for 2026 and 2027",
+        items: [
+          "Periods ending on or before 31 December 2026: apply for pre-approval within 40 business days after the period ends (Council guide, reported by Deloitte and PwC)",
+          "Year ending 31 December 2026: pre-approval deadline Friday 26 February 2027 (as reported by PwC)",
+          "Periods ending after 31 December 2026: apply by the last day of the tax period, so by Friday 31 December 2027 for a calendar year 2027 (Council guide, reported by Deloitte and PwC)",
+          "Expenditure Confirmation: within 6 months after the period ends, so by Wednesday 30 June 2027 for a 31 December 2026 year-end",
+          "Claim: with the Corporate Tax return, due 9 months after the period ends, so by Thursday 30 September 2027 for a 31 December 2026 year-end",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Carrying Forward and Transferring the Credit",
+        body: "Unused credit can be carried forward, with no time limit in the decision. You must use the oldest credit first. Carry-forward is allowed only if the same owners held at least 50% from the start of the period in which the credit arose to the end of the period in which it is used. If ownership changes by more than 50%, you can still carry it forward if the business continues the same or a similar activity. Listed companies do not need to meet these conditions.\n\nCredit can also be transferred to another taxable company with at least 75% common ownership for the whole period. The receiver must use it in that period, up to its own tax, and cannot carry it forward.",
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes to Avoid",
+        items: [
+          "Starting the claim at year-end without Council pre-approval",
+          "Claiming routine development, testing or product updates as R&D",
+          "Electing Small Business Relief and also planning to claim the credit",
+          "Counting staff or work outside the UAE, or costs recharged by a group company",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "What is the R&D tax credit rate in the UAE?", body: "It is 15% on the first AED 1 million of qualifying spending, 35% on the next AED 1 million and 50% on spending from AED 2 million to AED 5 million. Each rate also needs a minimum average number of R&D staff: 2, 6 and 14." },
+          { title: "Is the UAE R&D tax credit refundable?", body: "No. It reduces Corporate Tax or Top-up Tax only. Any unused amount is carried forward if the conditions are met." },
+          { title: "When does the R&D tax credit start in the UAE?", body: "It applies to tax periods starting on or after 1 January 2026. For a calendar-year business, the first year is 2026." },
+          { title: "Can a startup or small business claim the R&D tax credit?", body: "Yes, if it pays Corporate Tax, does not elect Small Business Relief and meets the conditions, including AED 500,000 of qualifying spending per project and an average of at least 2 R&D staff." },
+          { title: "Can I claim the R&D credit and Small Business Relief together?", body: "No. Businesses that elect Small Business Relief are excluded. Electing it within five years after the period of your last claim also triggers a clawback of the credit." },
+          { title: "Can a free zone company claim the R&D tax credit?", body: "Only if the income linked to the R&D is taxed at 9% or the company is subject to Top-up Tax. A Qualifying Free Zone Person paying 0% on that income cannot use it." },
+          { title: "Do I need approval before claiming the R&D credit?", body: "Yes. Each project needs pre-approval from the Emirates Research and Development Council. Proof of the approval must go with your claim." },
+          { title: "Does software or AI development qualify for the R&D tax credit?", body: "It can, if the work meets all five tests, including real technical uncertainty. Routine coding and standard updates, where the solution is already known, are unlikely to qualify." },
+          { title: "What happens if I stop meeting the conditions?", body: "Credit used for that project must be repaid as tax, unused credit for it is lost, and penalties can apply." },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects Cabinet Decision No. 215 of 2025 and Ministerial Decision No. 24 of 2026, as we understood them on 24 December 2026. Details of the Council's pre-approval process come from its guide for applicants as reported by Deloitte and PwC, and may change. English texts of UAE legislation are unofficial translations, and the Arabic text prevails. Whether a project qualifies depends on its facts and on the Council's decision.",
+      },
+      {
+        type: "cta",
+        heading: "Planning an R&D Tax Credit Claim?",
+        body: "Marifah Tax Advisory's experienced tax professionals can check whether your projects and costs qualify, compare the credit with Small Business Relief, set up the cost and time records you need, and prepare your Corporate Tax return. We also help with accounting and audit coordination. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW VAT ON EXPORT OF SERVICES (2026-12-23) ──
   {
     title: "VAT on Export of Services in the UAE: When 0% Applies to Foreign Clients",
