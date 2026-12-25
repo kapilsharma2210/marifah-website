@@ -10,6 +10,181 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW HOW TO CHOOSE A TAX CONSULTANT IN DUBAI (2026-12-25) ──
+  {
+    title: "How to Choose a Tax Consultant in Dubai: Questions to Ask and Red Flags",
+    seoTitle: "How to Choose a Tax Consultant in Dubai: Red Flags",
+    seoDescription: "Choose a tax consultant in Dubai by checking the FTA tax agent register, asking 10 key questions and avoiding red flags. Tax agent vs consultant explained.",
+    slug: "how-to-choose-a-tax-consultant-in-dubai",
+    excerpt: "How to choose a tax consultant in Dubai: the difference between a consultant and an FTA registered tax agent, how to check the FTA register, the questions to ask before you sign, the red flags to avoid and what you stay responsible for.",
+    category: "Tax Procedures",
+    readTime: "9 min read",
+    updated: "2026-12-25",
+    cover: {
+      src: "/client-meeting.jpg",
+      alt: "Business owner meeting a tax consultant in Dubai to discuss VAT and Corporate Tax services",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "To choose a tax consultant in Dubai, first decide what you need. If you only need advice, bookkeeping or help preparing figures, any competent adviser can do that. If you want someone to act for you in front of the Federal Tax Authority (FTA), the law says that person must be a registered Tax Agent, listed on the FTA's register and holding a local licence.\n\nThen check three things before you sign. Check the person or firm on the FTA's register of tax agents if they claim to be a Tax Agent. Ask clear questions about experience, scope, deadlines and fees, and get the answers in writing. And watch for red flags, such as promises of zero tax or a request for your UAE Pass login.\n\nRemember one rule from the Tax Procedures Law. Appointing a Tax Agent does not move your legal responsibility to them. Your business still answers to the FTA for its returns, payments and penalties.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Law: Tax Procedures Law (Federal Decree-Law No. 28 of 2022, as amended) and its Executive Regulation (Cabinet Decision No. 74 of 2023, as amended)",
+          "Tax Agent: a person registered with the FTA and appointed to represent another person before the FTA and help them meet their tax obligations (Tax Procedures Law, Article 1)",
+          "Register: the FTA keeps a register of Tax Agents. No one may work as a Tax Agent without being listed and licensed by the competent local authority (Article 12)",
+          "Appointment: optional. A business may appoint a Tax Agent, but it remains responsible under the tax laws (Article 14)",
+          "Individual Tax Agent: good conduct, a relevant degree and experience, FTA training and exam, Arabic or English, and professional indemnity insurance (Executive Regulation, Article 12(1))",
+          "Tax Agency (firm): licensed as an audit, tax or law firm, insured, with at least one director or partner who meets the individual conditions (Article 12(2))",
+          "Listing period: 3 years for an individual and 1 year for a firm, renewable (Article 13)",
+          "If a listing lapses or is cancelled: the agent is removed from its clients' accounts (Article 13)",
+          "Finding one: the FTA website has a register of tax agents that you can search and filter by sector",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/choose-tax-consultant/how-to-choose-tax-consultant-dubai.png",
+        alt: "Infographic on how to choose a tax consultant in Dubai: tax consultant vs FTA registered tax agent, the conditions a tax agent must meet, and red flags to avoid",
+        caption: "Three checks before you hire a tax consultant or tax agent in the UAE (rules as of 25 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "Tax Consultant vs Tax Agent: What Is the Difference?",
+        body: "People use \"tax consultant\", \"tax advisor\" and \"tax agent\" as if they mean the same thing. Under UAE law they do not.\n\nA tax consultant or tax advisor is anyone who gives tax advice or does tax work for you. Accountants, bookkeepers, auditors and advisory firms all do this. There is no special FTA register for advice alone.\n\nA Tax Agent is a legal role. The Tax Procedures Law defines a Tax Agent as a person registered with the FTA who is appointed to represent another person before the FTA and to help them meet their tax obligations and use their tax rights. Article 12 says no one may practise as a Tax Agent unless they meet the conditions, are entered in the FTA's register and hold a licence from the competent local authority.\n\nIn practice, many firms have both. Some staff give advice and prepare work, and a registered Tax Agent in the firm handles representation before the FTA. When a firm says it is \"FTA approved\", ask which person or which entity is registered, and check it.",
+      },
+      {
+        type: "text",
+        heading: "Do You Need a Tax Agent in the UAE?",
+        body: "Not by law. Article 14 of the Tax Procedures Law says a person may appoint a Tax Agent. It does not say they must. Many business owners deal with the FTA themselves on EmaraTax, with an accountant or consultant preparing the figures.\n\nA Tax Agent is most useful when you want someone to deal with the FTA directly for you. Examples are FTA audits, reconsideration requests against a penalty or assessment, refund claims and replies to FTA queries. Our guide to the FTA Reconsideration Request explains who can file one.\n\nWhoever you choose, the business stays responsible. Article 14 says the appointment is without prejudice to your own responsibility under the Tax Procedures Law and the tax laws. If a return is wrong or late, the penalty is charged to your business.",
+      },
+      {
+        type: "checklist",
+        heading: "What the Law Requires of a Registered Tax Agent",
+        items: [
+          "Good conduct: no conviction for a crime affecting honour or honesty, even if rehabilitated (Executive Regulation, Article 12(1))",
+          "Degree and experience: one of three routes, for example a bachelor's or master's in tax, accounting or law plus at least 3 years' relevant experience in the last 5 years (Article 12(1))",
+          "Training and exam: complete the FTA's training and pass its Tax Agent exam (Article 12(1))",
+          "Language: able to communicate in Arabic or English (Article 12(1))",
+          "Insurance: professional indemnity insurance (Article 12(1) and (2))",
+          "Licence: hold a licence or work for a licensed entity (Article 12(1))",
+          "Duties: help clients meet their obligations under the agreement, keep client information confidential, keep up professional development and keep records on clients (Article 14)",
+          "May rely on what you tell them: unless there are grounds to think it is wrong (Article 14(2)). So the quality of your records still matters",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "How to Check if a Tax Agent Is Registered with the FTA",
+        items: [
+          { title: "Ask for the registration details in writing", body: "Ask for the full name of the registered Tax Agent, and of the Tax Agency if a firm is involved, exactly as they appear with the FTA." },
+          { title: "Search the FTA register", body: "Go to tax.gov.ae and open the Tax Agents section, which has a register of registered Tax Agents you can search. Since May 2023 you can also filter agents by sector, such as Corporate Tax or real estate owners." },
+          { title: "Match the names", body: "Make sure the person who will act for you is the one on the register, not only a colleague or the firm's brand name." },
+          { title: "Check the trade licence", body: "Ask for the firm's trade licence and confirm it covers tax or accounting services. Article 12 requires a licence from the competent local authority as well as FTA registration." },
+          { title: "Re-check each year", body: "A firm's listing lasts one year and an individual's three years. If it is not renewed, the FTA cancels it and removes the agent from its clients' accounts." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "10 Questions to Ask a Tax Consultant Before You Hire",
+        items: [
+          "Who will do my work: names, qualifications and how many years of UAE VAT and Corporate Tax work",
+          "Are you a registered Tax Agent: if yes, the registered name to check on the FTA register",
+          "Have you worked with businesses like mine: for example free zone companies, e-commerce, real estate or non-residents",
+          "What exactly is included: registration, bookkeeping, VAT returns, Corporate Tax return, financial statements, FTA queries",
+          "What is not included: audits, voluntary disclosures, reconsideration requests or FTA audits, and how they are charged",
+          "How do you set and track my deadlines: VAT return dates, the Corporate Tax return deadline and e-invoicing dates",
+          "Will I see every return before it is filed: and who approves it on my side",
+          "What do you need from me and by when: bank statements, invoices, contracts and payroll",
+          "How do you charge: fixed fee or hourly, what triggers extra fees, and the payment terms",
+          "What happens if you make a mistake: insurance, correction steps and how you would support me with the FTA",
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Red Flags When Hiring a Tax Consultant in the UAE",
+        items: [
+          "Claims to be FTA approved but cannot give a name you can find on the FTA register",
+          "Tells a company it does not need to register for Corporate Tax because its revenue is small. Late Corporate Tax registration carries a penalty of AED 10,000",
+          "Promises a guaranteed 0% tax result without first reviewing your licence, activities and income",
+          "Asks for your personal UAE Pass login or password instead of using proper access",
+          "Files returns without showing you the figures first",
+          "No written engagement letter, scope, deadlines or fee",
+          "Never asks for your invoices, bank statements or contracts",
+          "Suggests leaving out sales or inventing expenses to cut tax",
+        ],
+      },
+      {
+        type: "text",
+        heading: "What You Stay Responsible For",
+        body: "Hiring a consultant or Tax Agent is a way to get the work done well. It is not a way to hand over the risk.\n\nYour business is still responsible for registering on time, keeping proper records, filing correct returns and paying tax by the deadline. Penalties for late registration, late filing, late payment or wrong returns are charged to the taxpayer. Our guide to UAE Tax Penalties lists every FTA fine.\n\nA Tax Agent does have duties of its own. It must keep your information confidential, keep records on the clients it represents and help an FTA tax auditor during an audit. The law also allows administrative penalties on a Tax Agent that fails to help the auditor, payable from the agent's own funds. That does not remove your liability for your own tax.\n\nSo keep your own copies of every return, payment and FTA message. Our guide to UAE record keeping rules explains how long to keep records.",
+      },
+      {
+        type: "text",
+        heading: "How Much Does a Tax Consultant Cost in Dubai?",
+        body: "There is no official fee scale for tax consultants or Tax Agents in the UAE. Each firm sets its own prices, usually as a fixed monthly or yearly fee, a fee per return, or an hourly rate for advisory work.\n\nCompare quotes on scope, not on the headline price. A cheap VAT return fee may not include bookkeeping, reconciliations or replies to FTA queries. A higher quote may include the Corporate Tax return, the financial statements and help with an FTA audit. Ask each firm to list what is included, and compare like with like.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Example",
+        items: [
+          { title: "A small mainland LLC told it can skip registration", body: "A Dubai LLC with revenue of AED 600,000 is told by an adviser that it is too small for Corporate Tax. In fact every resident company must register, whatever its turnover. It may be able to elect Small Business Relief, but only after registering and filing. If it registers late, it faces the AED 10,000 penalty, and the adviser's mistake does not change that." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes to Avoid",
+        items: [
+          "Choosing only on price without comparing scope",
+          "Assuming \"tax consultant\" means a registered Tax Agent",
+          "Letting the adviser hold your only copy of returns and FTA messages",
+          "Not updating access when you change advisers",
+          "Leaving the search for a consultant until a week before a return deadline",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "What is the difference between a tax consultant and a tax agent in the UAE?", body: "A tax consultant gives tax advice or does tax work. A Tax Agent is registered with the FTA, licensed locally and appointed to represent you before the FTA. Only a registered Tax Agent may practise in that role." },
+          { title: "Do I need an FTA approved tax agent?", body: "No. The law allows you to appoint one but does not require it. You can deal with the FTA yourself, with a consultant or accountant helping you prepare the work." },
+          { title: "How do I check if a tax agent is registered with the FTA?", body: "Ask for the registered name, then search the register of tax agents in the Tax Agents section of tax.gov.ae. Make sure the person acting for you is the one listed." },
+          { title: "If my tax agent makes a mistake, who pays the FTA penalty?", body: "Your business. The Tax Procedures Law says appointing a Tax Agent does not affect your own responsibility. Whether you can recover the cost from the adviser depends on your contract." },
+          { title: "Can a tax consultant file my VAT or Corporate Tax return?", body: "A consultant can prepare the return and figures. Acting for you before the FTA as your representative is the role of a registered Tax Agent or your Legal Representative. Either way, check the return before it is submitted." },
+          { title: "How much does a tax consultant charge in Dubai?", body: "There is no official fee scale. Fees depend on the firm and the work, so compare written quotes that list exactly what is included." },
+          { title: "Is a tax agent's FTA registration permanent?", body: "No. An individual's listing lasts 3 years and a firm's 1 year. It must be renewed, or the FTA cancels it and removes the agent from its clients' accounts." },
+          { title: "Is the tax agent register different in Abu Dhabi or Sharjah?", body: "No. The FTA is a federal authority, so there is one register of Tax Agents for the whole UAE. The agent also needs a licence from the competent local authority." },
+          { title: "Does a small business or freelancer need a tax consultant?", body: "It is not required. But companies must register for Corporate Tax whatever their size, and many owners use a consultant to avoid missed deadlines. See our guides on Small Business Relief and Corporate Tax for freelancers." },
+        ],
+      },
+      {
+        type: "links",
+        heading: "Official Sources and Related Guides",
+        items: [
+          { title: "Tax Procedures Law: Federal Decree-Law No. 28 of 2022", body: "UAE Legislation. Articles 1 and 12 to 15 on Tax Agents.", href: "https://uaelegislation.gov.ae/en/legislations/1625/download" },
+          { title: "Executive Regulation of the Tax Procedures Law: Cabinet Decision No. 74 of 2023", body: "Ministry of Finance. Articles 12 to 14 on Tax Agent conditions, listing and duties.", href: "https://mof.gov.ae/wp-content/uploads/2023/07/Cabinet-Decision-No-74-of-2023-On-Executive-Regulations-of-Federal-Decree-Law-No.-28-of-2023-Tax-Procedures-Law.pdf" },
+          { title: "Tax Agents and the register of tax agents", body: "Federal Tax Authority.", href: "https://tax.gov.ae/en/tax.support/tax.agents.aspx" },
+          { title: "Tax Agents Classification by sector", body: "Federal Tax Authority news, 17 May 2023.", href: "https://tax.gov.ae/en/media.centre/news/federal.tax.authority.launches.tax.agents.classification.initiative.allowing.taxpayers.to.easily.select.most.compatible.tax.agent.out.of.10.listed.sectors.aspx" },
+          { title: "FTA Reconsideration Request", body: "Our guide to challenging a penalty or tax decision.", href: "/blog/fta-reconsideration-request-uae" },
+          { title: "UAE Tax Penalties", body: "Our guide to every FTA fine.", href: "/blog/uae-tax-penalties-2026-every-fta-fine-explained-and-what-changed-on-14-april" },
+          { title: "UAE record keeping rules", body: "How long to keep VAT and Corporate Tax records.", href: "/blog/uae-record-keeping-rules-vat-corporate-tax" },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the Tax Procedures Law (Federal Decree-Law No. 28 of 2022, as amended) and its Executive Regulation (Cabinet Decision No. 74 of 2023, as amended), as we understood them on 25 December 2026. English texts of UAE legislation are unofficial translations, and the Arabic text prevails. The FTA's register is the place to confirm whether a person is a registered Tax Agent today.",
+      },
+      {
+        type: "cta",
+        heading: "Looking for Tax Help in Dubai?",
+        body: "Marifah Tax Advisory's experienced tax professionals help UAE businesses with VAT registration and returns, Corporate Tax registration and returns, accounting and bookkeeping, and FTA queries. Ask us for a written scope and quote before you decide. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW UAE R&D TAX CREDIT GUIDE (2026-12-24) ──
   {
     title: "UAE R&D Tax Credit: Rates, Who Qualifies and How to Claim",
