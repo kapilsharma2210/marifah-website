@@ -10,6 +10,162 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW UAE CORPORATE TAX FOR NON-RESIDENTS (2026-12-25) ──
+  {
+    title: "UAE Corporate Tax for Non-Residents: Permanent Establishment and Nexus",
+    seoTitle: "UAE Corporate Tax for Non-Residents: PE and Nexus Rules",
+    seoDescription: "A non-resident pays UAE Corporate Tax on income from a UAE permanent establishment or, for companies, UAE property. Other UAE income: 0% withholding tax.",
+    slug: "uae-corporate-tax-non-residents-permanent-establishment-nexus",
+    excerpt: "Does a foreign company pay Corporate Tax in the UAE? Only if it has a permanent establishment here or, for companies, earns income from UAE property. Here are the rules, registration deadlines, the 0% withholding tax and worked examples.",
+    category: "Corporate Tax",
+    readTime: "10 min read",
+    updated: "2026-12-25",
+    cover: {
+      src: "/office-workspace.jpg",
+      alt: "Foreign company reviewing UAE Corporate Tax rules for non-residents and permanent establishments",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "A non-resident is a person or company that is not resident in the UAE for Corporate Tax. A non-resident pays UAE Corporate Tax in only two cases. The first is when it has a permanent establishment (PE) in the UAE, such as an office, branch or a dependent agent here. It is then taxed on the income linked to that PE. The second applies to foreign companies only: earning income from immovable property in the UAE, such as renting out a Dubai apartment. This is called a nexus.\n\nOther income a non-resident earns from the UAE is called State Sourced Income. It is subject to withholding tax, and the rate is 0%. A foreign company whose only UAE income is State Sourced Income does not need to register for Corporate Tax.\n\nA non-resident with a PE or nexus must register with the FTA within a set time, file returns and pay tax at the normal rates: 0% on taxable income up to AED 375,000 and 9% above that.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Law: Corporate Tax Law (Federal Decree-Law No. 47 of 2022, as amended), Articles 11 to 14 and 45",
+          "Who is a taxable non-resident: a non-resident with a PE in the UAE, with State Sourced Income, or with a nexus set by Cabinet Decision (Article 11(4))",
+          "What is taxed: income linked to the PE, income linked to the nexus, and State Sourced Income not linked to a PE (Article 12(3))",
+          "Nexus: a non-resident company that earns income from UAE immovable property (Cabinet Decision No. 56 of 2023, Article 2)",
+          "Withholding tax on State Sourced Income: 0% (Article 45)",
+          "Rates on taxable income: 0% up to AED 375,000, 9% above (Cabinet Decision No. 116 of 2022)",
+          "Registration, PE arising on or after 1 March 2024: within 6 months of the PE existing (FTA Decision No. 3 of 2024)",
+          "Registration, nexus arising on or after 1 March 2024: within 3 months of the nexus (FTA Decision No. 3 of 2024)",
+          "Late registration penalty: AED 10,000 (Cabinet Decision No. 75 of 2023, as amended by No. 10 of 2024)",
+          "Tax return: within 9 months of the end of the tax period (Article 53)",
+          "Small Business Relief: for Resident Persons only, so not available to non-residents (Article 21)",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/non-resident-ct/uae-corporate-tax-non-residents.png",
+        alt: "Infographic of UAE Corporate Tax for non-residents: permanent establishment taxed on PE income and registered within 6 months, nexus from UAE property for companies registered within 3 months, and State Sourced Income at 0% withholding tax",
+        caption: "The three ways a non-resident can come within UAE Corporate Tax (rules as of 25 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "Who Is a Non-Resident for UAE Corporate Tax?",
+        body: "A company is resident if it is incorporated in the UAE, including in a free zone. A foreign company can also be resident if it is effectively managed and controlled in the UAE. Individuals have their own residence tests. Our guide to the UAE Tax Residency Certificate explains them.\n\nEveryone else is a non-resident. Being a non-resident does not mean you are outside UAE Corporate Tax. Article 11(4) of the Corporate Tax Law brings in a non-resident in three situations: a PE in the UAE, State Sourced Income, or a nexus. Each is treated differently.",
+      },
+      {
+        type: "text",
+        heading: "What Is a Permanent Establishment in the UAE?",
+        body: "Article 14 of the Corporate Tax Law describes two main kinds of permanent establishment.\n\nThe first is a fixed place of business in the UAE through which the foreign business is carried on, in whole or in part. Examples in the law include a place of management, a branch, an office, a factory, a workshop and a mine or other place of extraction. A building site or construction or installation project counts only if it lasts more than six months.\n\nThe second is a dependent agent. This is a person in the UAE who habitually concludes contracts for the foreign business, or habitually negotiates contracts that the business then signs without material changes. An independent agent acting in the ordinary course of its business does not create a PE. But an agent that works only or almost only for one foreign business, or is not legally or economically independent of it, is not treated as independent.\n\nSome activities do not create a PE on their own because they are only preparatory or auxiliary. Examples are storing, displaying or delivering goods, buying goods and collecting information. This exception does not apply where the activities, taken together at one or related places, form part of one connected business.\n\nArticle 15 adds a specific exception for investment managers. A regulated UAE investment manager acting independently and at arm's length for a foreign fund or client is treated as an independent agent if it meets all the conditions.",
+      },
+      {
+        type: "text",
+        heading: "People Stuck in the UAE and Remote Workers",
+        body: "Ministerial Decision No. 83 of 2023 deals with a common worry: an employee or director who is in the UAE only because of events they could not plan for. Their presence does not create a PE if it is temporary and exceptional. Examples include travel restrictions, health measures, war or natural disasters, or a sudden health emergency affecting the person or a close relative. All the conditions must be met, including that the person did not intend to stay once the circumstances ended and that the foreign business had no PE in the UAE before.\n\nA planned, long-term arrangement is different. If a foreign company's staff member lives in Dubai and habitually concludes contracts for it, or works from a fixed place here, the company should check whether that creates a PE.",
+      },
+      {
+        type: "text",
+        heading: "Nexus: Foreign Companies with UAE Property",
+        body: "Cabinet Decision No. 56 of 2023 says a non-resident company has a nexus in the UAE if it earns income from immovable property in the UAE. Immovable property means land, buildings and structures permanently attached to the land, and fixtures that form a permanent part of them.\n\nThe taxable income covers income from the sale, disposal, assignment, direct use or letting (including subletting) of the property, and any other use of it. So a foreign company that owns a Dubai apartment and rents it out has a nexus, even with no office or staff in the UAE. It must register for Corporate Tax.\n\nThe nexus rule applies only to juridical persons, meaning companies and similar entities. A non-resident individual who owns UAE property is not caught by it. The FTA's guidance says non-resident individuals are taxed only on income linked to a UAE PE.\n\nArticle 3 of the decision also stops artificial transfers. Moving property rights around without a real commercial reason, just to avoid tax, is treated as a tax avoidance arrangement.",
+      },
+      {
+        type: "text",
+        heading: "State Sourced Income and the 0% Withholding Tax",
+        body: "State Sourced Income is income that comes from the UAE. Article 13 gives examples: income from selling goods in the UAE, services performed or used in the UAE, contracts performed here, income from UAE property, gains on shares of a UAE resident company, royalties for use of intellectual property in the UAE, and interest paid by a UAE resident.\n\nWhere this income is not linked to a PE or nexus, Article 45 applies withholding tax. The rate is 0%. In practice, a UAE company paying a foreign supplier, lender or shareholder deducts nothing.\n\nThe FTA's guidance says a non-resident company whose only UAE income is State Sourced Income does not need to register for Corporate Tax. The Cabinet has the power to set other withholding tax rates by decision, so check the rate before paying large cross-border amounts.",
+      },
+      {
+        type: "checklist",
+        heading: "Registration Deadlines for Non-Residents",
+        items: [
+          "Company with a PE that existed before 1 March 2024: within 9 months of the PE existing",
+          "Company with a nexus that existed before 1 March 2024: by 31 May 2024",
+          "Company with a PE arising on or after 1 March 2024: within 6 months of the PE existing",
+          "Company with a nexus arising on or after 1 March 2024: within 3 months of the nexus",
+          "Non-resident individual: within 3 months of meeting the conditions to become a Taxable Person",
+          "Company with only State Sourced Income: no registration needed",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "Foreign company renting out Dubai property", body: "A company incorporated abroad owns three apartments in Dubai. In its financial year its rental income less allowable costs is AED 500,000. It has a nexus. The tax is 0% on the first AED 375,000 and 9% on the remaining AED 125,000, which is AED 11,250. If the nexus arose on or after 1 March 2024, it had to register within 3 months of it." },
+          { title: "Overseas software company selling to UAE customers", body: "A foreign company sells online subscriptions to UAE businesses. It has no office, staff or agent in the UAE. The fees are State Sourced Income with 0% withholding tax, and it does not need to register for Corporate Tax. VAT is a separate question: see our guide to the reverse charge on imported services." },
+          { title: "Foreign contractor with a long project", body: "A foreign engineering firm runs an installation project at a site in Abu Dhabi for eight months. Because the project lasts more than six months, it is a PE. The firm must register and pay Corporate Tax on the profit linked to the project." },
+          { title: "Non-resident individual with a Dubai flat", body: "An individual living abroad rents out a flat in Dubai. The nexus rule applies only to companies, so this rental does not make the individual taxable under the nexus rule." },
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "How a Non-Resident Registers and Files, Step by Step",
+        items: [
+          { title: "Check if you have a PE or nexus", body: "List your UAE activities, people, premises, agents, projects and property. Check each against Article 14 and Cabinet Decision No. 56 of 2023." },
+          { title: "Check any tax treaty", body: "The UAE has many double tax agreements. A treaty with your home country may define a PE differently and can limit what the UAE may tax." },
+          { title: "Register on EmaraTax on time", body: "Apply for Corporate Tax registration within the deadline for your case. Late registration carries an AED 10,000 penalty." },
+          { title: "Keep accounts for the UAE part", body: "Work out the income and costs linked to the PE or the property. A foreign company and its PE are related parties under Article 35, so dealings between them must follow the arm's length rules." },
+          { title: "File and pay within nine months", body: "File the Corporate Tax return and pay any tax within nine months of the end of each tax period, and keep records for at least seven years." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes to Avoid",
+        items: [
+          "Assuming a foreign company with UAE property is outside Corporate Tax because it has no UAE office",
+          "Letting a UAE-based salesperson habitually sign contracts without checking for a PE",
+          "Counting only the time on site so far and missing that a project will run past six months",
+          "Expecting Small Business Relief: it is only for Resident Persons",
+          "Registering a company that only has State Sourced Income when it does not need to, or the reverse",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "Does a foreign company have to pay Corporate Tax in the UAE?", body: "Only if it has a permanent establishment in the UAE or, for a company, earns income from UAE property (a nexus). Other UAE-source income is subject to withholding tax at 0%." },
+          { title: "What is a permanent establishment under UAE Corporate Tax?", body: "A fixed place of business in the UAE, such as an office, branch, factory or a building site lasting over six months, or a dependent agent who habitually concludes or negotiates contracts for the foreign business." },
+          { title: "Does a foreign company owning property in Dubai pay Corporate Tax?", body: "Yes, if it earns income from the property, such as rent or a gain on sale. That creates a nexus, so it must register and pay tax at 0% up to AED 375,000 of taxable income and 9% above." },
+          { title: "Do non-resident individuals pay Corporate Tax on Dubai rental income?", body: "Not under the nexus rule, which applies only to companies. The FTA says non-resident individuals are taxed only on income linked to a UAE permanent establishment." },
+          { title: "Is there withholding tax in the UAE?", body: "Yes in law, but the rate is 0%. It applies to State Sourced Income of non-residents that is not linked to a PE or nexus." },
+          { title: "Do I need to register if I only sell to UAE customers from abroad?", body: "Not if you are a foreign company with no PE or nexus in the UAE. The FTA says such companies do not need to register for Corporate Tax." },
+          { title: "When must a non-resident register for Corporate Tax?", body: "For a PE arising on or after 1 March 2024, within 6 months of the PE existing. For a nexus arising on or after 1 March 2024, within 3 months." },
+          { title: "What is the penalty for late Corporate Tax registration?", body: "AED 10,000 under Cabinet Decision No. 75 of 2023, as amended by Cabinet Decision No. 10 of 2024." },
+          { title: "Can a non-resident claim Small Business Relief?", body: "No. Article 21 allows the election only for a Taxable Person that is a Resident Person." },
+          { title: "Does an employee working in Dubai create a PE for a foreign company?", body: "It can, for example if the employee habitually concludes contracts for the company. Presence that is only temporary and exceptional, such as being unable to travel, does not create a PE if the conditions of Ministerial Decision No. 83 of 2023 are met." },
+        ],
+      },
+      {
+        type: "links",
+        heading: "Official Sources and Related Guides",
+        items: [
+          { title: "Corporate Tax Law: Federal Decree-Law No. 47 of 2022 and its amendments", body: "Ministry of Finance. Articles 11 to 15, 21, 35, 45 and 53.", href: "https://mof.gov.ae/wp-content/uploads/2025/04/Federal-Decree-Law-No.-47-of-2022-and-its-amendments.pdf" },
+          { title: "Cabinet Decision No. 56 of 2023 on a non-resident person's nexus", body: "Ministry of Finance. Income from UAE immovable property.", href: "https://mof.gov.ae/wp-content/uploads/2023/06/Cabinet-Decision-No.-56-of-2023-on-Determination-of-a-Non-Resident-Persons-Nexus.pdf" },
+          { title: "Ministerial Decision No. 83 of 2023", body: "Ministry of Finance. When a natural person's presence does not create a PE.", href: "https://mof.gov.ae/wp-content/uploads/2023/04/Ministerial-Decision-No.-83-of-2023-for-the-Purposes-of-Federal-Decree-Law-No.-47-of-2022.pdf?fm=pdf" },
+          { title: "Cabinet Decision No. 116 of 2022", body: "Ministry of Finance. The AED 375,000 threshold for the 9% rate.", href: "https://mof.gov.ae/wp-content/uploads/2023/04/Cabinet-Decision-No-116-of-2022-on-the-annual-Taxable-Income-subject-to-Corporate-Tax.pdf" },
+          { title: "FTA Decision No. 3 of 2024: registration timelines", body: "Federal Tax Authority news.", href: "https://tax.gov.ae/en/media.centre/News/federal.tax.authority.issues.new.decision.on.specified.timeframes.for.corporate.tax.registration.aspx" },
+          { title: "Basis of taxation for non-residents", body: "Federal Tax Authority.", href: "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.topics/basis.of.taxation.nonresidents.aspx" },
+          { title: "Permanent establishment", body: "Federal Tax Authority.", href: "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.topics/permanent.establishment.aspx" },
+          { title: "UAE Tax Residency Certificate", body: "Our guide to residence rules and TRCs.", href: "/blog/uae-tax-residency-certificate-trc-rules-documents-and-fees" },
+          { title: "Reverse charge VAT on imported services", body: "Our guide for UAE businesses paying foreign suppliers.", href: "/blog/uae-vat-reverse-charge-imported-services" },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the Corporate Tax Law (Federal Decree-Law No. 47 of 2022, as amended), Cabinet Decisions No. 56 of 2023 and No. 116 of 2022, Ministerial Decision No. 83 of 2023, FTA Decision No. 3 of 2024 and FTA guidance, as we understood them on 25 December 2026. English texts of UAE legislation are unofficial translations, and the Arabic text prevails. A double tax agreement can change the result, and whether a PE exists depends on the facts.",
+      },
+      {
+        type: "cta",
+        heading: "Doing Business in the UAE from Abroad?",
+        body: "Marifah Tax Advisory's experienced tax professionals can review whether your UAE activities or property create a permanent establishment or nexus, register you for Corporate Tax on EmaraTax, keep the accounts for your UAE income and file your Corporate Tax return. We also advise on VAT for foreign businesses. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW UAE R&D TAX CREDIT GUIDE (2026-12-24) ──
   {
     title: "UAE R&D Tax Credit: Rates, Who Qualifies and How to Claim",
