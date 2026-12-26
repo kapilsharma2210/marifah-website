@@ -10,6 +10,164 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW CORPORATE TAX FOR HOLDING COMPANIES (2026-12-26) ──
+  {
+    title: "Corporate Tax for Holding Companies in the UAE: Dividends, VAT and Filing",
+    seoTitle: "Corporate Tax for Holding Companies in the UAE",
+    seoDescription: "A UAE holding company must register and file for Corporate Tax even if its dividends are exempt. Fees and interest are taxed at 9% above AED 375,000.",
+    slug: "uae-corporate-tax-holding-companies",
+    excerpt: "Does a holding company pay Corporate Tax in the UAE? Dividends from UAE subsidiaries are exempt, but the holding company must still register and file a return, and management fees, interest and other income are taxable. Here are the rules, VAT and examples.",
+    category: "Corporate Tax",
+    readTime: "9 min read",
+    updated: "2026-12-26",
+    cover: {
+      src: "/document-review.jpg",
+      alt: "Reviewing the accounts of a UAE holding company and its subsidiaries for Corporate Tax and VAT",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "A holding company incorporated in the UAE, on the mainland or in a free zone, is a taxable person under the Corporate Tax Law. There is no special holding company regime. It must register with the Federal Tax Authority (FTA) and file a Corporate Tax return every year, even if all its income is exempt.\n\nDividends from UAE companies are exempt. Foreign dividends and gains on selling shares are exempt if the Participation Exemption tests are met. Other income, such as management fees, interest on group loans and rent, is taxed in the normal way, at 9% on taxable income above AED 375,000. Costs linked to exempt income cannot be deducted. For VAT, dividends are outside the scope of VAT, but management fees charged to subsidiaries can be taxable.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Law: Corporate Tax Law (Federal Decree-Law No. 47 of 2022, as amended)",
+          "Registration: required for every taxable person (Article 51); new companies apply within 3 months of incorporation (FTA Decision No. 3 of 2024)",
+          "Tax return: within 9 months of the end of each tax period, even if all income is exempt (Article 53)",
+          "Dividends from UAE companies: exempt (Article 22)",
+          "Foreign dividends and gains on shares: exempt only under the Participation Exemption (Article 23; Ministerial Decision No. 302 of 2024)",
+          "Costs of earning exempt income: not deductible (Article 28(2)(b))",
+          "Tax rates: 0% up to AED 375,000 of taxable income, 9% above (Cabinet Decision No. 116 of 2022)",
+          "Interest: net interest above AED 12 million is capped at 30% of EBITDA, which excludes exempt income (Article 30; Ministerial Decision No. 126 of 2023)",
+          "Tax Group: possible with UAE subsidiaries owned 95% or more (Article 40)",
+          "Free zone: holding shares for investment for at least 12 months is a Qualifying Activity (Ministerial Decision No. 229 of 2025)",
+          "VAT: dividends are outside the scope of VAT; management fees can be taxable at 5%",
+          "Late registration penalty: AED 10,000 (Cabinet Decision No. 75 of 2023, as amended by No. 10 of 2024)",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/holding-company-ct/uae-corporate-tax-holding-companies.png",
+        alt: "Infographic on UAE Corporate Tax for holding companies: register and file a return, UAE dividends exempt, foreign dividends and share gains exempt under the Participation Exemption, management fees and interest taxable at 9% above AED 375,000, costs of exempt income not deductible, dividends outside VAT",
+        caption: "How a UAE holding company's income is treated for Corporate Tax and VAT (rules as of 26 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "Does a Holding Company Pay Corporate Tax in the UAE?",
+        body: "It depends on what it earns. A pure holding company that only receives dividends from UAE subsidiaries will usually have no taxable income. Article 22 exempts dividends and other profit distributions from a juridical person that is a UAE Resident Person, and a free zone company is a Resident Person too.\n\nMany holding companies do more than collect dividends. They lend to group companies, charge them for management or shared services, rent out property or invest surplus cash. That income is taxable at 0% up to AED 375,000 and 9% above it.",
+      },
+      {
+        type: "text",
+        heading: "Do Holding Companies Need to Register and File a Return?",
+        body: "Yes. Article 51 requires every taxable person to register. The exceptions in Ministerial Decision No. 43 of 2023 cover certain government, government-controlled and extractive businesses and some non-residents, not a UAE company whose income happens to be exempt. Under FTA Decision No. 3 of 2024, a company incorporated on or after 1 March 2024 must apply within three months of incorporation. Registering late costs AED 10,000.\n\nArticle 53 then requires a return within nine months of the end of each tax period. A holding company with a year ending 31 December 2026 must file by 30 September 2027, showing the exempt dividends and taking them out of taxable income. A late return costs AED 500 a month for the first 12 months and AED 1,000 a month after that.",
+      },
+      {
+        type: "text",
+        heading: "Dividends from UAE and Foreign Subsidiaries",
+        body: "Dividends from UAE companies are exempt whatever percentage you own and however long you have held the shares.\n\nDividends from foreign companies, and gains on selling shares in any company, are exempt only if the shareholding is a Participating Interest under Article 23. In short, you need at least 5% (or an acquisition cost of at least AED 4 million under Ministerial Decision No. 302 of 2024), you must hold the shares or intend to hold them for at least 12 months without a break, and the investee must be subject to corporate tax of at least 9% in its own country. Further conditions apply. Our guide to UAE Corporate Tax on dividends and capital gains goes through each test.",
+      },
+      {
+        type: "text",
+        heading: "Holding Company Costs: What You Cannot Deduct",
+        body: "Article 28(2)(b) says expenditure incurred in deriving exempt income is not deductible. Audit, legal, staff and bank costs that relate to the shareholdings cannot reduce taxable income to the extent they are linked to exempt dividends and gains.\n\nA cost that serves both exempt and taxable income, such as staff who manage investments and also serve subsidiaries, must be split on a fair and reasonable basis, and you should note how. A holding company with only exempt income and its own running costs therefore does not build up a tax loss to carry forward.",
+      },
+      {
+        type: "text",
+        heading: "Management Fees and Loans to Subsidiaries",
+        body: "Management fees, shared service charges and interest charged to subsidiaries are taxable income. Subsidiaries are Related Parties, so Article 34 requires these charges to be at arm's length, the price unrelated businesses would agree. Under Article 55 the FTA can require related party dealings to be disclosed with the return. Our transfer pricing guide for SMEs explains how to support your charges.\n\nUnder Article 30, net interest expenditure is deductible up to 30% of EBITDA, and EBITDA here excludes exempt income such as dividends. Ministerial Decision No. 126 of 2023 allows net interest of up to AED 12 million in any case, so the cap only bites above that amount. Disallowed interest can be carried forward for up to 10 tax periods.\n\nArticle 31 adds a specific rule. Interest on a Related Party loan used to pay a dividend, return capital, make a capital contribution to a Related Party, or buy shares in a company that becomes a Related Party, is not deductible unless you show the main purpose was not to gain a Corporate Tax advantage.",
+      },
+      {
+        type: "text",
+        heading: "Holding Company Tax Group: Filing One Return",
+        body: "Under Article 40, a UAE parent can apply to form a Tax Group with UAE subsidiaries in which it holds at least 95% of the share capital, voting rights and profits and net assets. All members need the same financial year and accounting standards, and none can be an Exempt Person or a Qualifying Free Zone Person.\n\nThe group files one return through the parent, dealings inside the group such as management fees are taken out, and profits of one member are set against losses of another in the same period. Read our guide to Tax Groups in the UAE before applying.",
+      },
+      {
+        type: "text",
+        heading: "Free Zone Holding Companies",
+        body: "A free zone holding company may be a Qualifying Free Zone Person (QFZP) and pay 0% on qualifying income. Ministerial Decision No. 229 of 2025 lists holding shares and other securities for investment purposes as a Qualifying Activity, and treats shares as held for investment when held for an uninterrupted period of at least 12 months. Headquarter services and treasury and financing services to Related Parties are also listed.\n\nEvery QFZP condition must be met, including substance in the free zone, the de minimis test, arm's length pricing and audited financial statements. A QFZP cannot elect Small Business Relief or join a Tax Group. Our Qualifying Free Zone Person checklist sets out each condition.",
+      },
+      {
+        type: "text",
+        heading: "VAT for Holding Companies",
+        body: "The FTA has stated that dividend income is outside the scope of VAT and is not reported on the VAT return. Dividends therefore do not count towards the VAT registration thresholds.\n\nServices charged to subsidiaries are different. The FTA gave management fees charged by a holding company to its subsidiaries as an example of a supply subject to VAT. If taxable supplies over the past 12 months, or expected in the next 30 days, exceed AED 375,000, registration is mandatory under Article 13 of the VAT Law. Voluntary registration is possible from AED 187,500.\n\nRelated UAE companies that meet the conditions can register as a VAT group, and supplies between members are disregarded. Input VAT on costs linked only to holding shares may not be recoverable, so review recovery carefully.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "Pure holding company with UAE subsidiaries", body: "A Dubai mainland holding company owns 100% of two UAE trading companies. It receives dividends of AED 2,000,000 and pays AED 60,000 in audit, legal and bank costs. The dividends are exempt and the AED 60,000 relates to earning them, so it is not deductible. Taxable income is nil, but the company must be registered and file its return." },
+          { title: "Holding company that charges management fees", body: "A holding company receives AED 1,500,000 of dividends from UAE subsidiaries and charges them arm's length management fees of AED 1,200,000. Its costs of providing the services are AED 500,000. Taxable income is AED 700,000. Corporate Tax is 9% of (AED 700,000 minus AED 375,000) = AED 29,250. The fees exceed AED 375,000 a year, so VAT registration is required unless the companies form a VAT group. In a Tax Group, the fees would be taken out as dealings inside the group." },
+          { title: "Foreign stake below the tests", body: "A UAE holding company owns 3% of a foreign company, bought for AED 1,000,000. It is below 5% and below AED 4 million, so it is not a Participating Interest. A dividend of AED 50,000 is taxable, and so is any gain on sale." },
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "How a Holding Company Stays Compliant, Step by Step",
+        items: [
+          { title: "Register on EmaraTax", body: "Apply for Corporate Tax registration on time and keep the Tax Registration Number." },
+          { title: "List shareholdings and income", body: "Record each investment's country, percentage, cost and purchase date, and every income type: dividends, fees, interest, rent and gains." },
+          { title: "Test each income item and its costs", body: "Mark UAE dividends exempt, test foreign dividends and share gains under Article 23, add back costs of exempt income and check the interest rules." },
+          { title: "Document group charges and check VAT", body: "Put fees and loans in writing at arm's length, and register for VAT or a VAT group if taxable supplies pass the threshold." },
+          { title: "File within nine months", body: "File the return, pay any tax due and keep records for at least seven years." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes to Avoid",
+        items: [
+          "Not registering or not filing because all the income is exempt dividends",
+          "Deducting audit, legal and staff costs that relate to exempt dividends",
+          "Treating every foreign dividend as exempt without checking the Article 23 tests",
+          "Charging subsidiaries management fees with no written agreement or arm's length support",
+          "Forgetting that management fees can make the holding company liable to register for VAT",
+          "Assuming a free zone holding company is at 0% without checking every QFZP condition",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "Is a holding company exempt from Corporate Tax in the UAE?", body: "No. A UAE holding company is a taxable person, but much of its income, such as dividends from UAE companies, may be exempt." },
+          { title: "Does a holding company with only dividend income need to register and file?", body: "Yes. Article 51 requires registration and Article 53 requires a return within nine months of each year end, even when all income is exempt." },
+          { title: "Are dividends received by a UAE holding company taxable?", body: "Dividends from UAE companies, including free zone companies, are exempt. Foreign dividends are exempt only if the Article 23 Participation Exemption tests are met." },
+          { title: "Is there capital gains tax when a holding company sells shares?", body: "There is no separate capital gains tax. A gain on shares is taxable income unless the shareholding is a Participating Interest, in which case it is exempt." },
+          { title: "Do I charge VAT on management fees to my subsidiaries?", body: "Generally yes, if the holding company is VAT registered or must register. Fees between members of the same VAT group are disregarded." },
+          { title: "Does a holding company that only receives dividends need to register for VAT?", body: "Dividends are outside the scope of VAT and do not count towards the thresholds. Whether it must or may register depends on its other activities, such as services charged to subsidiaries." },
+          { title: "Can a free zone holding company pay 0% Corporate Tax?", body: "Yes, if it is a Qualifying Free Zone Person and the income is qualifying income. Holding shares for investment for at least 12 months is a Qualifying Activity, but every QFZP condition must be met." },
+          { title: "Can a holding company claim Small Business Relief?", body: "A resident holding company can elect it if its revenue is within AED 3 million in the current and all previous tax periods, and it is not a Qualifying Free Zone Person or member of a large multinational group. The relief covers tax periods ending on or before 31 December 2029 (Ministerial Decision No. 131 of 2026)." },
+          { title: "Is there withholding tax on dividends paid by a UAE holding company?", body: "The withholding tax rate under Article 45 of the Corporate Tax Law is 0%." },
+        ],
+      },
+      {
+        type: "links",
+        heading: "Official Sources and Related Guides",
+        items: [
+          { title: "Corporate Tax Law: Federal Decree-Law No. 47 of 2022 and its amendments", body: "Ministry of Finance. Articles 21 to 23, 28, 30, 31, 34, 40, 51, 53 and 55.", href: "https://mof.gov.ae/wp-content/uploads/2025/04/Federal-Decree-Law-No.-47-of-2022-and-its-amendments.pdf" },
+          { title: "Ministerial Decision No. 229 of 2025 on Qualifying Activities", body: "Ministry of Finance. Holding shares for investment.", href: "https://mof.gov.ae/wp-content/uploads/2025/09/EN-Ministerial-Decision-No.-229-of-2025-Regarding-Qualifying-Activities-and-Excluded-Activities.pdf" },
+          { title: "Ministerial Decision No. 126 of 2023 on interest deduction", body: "Ministry of Finance. The AED 12 million threshold.", href: "https://mof.gov.ae/wp-content/uploads/2023/05/Ministerial-Decision-No.-126-of-2023-on-the-General-Interest-Deduction-Limitation-Rule-for-the-Purposes-of-Federal-Decree-Law-No.-47-of-2022.pdf?fm=pdf" },
+          { title: "FTA Decision No. 3 of 2024: registration timelines", body: "Federal Tax Authority news.", href: "https://tax.gov.ae/en/media.centre/news/federal.tax.authority.issues.new.decision.on.specified.timeframes.for.corporate.tax.registration.aspx" },
+          { title: "UAE Corporate Tax on dividends and capital gains", body: "Our guide to the Participation Exemption.", href: "/blog/uae-corporate-tax-dividends-capital-gains-participation-exemption" },
+          { title: "Tax Groups in the UAE", body: "Our guide to VAT groups and Corporate Tax Groups.", href: "/blog/tax-groups-uae-vat-corporate-tax" },
+          { title: "Qualifying Free Zone Person checklist", body: "Our guide to the 0% free zone rate.", href: "/blog/qualifying-free-zone-person-checklist-de-minimis-uae" },
+          { title: "Transfer pricing in the UAE for SMEs", body: "Our guide to related party pricing.", href: "/blog/transfer-pricing-in-the-uae-for-smes-related-parties-and-disclosure" },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the Corporate Tax Law (Federal Decree-Law No. 47 of 2022, as amended), Cabinet Decisions No. 116 of 2022 and No. 75 of 2023 (as amended), Ministerial Decisions No. 43 and No. 126 of 2023, No. 302 of 2024, No. 229 of 2025 and No. 131 of 2026, FTA Decision No. 3 of 2024, the VAT Law and FTA guidance, as we understood them on 26 December 2026. English texts of UAE legislation are unofficial translations, and the Arabic text prevails. Holding structures often involve several rules at once, so check your own facts before you rely on this summary.",
+      },
+      {
+        type: "cta",
+        heading: "Running a Holding Company in the UAE?",
+        body: "Marifah Tax Advisory's experienced tax professionals can register your holding company for Corporate Tax, test your dividends and share gains for exemption, review management fees and group loans, advise on a Tax Group or VAT group, and prepare and file your Corporate Tax and VAT returns. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW UAE CORPORATE TAX FOR NON-RESIDENTS (2026-12-25) ──
   {
     title: "UAE Corporate Tax for Non-Residents: Permanent Establishment and Nexus",
