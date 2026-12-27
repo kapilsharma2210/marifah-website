@@ -10,6 +10,164 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW VAT ON EXPORT OF GOODS (2026-12-27) ──
+  {
+    title: "VAT on Export of Goods in the UAE: 0% Rules, 90 Days and Documents",
+    seoTitle: "VAT on Export of Goods in the UAE: When Is It 0%?",
+    seoDescription: "Exported goods are zero-rated in the UAE if they leave within 90 days and you keep the right customs and shipping documents. Direct vs indirect exports.",
+    slug: "vat-on-export-of-goods-uae",
+    excerpt: "Do you charge VAT on goods exported from the UAE? Exports can be zero-rated, but only if the goods leave within 90 days and you hold the right export documents. Here are the rules for direct and indirect exports, examples and common mistakes.",
+    category: "VAT",
+    readTime: "10 min read",
+    updated: "2026-12-27",
+    cover: {
+      src: "/office-desk.jpg",
+      alt: "UAE trading company checking export documents before zero-rating a sale of goods for VAT",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "VAT on the export of goods from the UAE is 0% when the goods leave the country within 90 days of the date of supply and you keep the export evidence the law asks for. This is set by Article 45(1) of the VAT Law and Article 30 of the VAT Executive Regulation.\n\nA foreign buyer alone is not enough. If the goods stay in the UAE past the deadline, or you cannot prove they left, VAT is charged as if the sale was made in the UAE, normally at 5%.\n\nZero-rated is not the same as exempt. You charge no VAT on the export, but you can still recover the input VAT on your related purchases, and the sale counts as a taxable supply for VAT registration.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Law: VAT Law (Federal Decree-Law No. 8 of 2017, as amended), Article 45(1)",
+          "Detailed rules: Executive Regulation (Cabinet Decision No. 52 of 2017, as amended), Article 30",
+          "VAT rate on qualifying exports: 0%",
+          "Deadline: goods must leave, or be placed under customs suspension, within 90 days of the date of supply",
+          "Extension: the FTA may extend the 90 days on a written application (Article 30(7))",
+          "Direct export: the supplier arranges the transport",
+          "Indirect export: an Overseas Customer collects the goods and exports them",
+          "Evidence: customs declaration with commercial evidence, or shipping certificate with official evidence",
+          "Into a Designated Zone: not an export (Article 30(3))",
+          "Goods leaving with a passenger or crew member: not an indirect export, except qualifying departure-area sales",
+          "Not exported in time: VAT due as if supplied in the UAE (Article 30(9))",
+          "VAT return: report zero-rated exports in Box 4",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/vat-export-goods/vat-on-export-of-goods-uae.png",
+        alt: "Infographic on VAT on export of goods in the UAE: goods must leave within 90 days, keep a customs declaration with a waybill or a shipping certificate with official evidence, direct vs indirect exports, Designated Zones and passenger luggage are not exports, VAT due if the deadline is missed",
+        caption: "When an export of goods from the UAE can be zero-rated (rules as of 27 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "Is There VAT on Exports from the UAE?",
+        body: "Yes, but at 0% when the conditions are met. Article 45(1) of the VAT Law lists the direct or indirect export of goods to outside the Implementing States as a zero-rated supply, in the way the Executive Regulation sets out.\n\nYou still issue a tax invoice as normal, showing VAT at 0%. Article 65 of the VAT Law requires a registrant to issue a tax invoice for a taxable supply, and a zero-rated supply is a taxable supply.",
+      },
+      {
+        type: "text",
+        heading: "Direct Export vs Indirect Export",
+        body: "The Executive Regulation defines a direct export as a sale of goods to a destination outside the UAE where the supplier arranges the transport, or appoints an agent such as a freight forwarder to do it. This is the usual case when you ship to your customer by sea, air or road.\n\nAn indirect export is a sale where an Overseas Customer collects the goods from you in the UAE and exports them, either itself or through its own agent. This is common with ex-works sales.\n\nAn Overseas Customer is a buyer that has no place of establishment or fixed establishment in the UAE, does not reside in the UAE and has no UAE Tax Registration Number. If your buyer has a UAE branch or a UAE TRN, the sale cannot be an indirect export, even if the goods later leave the country.",
+      },
+      {
+        type: "text",
+        heading: "The 90-Day Rule for Exported Goods",
+        body: "The 90 days run from the date of supply, not from the date of shipment. Under Article 25 of the VAT Law, the date of supply of goods is generally the earliest of the date the goods are delivered or made available to the customer, the date you receive payment and the date you issue the tax invoice. A large advance payment or an early invoice can therefore start the clock before the goods are ready.\n\nIf you cannot meet the deadline, Article 30(7) lets the FTA extend it when you apply in writing and either the delay is caused by circumstances beyond the control of you and your customer, or the nature of the supply makes export within 90 days impractical.\n\nIf the goods are not exported within 90 days, or within any extended period, Article 30(9) says VAT is charged as if the supply was made in the UAE. There is one helpful exception. Under Article 30(10), the sale stays zero-rated if the goods are destroyed or lost for reasons outside the control of both you and your customer.",
+      },
+      {
+        type: "checklist",
+        heading: "Export Documents You Need for 0% VAT",
+        items: [
+          "Option 1: customs declaration plus commercial evidence",
+          "Option 2: shipping certificate plus official evidence",
+          "Option 3: customs declaration showing the goods were placed under customs suspension",
+          "Official evidence: an export or exit certificate from UAE customs or another competent UAE authority, or a certified document from the destination country confirming the goods arrived",
+          "Commercial evidence: an air, sea or land waybill or manifest from the transport company or its agent",
+          "Shipping certificate: issued by the transport company where commercial evidence is not available",
+          "Content: the evidence should identify the supplier, the consignor, the goods, their value, the destination and the mode and route of transport (Article 30(5))",
+          "FTA review: the FTA can reject documents it finds insufficient and say what other evidence it accepts (Article 30(6))",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Extra Conditions for Indirect Exports",
+        body: "Because your customer controls the shipment in an indirect export, Article 30(2) adds four conditions. The export must be under an arrangement agreed between you and the Overseas Customer at or before the time of supply. The customer or its agent must get one of the evidence sets above and give you a copy. The goods must not be used or altered between the sale and the export, except as needed to prepare them for export. And the goods must not leave the UAE in the possession of a passenger or crew member of an aircraft or ship.\n\nPut the arrangement in writing in the contract or order terms. If the documents do not arrive within 90 days, you carry the VAT.",
+      },
+      {
+        type: "text",
+        heading: "Goods Sold into a Designated Zone or at the Airport",
+        body: "Moving goods into a Designated Zone, or selling goods to a business there, is not an export under Article 30(3). Designated Zones have their own VAT rules. Goods supplied within a Designated Zone and delivered to a place outside the UAE follow a separate rule in Article 51 of the Executive Regulation, which also requires customs evidence that the goods left the zone.\n\nSales in airport or port departure areas are a special case. Under Article 30(8), a sale to a passenger there can be an indirect export if the goods are meant to leave with that passenger and you keep evidence, such as boarding pass details, that the passenger is travelling to a destination outside the Implementing States.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "Direct export by sea", body: "A Sharjah trading company sells machinery for AED 200,000 to a buyer in Kenya and books the sea freight itself. The invoice is issued on Monday 15 March 2027, which is also the date of supply. The goods are shipped on 10 April 2027 with a customs export declaration and a sea waybill. The sale is zero-rated, and the company still recovers the input VAT on its purchase of the machinery." },
+          { title: "Goods held past 90 days", body: "In the same sale, the buyer asks the company to hold the machinery, and it is still in the UAE on 13 June 2027, 90 days after the date of supply. No extension was requested. VAT of 5% is now due as if the sale was made in the UAE." },
+          { title: "Ex-works sale to an overseas buyer", body: "A Dubai supplier sells spare parts ex-works to an Indian company with no UAE presence or TRN. The purchase order, issued before the sale, states that the buyer's freight forwarder will collect and export the goods and send the export declaration and air waybill. The forwarder does this within three weeks, so the sale can be zero-rated as an indirect export." },
+          { title: "Buyer with a UAE branch", body: "The same supplier sells to a foreign company that has a registered branch in Abu Dhabi. The buyer has a place of establishment in the UAE, so it is not an Overseas Customer and the sale is not an indirect export. If the supplier does not arrange the export itself, it charges 5% VAT." },
+          { title: "Goods taken in luggage", body: "A visiting buyer pays for watches in a Dubai showroom and carries them home on a flight. The goods leave with a passenger, so the sale cannot be an indirect export and VAT at 5% applies." },
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "How to Zero-Rate an Export of Goods, Step by Step",
+        items: [
+          { title: "Check the buyer and the delivery terms", body: "Confirm who arranges transport and, for customer collection, that the buyer is an Overseas Customer." },
+          { title: "Note the date of supply and the 90-day deadline", body: "Take the earliest of delivery, payment and invoice, and diarise the date 90 days later." },
+          { title: "Agree indirect export terms in writing", body: "Record the export arrangement at or before the sale and require a copy of the export documents." },
+          { title: "Issue a tax invoice at 0%", body: "Show the supply as zero-rated." },
+          { title: "Collect and check the evidence", body: "Get one of the evidence sets above and match it to the invoice." },
+          { title: "Report and follow up", body: "Report the sale in Box 4 of the VAT return. If the goods have not left by the deadline, apply for an extension in time or account for 5% VAT." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes to Avoid",
+        items: [
+          "Zero-rating because the buyer is foreign, without checking that the goods actually left the UAE",
+          "Starting the 90 days from the shipment date instead of the date of supply",
+          "Relying on a commercial invoice or packing list alone as proof of export",
+          "Ex-works sales with no written export arrangement and no copy of the customer's export documents",
+          "Zero-rating sales to Designated Zone businesses as exports",
+          "Reporting zero-rated exports as exempt, or leaving them off the VAT return",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "Do I charge VAT on goods exported from the UAE?", body: "No VAT is charged if the export conditions are met. The sale is zero-rated, so the invoice shows VAT at 0%. If the conditions are not met, VAT is normally due at 5%." },
+          { title: "What documents prove an export for VAT in the UAE?", body: "A customs declaration with an air, sea or land waybill or manifest, or a shipping certificate with official evidence such as a UAE customs exit certificate." },
+          { title: "When does the 90-day period start?", body: "From the date of supply, generally the earliest of delivery, payment and the tax invoice date, not from the shipping date." },
+          { title: "Can I get more time to export the goods?", body: "Yes. The FTA may extend the 90 days if you apply in writing and the delay is beyond your and your customer's control, or the nature of the supply makes export within 90 days impractical." },
+          { title: "Can an ex-works sale be zero-rated?", body: "Yes, as an indirect export, if the buyer is an Overseas Customer, the export arrangement is agreed at or before the sale, the goods are exported within 90 days without being used or altered, and you receive a copy of the export evidence." },
+          { title: "Are exports from a Dubai free zone zero-rated?", body: "It depends on the zone. Goods moved into a Designated Zone are not exports. Goods supplied within a Designated Zone and delivered outside the UAE are treated under Article 51 of the Executive Regulation, which needs customs evidence that they left the zone. A free zone that is not a Designated Zone follows the normal export rules." },
+          { title: "Can I zero-rate goods sent to Saudi Arabia, Oman or another GCC country?", body: "The law refers to exports to outside the Implementing States. In its July 2020 public clarification on exported services (VATP019), the FTA said the UAE does not recognise any other GCC country as an Implementing State. That clarification dealt with services, so check the current position for goods sent to the GCC before you zero-rate them." },
+          { title: "Can I recover input VAT if I only export goods?", body: "Yes. Zero-rated exports are taxable supplies, so input VAT on purchases used to make them can be recovered under Article 54 of the VAT Law, subject to the normal conditions such as holding a valid tax invoice." },
+          { title: "Do I need to register for VAT if I only export?", body: "Zero-rated exports count towards the AED 375,000 mandatory registration threshold. Under Article 15 of the VAT Law, a business that only makes zero-rated supplies can ask the FTA for an exception from registration, but the FTA decides, and you must tell it if your supplies change." },
+        ],
+      },
+      {
+        type: "links",
+        heading: "Official Sources and Related Guides",
+        items: [
+          { title: "VAT Law: Federal Decree-Law No. 8 of 2017 and its amendments", body: "Ministry of Finance. Articles 15, 25, 45, 54, 65 and 78.", href: "https://mof.gov.ae/wp-content/uploads/2025/12/Federal-Decree-Law-No.-8-of-2017-and-amendments-en-3.12.25.pdf" },
+          { title: "VAT Executive Regulation: Cabinet Decision No. 52 of 2017 and its amendments", body: "Ministry of Finance. Article 1 (definitions) and Article 30 (export of goods).", href: "https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-52-of-2017-of-the-Executive-Regulation-of-Federal-Decree-Law-No-8-of-2017-and-its-amendments_En.pdf" },
+          { title: "VAT on Export of Services in the UAE", body: "Our guide to zero-rating services for foreign clients.", href: "/blog/vat-on-export-of-services-uae" },
+          { title: "Tax Invoice Requirements in the UAE", body: "Our guide to full and simplified tax invoices.", href: "/blog/uae-tax-invoice-requirements-full-simplified" },
+          { title: "Difference Between VAT Exempt and Zero Rated", body: "Why zero-rated sales still allow input VAT recovery.", href: "/blog/difference-between-vat-exempt-and-zero-rated-in-uae" },
+          { title: "UAE Record Keeping Rules", body: "How long to keep VAT records and what to keep.", href: "/blog/uae-record-keeping-rules-vat-corporate-tax" },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the VAT Law (Federal Decree-Law No. 8 of 2017, as amended up to Federal Decree-Law No. 16 of 2025) and the VAT Executive Regulation (Cabinet Decision No. 52 of 2017, as amended up to Cabinet Decision No. 149 of 2026), as we understood them on 27 December 2026. English texts of UAE legislation published by the Ministry of Finance are unofficial translations, and the Arabic text prevails. Check your own transactions before you zero-rate them.",
+      },
+      {
+        type: "cta",
+        heading: "Exporting Goods from the UAE?",
+        body: "Marifah Tax Advisory's experienced tax professionals can review your export sales and delivery terms, set up a simple export evidence checklist for your team, check your VAT returns and Box 4 reporting, and help you apply to the FTA for more time when a shipment is delayed. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW CORPORATE TAX FOR HOLDING COMPANIES (2026-12-26) ──
   {
     title: "Corporate Tax for Holding Companies in the UAE: Dividends, VAT and Filing",
