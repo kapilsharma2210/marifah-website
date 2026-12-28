@@ -7,7 +7,7 @@
 
 import { slugify } from "./blog-data";
 
-export const LAST_REVIEWED = "2026-12-24";
+export const LAST_REVIEWED = "2026-12-28";
 
 export type UpdateCategory = "vat" | "ct" | "excise" | "customs" | "einv" | "procedures";
 
@@ -50,6 +50,18 @@ const EINV_GUIDE = { label: "Our e-invoicing guide", href: blog("E-Invoicing in 
 
 export const UPDATES: TaxUpdate[] = [
   // ── Upcoming deadlines ──
+  {
+    id: "toptax-first-return-deadline", date: "2027-06-30", category: "ct", kind: "Deadline",
+    title: "First Top-up Tax returns due 30 June 2027 for groups with a 31 December 2025 year-end",
+    short: "Top-up Tax: first returns due 30 June 2027 (Dec 2025 year-ends)",
+    summary: "Cabinet Decision No. 194 of 2026 sets the filing deadlines for the UAE Domestic Minimum Top-up Tax. The Top-up Tax return and the Pillar Two information return are due 15 months after the end of the financial year, but a group gets 18 months for its first transition year. For a group whose first in-scope financial year ended on 31 December 2025, that means the first returns are due by 30 June 2027. Groups with a different year-end should count 18 months from the end of their own first transition year.",
+    whoIsAffected: "Members of multinational groups with revenue of EUR 750 million or more",
+    sources: [
+      { label: "The National – key tax changes in 2027", url: "https://www.thenationalnews.com/business/economy/2026/12/25/key-tax-changes-coming-up-in-the-uae-in-2027/" },
+      { label: "RegFollower", url: "https://regfollower.com/uae-amends-pillar-two-filing-deadlines-registration-requirements-compliance-obligations/" },
+      { label: "Ministry of Finance – legislation", url: "https://mof.gov.ae/en/financial-legislation/" },
+    ],
+  },
   {
     id: "einv-phase-2", date: "2027-03-31", effective: "2027-07-01", category: "einv", kind: "Deadline",
     title: "E-invoicing Phase 2: appoint an Accredited Service Provider by 31 March 2027",
@@ -107,7 +119,7 @@ export const UPDATES: TaxUpdate[] = [
     id: "cd-194-2026", date: "2026-12-23", category: "ct", kind: "Cabinet Decision",
     title: "Top-up Tax rules simplified: Cabinet Decision No. 194 of 2026",
     short: "Top-up Tax: new safe harbours for large multinational groups",
-    summary: "The Ministry of Finance has announced Cabinet Decision No. 194 of 2026, which amends the UAE Domestic Minimum Top-up Tax rules (Cabinet Decision No. 142 of 2024). It brings in the OECD 'Side-by-Side Package' agreed in January 2026. There are three main changes. A new Simplified ETR Safe Harbour lets eligible groups avoid the detailed Top-up Tax calculations if they meet the conditions. The Transitional Country-by-Country Reporting (CbCR) Safe Harbour is extended by one year, to financial years starting on or before 31 December 2027 (it previously ended with years starting on or before 31 December 2026). A new safe harbour gives better treatment to certain tax incentives linked to real business activity, such as incentives based on spending or output. The 15% minimum rate does not change. Check the decision text for the exact conditions and start dates of each safe harbour.",
+    summary: "The Ministry of Finance has announced Cabinet Decision No. 194 of 2026, which amends the UAE Domestic Minimum Top-up Tax rules (Cabinet Decision No. 142 of 2024). It brings in the OECD 'Side-by-Side Package' agreed in January 2026. There are three main changes. A new Simplified ETR Safe Harbour lets eligible groups avoid the detailed Top-up Tax calculations if they meet the conditions. The Transitional Country-by-Country Reporting (CbCR) Safe Harbour is extended by one year, to financial years starting on or before 31 December 2027 (it previously ended with years starting on or before 31 December 2026). A new safe harbour gives better treatment to certain tax incentives linked to real business activity, such as incentives based on spending or output. The 15% minimum rate does not change. It also sets filing deadlines: returns are due 15 months after the financial year ends, or 18 months for a group's first transition year. Check the decision text for the exact conditions and start dates of each safe harbour.",
     whoIsAffected: "Members of multinational groups with revenue of EUR 750 million or more",
     sources: [
       { label: "Gulf News", url: "https://gulfnews.com/business/tax-news/uae-simplifies-minimum-tax-rules-for-multinational-companies-1.500793842" },
