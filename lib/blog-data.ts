@@ -10,6 +10,175 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW BUSINESS RESTRUCTURING RELIEF (2026-12-28) ──
+  {
+    title: "Business Restructuring Relief in the UAE: Tax-Free Mergers and Transfers",
+    seoTitle: "Business Restructuring Relief UAE: Corporate Tax Guide",
+    seoDescription: "Business Restructuring Relief lets you move a business into a company for shares with no Corporate Tax on the gain. Conditions, 2-year clawback, examples.",
+    slug: "business-restructuring-relief-uae-corporate-tax",
+    excerpt: "Business Restructuring Relief under UAE Corporate Tax lets you merge, demerge or move a business, including a sole establishment into an LLC, without paying tax on the gain. Conditions, the share rule, the two-year clawback and examples.",
+    category: "Corporate Tax",
+    readTime: "11 min read",
+    updated: "2026-12-28",
+    cover: {
+      src: "/team-discussion.jpg",
+      alt: "UAE business owners discussing a merger and Business Restructuring Relief under Corporate Tax",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "Business Restructuring Relief is a Corporate Tax relief in Article 27 of the UAE Corporate Tax Law. It lets a Taxable Person move its whole business, or an independent part of it, to another Taxable Person in exchange for shares, without any taxable gain or loss on the transfer. It also covers mergers where the transferring business ceases to exist.\n\nThe assets and liabilities move at their net book value, so there is no profit to tax at the time of the transfer. Common uses are turning a sole establishment into an LLC, merging two companies, and splitting off one division into a new company.\n\nThe relief is not automatic. The business that transfers must elect for it, and strict conditions apply. If the shares or the business are passed outside the group within two years, the relief is clawed back and the gain becomes taxable.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Law: Corporate Tax Law (Federal Decree-Law No. 47 of 2022, as amended), Article 27",
+          "Detailed rules: Ministerial Decision No. 133 of 2023 on Business Restructuring Relief",
+          "FTA guidance: Corporate Tax Guide on Business Restructuring Relief (CTGBRR1), published April 2024",
+          "What can move: a whole business, or an independent part of a business",
+          "Payment: mainly shares or other ownership interests (Article 27(1))",
+          "Cash or other payment: allowed only up to the lower of the net book value transferred or 10% of the nominal value of the shares issued (Decision, Article 2)",
+          "Value used: net book value, so no gain or loss on the transfer (Article 27(3))",
+          "Who: Resident Persons, or Non-Resident Persons with a UAE Permanent Establishment",
+          "Not available to: Exempt Persons or Qualifying Free Zone Persons",
+          "Both parties: same financial year end and same accounting standards",
+          "Reason: valid commercial or other non-tax reasons",
+          "Election: made by the transferor, for each restructuring (Decision, Article 4)",
+          "Clawback: if relief shares or the business are passed on within 2 years (Article 27(6))",
+          "Tax losses: can move to the new owner if it continues the same or a similar business (Decision, Article 5)",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/business-restructuring-relief/business-restructuring-relief-uae.png",
+        alt: "Infographic on Business Restructuring Relief under UAE Corporate Tax: conditions, payment in shares, the cash limit, net book value, the two-year clawback and how tax losses move",
+        caption: "Business Restructuring Relief under UAE Corporate Tax at a glance (rules as of 28 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "What Is Business Restructuring Relief?",
+        body: "Without a relief, moving a business to another company can create Corporate Tax. If the business is worth more than its book value, the difference is a gain. Between related parties, the transfer is generally measured at an arm's length value, so the gain is taxed even if no cash changes hands.\n\nArticle 27 removes this cost for genuine restructurings. Article 27(1) covers two types of transaction. The first is the transfer of a whole business, or an independent part of one, to another Taxable Person in exchange for shares or other ownership interests. The second is the transfer of a whole business by one or more Taxable Persons where the transferor then ceases to exist, as in a legal merger.\n\nThe FTA's guide gives examples of transactions that can qualify, as long as every condition is met. These include converting a sole proprietorship into a company, a legal merger, a demerger of an independent part of a business, and an unincorporated partnership that applies to the FTA to be taxed as a Taxable Person in its own right.",
+      },
+      {
+        type: "text",
+        heading: "Business Restructuring Relief Conditions",
+        body: "Article 27(2) sets out the conditions. The transfer must be carried out under the laws that apply in the UAE, for example the Commercial Companies Law for a merger. Both parties must be Resident Persons, or Non-Resident Persons with a Permanent Establishment in the UAE. Neither party can be an Exempt Person or a Qualifying Free Zone Person.\n\nThe transferor and the transferee must have the same financial year end and prepare their financial statements under the same accounting standards.\n\nFinally, the restructuring must be done for valid commercial or other non-tax reasons that reflect economic reality. The guide expects both parties to keep documents showing those reasons, such as board papers explaining why the restructuring is being done.",
+      },
+      {
+        type: "text",
+        heading: "Payment Must Be in Shares",
+        body: "The relief is for share deals. The transferor, or a person that owns at least 50% of the transferor directly or indirectly, must receive the shares. The shares must be issued by the transferee, or by a person that owns at least 50% of the transferee directly or indirectly (Ministerial Decision No. 133 of 2023, Article 6).\n\nShares here include ordinary, preferred and redeemable shares, membership and partner interests, and other interests that give a right to profits and liquidation proceeds. They only count if the holder treats them as equity under its accounting standards, and the holder must control them and have the right to their economic benefits (Article 3 of the Decision).\n\nSome cash is allowed, but only a little. The market value of any payment other than shares must not exceed the lower of the net book value of the assets and liabilities transferred, or 10% of the nominal value of the shares issued (Article 2 of the Decision). If no shares are issued at all, Article 27 does not apply, except in the FTA-approved route for unincorporated partnerships.",
+      },
+      {
+        type: "text",
+        heading: "What Counts as an Independent Part of a Business?",
+        body: "A single asset is not enough. The FTA's guide says an independent part of a business is one that can be operated independently and separately from the rest of the business.\n\nIndicative factors in the guide include that the assets and liabilities moved can operate on their own as a going concern, and are not just individual items that depend on support from assets left behind. If support functions such as accounting, HR or IT stay with the transferor, that does not automatically stop the relief. However, IT systems that are key to running the part transferred are more than support.",
+      },
+      {
+        type: "text",
+        heading: "Converting a Sole Establishment to an LLC",
+        body: "This is one of the most common questions. The FTA's guide gives the example of a sole proprietor who moves the business into a company, such as a single-owner LLC, and receives its shares. This can fall within Article 27(1).\n\nThe owner, as transferor, must be a Taxable Person. A resident individual is subject to Corporate Tax when the turnover from their UAE business activities is more than AED 1 million in a calendar year (Cabinet Decision No. 49 of 2023). The company that takes over the business must also meet the conditions, including the same financial year end and the same accounting standards for the year of the transfer.\n\nThe new company is a separate legal person, so its own registrations and filings are needed. Our guide to sole proprietorship tax in the UAE explains how an individual business is taxed before the change.",
+      },
+      {
+        type: "text",
+        heading: "The Two-Year Clawback",
+        body: "Under Article 27(6), the relief is lost if, within two years of the transfer, either of two things happens. The first is that shares in the transferor or the transferee, issued as part of the relief, are sold or otherwise transferred, in whole or in part, to a person outside the Qualifying Group. The second is that the business, or the independent part, is transferred or disposed of again.\n\nIf this happens, Article 27(7) treats the original transfer as taking place at market value on the date of the transfer. The gain or loss is included in the transferor's taxable income for the tax period in which the clawback event happens. If the transferor is a natural person, or has stopped being a Taxable Person, the transferee includes it instead (Ministerial Decision No. 133 of 2023, Article 8).\n\nThe guide notes that a sale of even part of the relief shares can trigger the clawback. A transfer of shares to a member of the shareholder's own Qualifying Group within the two years does not. Becoming an Exempt Person or a Qualifying Free Zone Person after the restructuring does not trigger it either.",
+      },
+      {
+        type: "text",
+        heading: "Tax Losses After a Merger or Transfer",
+        body: "The transferor's unused tax losses from before the restructuring can be carried forward by the transferee, but only if the transferee continues the same or a similar business (Article 5 of the Decision). Signs that this test is met include using some or all of the same assets, no major change to the core identity or operations of the business, and changes that come only from developing existing products, services or methods.\n\nWhere only part of a business moves, only the losses reasonably linked to that part can be carried over (Article 27(5)). Unused net interest expenditure under the interest limitation rule does not move to the transferee.",
+      },
+      {
+        type: "text",
+        heading: "Business Restructuring Relief vs Qualifying Group Relief",
+        body: "Article 26 gives a separate relief for transfers within a Qualifying Group. It applies to transfers of assets or liabilities between resident juridical persons (or non-residents with a UAE Permanent Establishment) where one owns at least 75% of the other, directly or indirectly, or a third person owns at least 75% of both. The same conditions on Exempt Persons, Qualifying Free Zone Persons, year ends and accounting standards apply, and there is a two-year clawback if the asset leaves the group or the companies stop being in the same group.\n\nThe main differences are these. Business Restructuring Relief needs a whole business or an independent part, but it has no existing ownership test, so it can apply between unrelated parties. Payment must be mainly in shares. Qualifying Group Relief can cover single assets, but needs 75% common ownership and juridical persons. The FTA's guide also notes that a Business Restructuring Relief election covers only the restructuring it is made for, while a Qualifying Group Relief election covers later transfers too.",
+      },
+      {
+        type: "text",
+        heading: "VAT on the Transfer of a Business",
+        body: "Business Restructuring Relief is a Corporate Tax rule only. VAT has its own rule. Under Article 7 of the VAT Law, the transfer of a whole business, or an independent part of it, to a Taxable Person for VAT so that it can continue the business is not treated as a supply, so no VAT is charged on it. This is often called a transfer of a going concern.\n\nCheck the VAT position separately. The buyer must be a Taxable Person for VAT and must continue the business, and these tests are not the same as the Corporate Tax conditions.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "Sole establishment to LLC", body: "Omar runs a trading business as a sole establishment and is a Taxable Person. The business assets less liabilities have a net book value of AED 800,000, but the business is worth AED 2 million. He moves it into a new LLC owned 100% by him in exchange for its shares, and elects for the relief. The transfer is at AED 800,000, so no gain of AED 1.2 million is taxed at that time." },
+          { title: "Clawback within two years", body: "Eighteen months later, Omar sells 30% of the LLC shares to an outside investor. This is within two years and outside his Qualifying Group, so the clawback applies. The transfer is treated as made at its market value on the original transfer date. Because Omar is a natural person, the LLC includes the gain of AED 1.2 million in its taxable income for the period of the sale." },
+          { title: "Too much cash", body: "Company A transfers a division with a net book value of AED 800,000 to Company B. Company B issues shares with a nominal value of AED 300,000 and also pays cash. The cash limit is the lower of AED 800,000 and 10% of AED 300,000, which is AED 30,000. If Company B pays AED 50,000 in cash, the transfer does not qualify for the relief." },
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "How to Apply Business Restructuring Relief, Step by Step",
+        items: [
+          { title: "Define what is moving", body: "Confirm it is a whole business or an independent part that can operate on its own, not a few separate assets." },
+          { title: "Check both parties", body: "Confirm residence or a UAE Permanent Establishment, that neither party is an Exempt Person or Qualifying Free Zone Person, and that year ends and accounting standards match." },
+          { title: "Structure the payment", body: "Issue shares to the right person and keep any cash within the 10% limit." },
+          { title: "Record the commercial reasons", body: "Prepare board papers or a memo explaining why the restructuring is being done." },
+          { title: "Complete the legal steps", body: "Follow the Commercial Companies Law, free zone or licensing rules for the merger, transfer or conversion." },
+          { title: "Make the election and keep records", body: "The transferor elects for the relief in the form and manner the FTA sets. Both parties keep the transfer agreement and the records of the adjustments (Article 9 of the Decision)." },
+          { title: "Diarise the two-year window", body: "Note the transfer date and check any share sale or further transfer against the clawback rules before it happens." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes to Avoid",
+        items: [
+          "Assuming the relief applies automatically without an election",
+          "Moving a few assets and calling it an independent part of a business",
+          "Paying more cash than the 10% limit allows",
+          "Restructuring into or out of a Qualifying Free Zone Person",
+          "Different financial year ends or accounting standards in the two entities",
+          "Selling relief shares to an outside investor within two years without planning for the clawback",
+          "Assuming the transferee can use the transferor's unused net interest expenditure",
+          "Forgetting to check VAT separately",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "What is Business Restructuring Relief in UAE Corporate Tax?", body: "It is a relief in Article 27 of the Corporate Tax Law. It lets a qualifying business or independent part of a business move to another Taxable Person for shares at net book value, so no gain or loss is taxed on the transfer." },
+          { title: "Is Business Restructuring Relief automatic?", body: "No. The transferor must elect for it, and the election covers only that restructuring." },
+          { title: "Is there Corporate Tax when converting a sole establishment to an LLC?", body: "Not on the transfer itself, if the owner is a Taxable Person, receives shares in the company, elects for the relief and all the conditions are met. The FTA's guide gives this as an example." },
+          { title: "Can a merger in the UAE be tax-free?", body: "A merger where the whole business moves and the transferor ceases to exist can qualify under Article 27(1), if all the conditions are met and the transferor elects." },
+          { title: "How long must I keep the shares after a restructuring?", body: "Selling relief shares outside the Qualifying Group within two years of the transfer triggers the clawback. After two years, that clawback no longer applies." },
+          { title: "Can I receive cash as well as shares?", body: "Yes, but only up to the lower of the net book value transferred or 10% of the nominal value of the shares issued." },
+          { title: "Do tax losses move to the new company?", body: "Yes, if the transferee continues the same or a similar business. For a partial transfer, only losses linked to the part transferred move. Unused net interest expenditure does not." },
+          { title: "What is the difference between Business Restructuring Relief and Qualifying Group Relief?", body: "Business Restructuring Relief covers whole businesses or independent parts paid for mainly in shares, with no ownership test. Qualifying Group Relief covers assets and liabilities moved between companies with 75% common ownership." },
+          { title: "Is VAT charged when a business is transferred?", body: "Not if the whole business or an independent part is transferred to a Taxable Person for VAT to continue the business, under Article 7 of the VAT Law. Check the VAT conditions separately." },
+        ],
+      },
+      {
+        type: "links",
+        heading: "Official Sources and Related Guides",
+        items: [
+          { title: "Corporate Tax Law: Federal Decree-Law No. 47 of 2022 and its amendments", body: "Ministry of Finance. Articles 26 and 27.", href: "https://mof.gov.ae/wp-content/uploads/2025/04/Federal-Decree-Law-No.-47-of-2022-and-its-amendments.pdf" },
+          { title: "Ministerial Decision No. 133 of 2023 on Business Restructuring Relief", body: "Ministry of Finance. Payment, election, losses and clawback.", href: "https://mof.gov.ae/wp-content/uploads/2023/05/Ministerial-Decision-No.-133-of-2023-on-Business-Restructuring-Relief-for-Corporate-Tax-Purposes.pdf?fm=pdf" },
+          { title: "FTA Corporate Tax Guide on Business Restructuring Relief (CTGBRR1)", body: "Federal Tax Authority, April 2024.", href: "https://tax.gov.ae/Datafolder/Files/Guides/CT/Business%20Restructuring%20Relief%20-%2017%2004%202024.pdf" },
+          { title: "VAT Law: Federal Decree-Law No. 8 of 2017 and its amendments", body: "Ministry of Finance. Article 7.", href: "https://mof.gov.ae/wp-content/uploads/2025/12/Federal-Decree-Law-No.-8-of-2017-and-amendments-en-3.12.25.pdf" },
+          { title: "Sole Proprietorship Tax in the UAE", body: "Our guide to Corporate Tax and VAT for individual businesses.", href: "/blog/sole-proprietorship-tax-uae-corporate-tax-vat" },
+          { title: "UAE Corporate Tax Losses", body: "Our guide to carrying forward and transferring losses.", href: "/blog/uae-corporate-tax-losses-carry-forward-transfer" },
+          { title: "Tax Groups in the UAE", body: "Our guide to VAT groups and Corporate Tax Groups.", href: "/blog/tax-groups-uae-vat-corporate-tax" },
+          { title: "Corporate Tax for Holding Companies", body: "Our guide to holding structures in the UAE.", href: "/blog/uae-corporate-tax-holding-companies" },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the Corporate Tax Law (Federal Decree-Law No. 47 of 2022, as amended), Ministerial Decision No. 133 of 2023, Cabinet Decision No. 49 of 2023, the FTA's Corporate Tax Guide on Business Restructuring Relief (CTGBRR1) and the VAT Law, as we understood them on 28 December 2026. English texts of UAE legislation are unofficial translations, and the Arabic text prevails. Restructurings depend on the exact facts and the legal steps taken, so get advice before you sign anything.",
+      },
+      {
+        type: "cta",
+        heading: "Planning a Merger or Restructuring?",
+        body: "Marifah Tax Advisory's experienced tax professionals can check whether your restructuring qualifies for Business Restructuring Relief or Qualifying Group Relief, review the share and cash terms, prepare the commercial reasons file, check the VAT position, and handle Corporate Tax registration and returns for the new structure. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW VAT ON EXPORT OF GOODS (2026-12-27) ──
   {
     title: "VAT on Export of Goods in the UAE: 0% Rules, 90 Days and Documents",
