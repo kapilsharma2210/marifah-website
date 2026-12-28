@@ -99,7 +99,7 @@ export const blogs = [
       {
         type: "text",
         heading: "VAT on the Transfer of a Business",
-        body: "Business Restructuring Relief is a Corporate Tax rule only. VAT has its own rule. Under Article 7 of the VAT Law, the transfer of a whole business, or an independent part of it, to a Taxable Person for VAT so that it can continue the business is not treated as a supply, so no VAT is charged on it. This is often called a transfer of a going concern.\n\nCheck the VAT position separately. The buyer must be a Taxable Person for VAT and must continue the business, and these tests are not the same as the Corporate Tax conditions.",
+        body: "Business Restructuring Relief is a Corporate Tax rule only. VAT has its own rule. Under Clause 2 of Article 7 of the VAT Law, the transfer of a whole business, or an independent part of it, to a Taxable Person for VAT so that it can continue the business is not treated as a supply, so no VAT is charged on it. This is often called a transfer of a going concern.\n\nCheck the VAT position separately. The buyer must be a Taxable Person for VAT and must continue the business, and these tests are not the same as the Corporate Tax conditions.\n\nIf the business includes Capital Assets under the VAT Capital Assets Scheme (business assets costing AED 5 million or more, excluding VAT, with a long useful life, as set out in Article 57 of the VAT Executive Regulation), Article 58(13) of the Executive Regulation applies. The current adjustment year ends on the day of the transfer, and the next adjustment year starts with the new owner of the assets.",
       },
       {
         type: "numbered",
@@ -149,7 +149,7 @@ export const blogs = [
           { title: "Can I receive cash as well as shares?", body: "Yes, but only up to the lower of the net book value transferred or 10% of the nominal value of the shares issued." },
           { title: "Do tax losses move to the new company?", body: "Yes, if the transferee continues the same or a similar business. For a partial transfer, only losses linked to the part transferred move. Unused net interest expenditure does not." },
           { title: "What is the difference between Business Restructuring Relief and Qualifying Group Relief?", body: "Business Restructuring Relief covers whole businesses or independent parts paid for mainly in shares, with no ownership test. Qualifying Group Relief covers assets and liabilities moved between companies with 75% common ownership." },
-          { title: "Is VAT charged when a business is transferred?", body: "Not if the whole business or an independent part is transferred to a Taxable Person for VAT to continue the business, under Article 7 of the VAT Law. Check the VAT conditions separately." },
+          { title: "Is VAT charged when a business is transferred?", body: "Not if the whole business or an independent part is transferred to a Taxable Person for VAT to continue the business, under Clause 2 of Article 7 of the VAT Law. Check the VAT conditions separately." },
         ],
       },
       {
@@ -160,6 +160,7 @@ export const blogs = [
           { title: "Ministerial Decision No. 133 of 2023 on Business Restructuring Relief", body: "Ministry of Finance. Payment, election, losses and clawback.", href: "https://mof.gov.ae/wp-content/uploads/2023/05/Ministerial-Decision-No.-133-of-2023-on-Business-Restructuring-Relief-for-Corporate-Tax-Purposes.pdf?fm=pdf" },
           { title: "FTA Corporate Tax Guide on Business Restructuring Relief (CTGBRR1)", body: "Federal Tax Authority, April 2024.", href: "https://tax.gov.ae/Datafolder/Files/Guides/CT/Business%20Restructuring%20Relief%20-%2017%2004%202024.pdf" },
           { title: "VAT Law: Federal Decree-Law No. 8 of 2017 and its amendments", body: "Ministry of Finance. Article 7.", href: "https://mof.gov.ae/wp-content/uploads/2025/12/Federal-Decree-Law-No.-8-of-2017-and-amendments-en-3.12.25.pdf" },
+          { title: "VAT Executive Regulation: Cabinet Decision No. 52 of 2017 and its amendments", body: "Ministry of Finance. Articles 57 and 58 (Capital Assets Scheme).", href: "https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-52-of-2017-of-the-Executive-Regulation-of-Federal-Decree-Law-No-8-of-2017-and-its-amendments_En.pdf" },
           { title: "Sole Proprietorship Tax in the UAE", body: "Our guide to Corporate Tax and VAT for individual businesses.", href: "/blog/sole-proprietorship-tax-uae-corporate-tax-vat" },
           { title: "UAE Corporate Tax Losses", body: "Our guide to carrying forward and transferring losses.", href: "/blog/uae-corporate-tax-losses-carry-forward-transfer" },
           { title: "Tax Groups in the UAE", body: "Our guide to VAT groups and Corporate Tax Groups.", href: "/blog/tax-groups-uae-vat-corporate-tax" },
@@ -169,7 +170,7 @@ export const blogs = [
       {
         type: "alert",
         heading: "Check the Position Before You Act",
-        body: "This guide reflects the Corporate Tax Law (Federal Decree-Law No. 47 of 2022, as amended), Ministerial Decision No. 133 of 2023, Cabinet Decision No. 49 of 2023, the FTA's Corporate Tax Guide on Business Restructuring Relief (CTGBRR1) and the VAT Law, as we understood them on 28 December 2026. English texts of UAE legislation are unofficial translations, and the Arabic text prevails. Restructurings depend on the exact facts and the legal steps taken, so get advice before you sign anything.",
+        body: "This guide reflects the Corporate Tax Law (Federal Decree-Law No. 47 of 2022, as amended), Ministerial Decision No. 133 of 2023, Cabinet Decision No. 49 of 2023, the FTA's Corporate Tax Guide on Business Restructuring Relief (CTGBRR1), the VAT Law and the VAT Executive Regulation (as amended up to Cabinet Decision No. 149 of 2026), as we understood them on 28 December 2026. English texts of UAE legislation are unofficial translations, and the Arabic text prevails. Restructurings depend on the exact facts and the legal steps taken, so get advice before you sign anything.",
       },
       {
         type: "cta",
