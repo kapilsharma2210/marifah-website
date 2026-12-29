@@ -10,6 +10,156 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW FTA PRIVATE CLARIFICATION (2027-01-02) ──
+  {
+    title: "FTA Private Clarification: How to Ask the UAE Tax Authority a Question",
+    seoTitle: "FTA Private Clarification UAE: Fees, Steps and Time",
+    seoDescription: "An FTA private clarification costs AED 1,500 for one tax and usually takes up to 60 business days. Who can apply, what gets rejected, refunds and steps.",
+    slug: "fta-private-clarification-uae-how-to-apply",
+    excerpt: "Not sure how UAE tax law applies to your deal? You can ask the FTA for a private clarification. See who can apply, the AED 1,500 and AED 2,250 fees, the 60 business day timeline, what gets rejected and how to write a strong request.",
+    category: "Tax Procedures",
+    readTime: "9 min read",
+    updated: "2027-01-02",
+    cover: {
+      src: "/office-workspace.jpg",
+      alt: "Tax adviser preparing an FTA private clarification request for a UAE business",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "A private clarification is a written answer from the Federal Tax Authority (FTA) on how UAE tax law applies to your own facts. You ask for it when the law and the FTA's public guides do not give a clear answer.\n\nYou apply online through EmaraTax. The fee is AED 1,500 for a question on one tax, or AED 2,250 if it covers more than one. The FTA says it generally answers within 60 business days of receiving the request, or of receiving any extra information it asked for.\n\nThe current rules are in the FTA's Private Clarifications guide (TPGPC1), which was updated in December 2026. The answer is only for the person who asked and only for the facts described. If those facts are correct, the FTA considers itself bound by its answer.",
+      },
+      {
+        type: "checklist",
+        heading: "Private Clarifications at a Glance",
+        items: [
+          "What it is: a signed and stamped FTA document on a specific tax question",
+          "Guide: Tax Procedures Guide on Private Clarifications (TPGPC1), December 2026",
+          "Taxes covered: VAT, Excise Tax, Corporate Tax and Top-up Tax",
+          "Fee for one tax: AED 1,500",
+          "Fee for more than one tax: AED 2,250",
+          "Time for an answer: generally 60 business days, longer for complex matters",
+          "Time to finish a draft: 40 business days from starting it in EmaraTax",
+          "Time to answer FTA questions: 40 business days",
+          "Language: Arabic or English",
+          "Files: Excel, PDF, JPG, JPEG or PNG, up to 5 MB each",
+          "Who can submit: the taxpayer, a Tax Agent registered for that tax, or a Legal Representative",
+          "Appeal: not possible, because it is not an FTA decision",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/fta-private-clarification/fta-private-clarification-uae.png",
+        alt: "Infographic on FTA private clarifications: fees of AED 1,500 and AED 2,250, 60 business days for an answer, 40 business days to reply to the FTA, who can apply and what is rejected",
+        caption: "FTA private clarifications at a glance (based on the FTA guide of December 2026).",
+      },
+      {
+        type: "text",
+        heading: "Who Can Apply for an FTA Private Clarification?",
+        body: "Any person with a real question about their own tax position can apply. For VAT and Excise Tax, you can apply whether or not you are registered. For Corporate Tax, you normally need to be registered, unless your question is about registration or you are an Exempt Person.\n\nIn a VAT group, only the representative member can apply. In a Corporate Tax Group, only the parent company can apply. For Top-up Tax, special rules apply to large multinational groups.\n\nA request can be submitted by a Tax Agent who is registered for that tax, or by a Legal Representative. The FTA's guide says it does not accept requests submitted by tax consultants who are neither. A consultant can still help you prepare the facts and the analysis, and you submit the request from your own EmaraTax account.",
+      },
+      {
+        type: "text",
+        heading: "Public and Private Clarifications: What Is the Difference?",
+        body: "A public clarification is published by the FTA for everyone. VATP024 on bad debts and CTP010 on directors are examples.\n\nA private clarification is only for you. It answers your question on your facts, and other people should not rely on it. The FTA also publishes summaries of some private clarifications, which can help you see its general view. But a summary of another person's case is not an answer to your own.",
+      },
+      {
+        type: "text",
+        heading: "What the FTA Will Reject",
+        body: "Some requests are always rejected. These include requests from a person who is not allowed to apply, and requests on matters outside the service. Examples are penalty waivers or instalments, reconsideration requests, a review of a tax assessment, tax residency certificates, commercial activity certificates, advance pricing agreements and technical problems with EmaraTax.\n\nOther requests may be rejected. This can happen if the request is incomplete, if the answer is already in the law or a public guide, or if you only want the FTA to confirm something simple. It can also happen if the matter is under a tax audit or assessment, if the question is hypothetical, if you ask for tax advice, or if you want the FTA to confirm a market value. Requests that look like tax avoidance may also be rejected.\n\nIf a request is rejected, you lose the fee unless one of the refund cases applies.",
+      },
+      {
+        type: "text",
+        heading: "Fees and Refunds",
+        body: "The fee is AED 1,500 for one tax and AED 2,250 for more than one. You pay by bank card when you submit.\n\nThe fee is normally not refundable. The guide lists some exceptions, and these refunds are automatic. They include withdrawing the request within two business days of submitting it, being under a tax audit when you applied, and sending a duplicate of a request the FTA is already handling.\n\nIf a request covers more than one tax and one of these cases applies, the refund depends on how many clarifications the FTA issued. It is AED 2,250 if none was issued and AED 750 if one was issued.",
+      },
+      {
+        type: "numbered",
+        heading: "How to Apply for a Private Clarification: Step by Step",
+        items: [
+          { title: "Read the law and guides first", body: "Check the law, the executive regulation, FTA guides and public clarifications. Note the articles you looked at." },
+          { title: "Write the facts", body: "Describe the transaction, the parties, the contracts and the dates. Say if it is past, current or planned." },
+          { title: "Ask a clear, numbered question", body: "Ask about the exact point that is unclear. Avoid wide questions such as asking whether your company is compliant." },
+          { title: "Give your own analysis", body: "Set out the treatment you think is right and why. Then explain the other possible treatment and why it is less suitable." },
+          { title: "Prepare the cover letter and evidence", body: "Attach contracts, invoices, letters and any tax advice you received. If the form and the letter are different, the FTA answers the questions in the form." },
+          { title: "Submit and pay in EmaraTax", body: "Finish the draft within 40 business days of starting it, or it closes. A request received after 3pm counts as received on the next business day." },
+          { title: "Answer FTA questions quickly", body: "If the FTA asks for more information, you have 40 business days. The 60 business days start when it receives your reply." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "How Far You Can Rely on the Answer",
+        body: "The FTA says it is bound by the clarification if the real facts are materially the same as the facts in your request. The FTA does not check the facts for you, so they must be complete and correct.\n\nThe clarification has no effect from the start if the facts were different, if something important was hidden or misstated, or if a condition in it was not met. It also stops applying if the law changes, or if the FTA later publishes a guide or public clarification with a different view. The FTA does not have to tell you when this happens, so review old clarifications from time to time.\n\nIf you do not agree with the answer, you cannot ask for a reconsideration. A clarification is not an FTA decision. You can send a new request if the facts have changed in a material way or there is new information.",
+      },
+      {
+        type: "text",
+        heading: "Does a Request Stop Your Tax Deadlines?",
+        body: "The guide does not say that any filing or payment deadline stops while you wait. So file and pay on time.\n\nPlan ahead. Sixty business days is about 12 working weeks, and it starts again when you send extra information. If your return is due soon, take a position you can support, keep your analysis on file, and correct the return later if the FTA's answer is different.",
+      },
+      {
+        type: "numbered",
+        heading: "Examples of Good and Weak Questions",
+        items: [
+          { title: "Good question", body: "A company sells a service to a foreign customer that also has a UAE branch. It describes the contract, names the articles on zero-rating, explains why it thinks 0% applies, and asks whether the branch changes the result." },
+          { title: "Weak question", body: "A company asks whether its business is subject to VAT. This is too wide, gives no facts and is already answered in the law and guides." },
+          { title: "Wrong service", body: "A company asks the FTA to cancel a late registration penalty. This is not a clarification. It needs a reconsideration request or a penalty waiver process." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes to Avoid",
+        items: [
+          "Asking a question that a public guide already answers",
+          "Sending a request without a cover letter or technical analysis",
+          "Leaving out facts that do not help your case",
+          "Asking about a hypothetical transaction",
+          "Using the service to challenge a penalty or an assessment",
+          "Missing the 40 business days to answer the FTA",
+          "Using another company's clarification as your own",
+          "Relying on an old clarification after the law has changed",
+          "Delaying a tax return while waiting for the answer",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "What is a private clarification from the FTA?", body: "It is a signed and stamped document in which the FTA explains how the tax law applies to the facts you described. It is only for the person who asked." },
+          { title: "How much does an FTA private clarification cost?", body: "AED 1,500 for one tax and AED 2,250 for more than one tax." },
+          { title: "How long does an FTA clarification take?", body: "Generally up to 60 business days from a complete request or from your reply to the FTA's questions. The FTA can extend this for complex matters. An FTA web page still mentions 50 business days, but the December 2026 guide says 60." },
+          { title: "Can a tax consultant apply for me?", body: "Only a Tax Agent registered for that tax or your Legal Representative can submit for you. Other consultants can help you prepare the request, and you submit it yourself." },
+          { title: "Do I need to be registered for VAT to ask a VAT question?", body: "No. For VAT and Excise Tax, you can apply whether or not you are registered." },
+          { title: "Is a private clarification binding on the FTA?", body: "The FTA considers itself bound if the real facts are materially the same as in your request and the law has not changed." },
+          { title: "Can I appeal a private clarification?", body: "No. It is not an FTA decision, so you cannot ask for a reconsideration or go to the disputes committee about it." },
+          { title: "Can I get a refund if my request is rejected?", body: "Usually not. The guide lists limited refund cases, such as withdrawing within two business days." },
+          { title: "Can I ask about Top-up Tax?", body: "Yes. The December 2026 guide removed the limit to registration questions only. Special rules decide which group member can apply." },
+        ],
+      },
+      {
+        type: "links",
+        heading: "Official Sources and Related Guides",
+        items: [
+          { title: "FTA Guide: Private Clarifications (TPGPC1), December 2026", body: "Federal Tax Authority.", href: "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/Private%20Clarifications%20-%20EN%20-%2009%2012%202026.pdf" },
+          { title: "FTA service: Tax Clarifications Request", body: "Federal Tax Authority. Service page and documents.", href: "https://tax.gov.ae/en/services/tax.clarifications.request.aspx" },
+          { title: "FTA Reconsideration Request", body: "Our guide to challenging a penalty or tax decision.", href: "/blog/fta-reconsideration-request-uae" },
+          { title: "UAE Tax Procedures Law Amendments 2026", body: "Our guide to what changed on 10 November 2026.", href: "/blog/uae-tax-procedures-law-amendments-november-2026" },
+          { title: "VAT on Export of Services in the UAE", body: "Our guide to when 0% applies.", href: "/blog/vat-on-export-of-services-uae" },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the FTA's Tax Procedures Guide on Private Clarifications (TPGPC1), December 2026 edition, as we understood it on 29 December 2026. The FTA can change its fees, time limits and process, so check the guide and the EmaraTax service page before you apply. The guide itself is not legally binding.",
+      },
+      {
+        type: "cta",
+        heading: "Have a Tax Question the Guides Do Not Answer?",
+        body: "Marifah Tax Advisory's experienced tax professionals can check whether the law and FTA guides already answer your question. If not, we help you write the facts, the technical analysis and the cover letter, ready for you to submit through your EmaraTax account. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW HOW TO CHANGE YOUR FINANCIAL YEAR FOR UAE CORPORATE TAX (2027-01-01) ──
   {
     title: "How to Change Your Financial Year for UAE Corporate Tax",
