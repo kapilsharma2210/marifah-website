@@ -10,6 +10,158 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW VAT PROFIT MARGIN SCHEME IN THE UAE (2026-12-30) ──
+  {
+    title: "VAT Profit Margin Scheme in the UAE: Used Cars and Second-Hand Goods",
+    seoTitle: "VAT Profit Margin Scheme UAE: Used Cars and Goods",
+    seoDescription: "Under the UAE profit margin scheme you pay VAT only on your margin, at 5/105, not on the full price. Eligible goods, evidence, invoices, returns, examples.",
+    slug: "vat-profit-margin-scheme-uae-used-cars-second-hand-goods",
+    excerpt: "Do you sell used cars, second-hand goods, antiques or collectibles in the UAE? The VAT profit margin scheme lets you pay VAT on your profit instead of the full selling price. See which goods qualify, the proof you need and how to report it.",
+    category: "VAT",
+    readTime: "10 min read",
+    updated: "2026-12-30",
+    cover: {
+      src: "/client-meeting.jpg",
+      alt: "Dealer and customer discussing VAT on a used car under the UAE profit margin scheme",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "The profit margin scheme lets a VAT-registered business in the UAE pay VAT on the profit it makes on certain used goods, instead of on the full selling price. It is set out in Article 43 of the VAT Law and Article 29 of the VAT Executive Regulation.\n\nIt mainly helps used car dealers and sellers of second-hand phones, watches, furniture, antiques and collectors' items. When you buy from a private person, there is no VAT for you to claim back. Charging 5% on the full resale price would tax the same goods twice. The scheme fixes this.\n\nThe VAT is the profit margin multiplied by 5/105. The scheme is optional, and you choose it sale by sale. But you must be able to prove that the goods were subject to VAT before, and you must not show a VAT amount on your invoice.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Law: VAT Law (Federal Decree-Law No. 8 of 2017, as amended), Article 43",
+          "Detailed rules: VAT Executive Regulation (Cabinet Decision No. 52 of 2017, as amended), Article 29",
+          "FTA guidance: VAT Guide on the Profit Margin Scheme (VATGPM1), January 2026",
+          "Eligible goods: second-hand goods, antiques over 50 years old, and collectors' items (Article 29(2))",
+          "Goods must have been taxed before: keep evidence of this",
+          "Bought from: a person not registered for VAT, or a taxable person who used the scheme (Article 29(1)(a))",
+          "Also covered: goods on which your input VAT was blocked under Article 53, such as cars available for private use (Article 29(1)(b))",
+          "VAT due: profit margin x 5/105",
+          "Purchase price since 1 October 2026: includes costs of buying the goods only if the VAT on those costs is not recoverable (Article 29(5))",
+          "Loss on a sale: no VAT, and no offset against other sales",
+          "Invoice: must say VAT was charged on the profit margin, and must not show the VAT amount (Article 29(7))",
+          "FTA approval: not needed in advance, but you declare the scheme in your VAT return",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/vat-profit-margin-scheme/vat-profit-margin-scheme-uae.png",
+        alt: "Infographic on the UAE VAT profit margin scheme: eligible goods, who you must buy from, the 5/105 formula, invoice wording, and how to report a sale in the VAT return",
+        caption: "The UAE VAT profit margin scheme at a glance (rules as of 29 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "Which Goods Qualify for the Profit Margin Scheme?",
+        body: "Article 29(2) lists three groups. Second-hand goods are movable items that can be used again as they are, or after repair. Used cars, phones, laptops, watches and furniture are typical examples. Antiques are goods more than 50 years old. Collectors' items are stamps, coins, currency and other pieces of scientific, historical or archaeological interest.\n\nThe goods must also have been subject to VAT before. The FTA's guide says goods acquired before VAT started on 1 January 2018, or goods that were never subject to VAT, do not qualify. Its example is a car that a private person bought in 2017. A dealer who buys that car and resells it cannot use the scheme.\n\nRepairs are allowed, but the FTA says a repair must not change the basic nature of the goods. Scrap that can no longer be used is not second-hand goods.",
+      },
+      {
+        type: "text",
+        heading: "Who You Must Buy the Goods From",
+        body: "It matters who sold you the goods. The scheme works when you bought them from a person who is not registered for VAT, such as a private car owner, or from a VAT-registered business that itself sold them to you under the profit margin scheme.\n\nIf you bought the goods from a VAT-registered business that charged you normal VAT, you would normally recover that VAT and charge 5% on the full price when you sell.\n\nThe same is generally true for goods you import yourself. The FTA's guide says the scheme does not apply to them, because import VAT can normally be recovered. The exception is where the import VAT was blocked under Article 53.",
+      },
+      {
+        type: "text",
+        heading: "Selling a Company Car on Which You Could Not Claim VAT",
+        body: "The scheme is not only for dealers. Under Article 29(1)(b), it can also be used for goods on which input VAT was not recovered because Article 53 of the Executive Regulation blocks it.\n\nThe common case is a company car that staff or owners can use privately. The company could not claim the VAT when it bought the car. When it sells the car, it can use the scheme and pay VAT only on any margin. Most company cars are sold for less than they cost, so there is often no margin and no VAT to pay. You still need to meet the invoice and record rules.",
+      },
+      {
+        type: "text",
+        heading: "How to Calculate VAT Under the Profit Margin Scheme",
+        body: "The profit margin is the selling price less the purchase price, and it is treated as already including VAT. So the VAT is the margin x 5/105, which is the same as dividing the margin by 21.\n\nThe purchase price can include some costs of buying the goods. This rule was tightened by Cabinet Decision No. 149 of 2026 from 1 October 2026. Costs or fees to buy the goods can be added only if the VAT on them is not recoverable. If you can claim the VAT on a cost in the normal way, leave that cost out of the margin.\n\nThe Regulation talks about costs to purchase the goods. It does not mention repair costs. The FTA's guide was published in January 2026, before this change, so take advice before you add repair or refurbishment costs to the purchase price.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "A used car bought from a private owner", body: "You buy a car from a private owner for AED 40,000 and have the original tax invoice showing VAT was charged when it was new. You sell it for AED 50,500. The margin is AED 10,500, and the VAT is AED 10,500 x 5/105 = AED 500. Without the scheme, the VAT inside a price of AED 50,500 would be AED 2,404.76." },
+          { title: "A car sold at a loss", body: "You buy a second car for AED 30,000 and sell it for AED 28,000. There is no margin, so no VAT is due on this sale. You cannot use the AED 2,000 loss to reduce the AED 10,500 margin on the first car." },
+          { title: "A company car with blocked VAT", body: "A company bought a car for AED 200,000 plus AED 10,000 VAT, which it could not recover because staff use the car privately. Its purchase price is AED 210,000. If it sells the car for AED 120,000, there is no margin and no VAT. If it sold it for AED 220,500, the margin would be AED 10,500 and the VAT AED 500." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "The Tax Invoice Under the Scheme",
+        body: "Your invoice must clearly say that VAT was charged with reference to the profit margin. It must include the other details of a tax invoice, but not the amount of VAT.\n\nThis is the rule that is easiest to break. If you issue an invoice or any other document that shows a VAT amount for the sale, you cannot use the scheme for that sale (Article 29(3)), and VAT is due on the full price. Check that your invoicing software does not add a VAT line by default.",
+      },
+      {
+        type: "text",
+        heading: "How to Report the Scheme in Your VAT Return",
+        body: "The FTA's guide explains the steps. In the return, answer Yes to the question on whether you used the profit margin scheme in that period.\n\nReport the sale in Box 1, for the right Emirate. The Amount column shows the selling price less the VAT on the margin. The VAT Amount column shows the VAT on the margin. For the first car above, that is AED 50,000 and AED 500.\n\nReport the purchase in Box 9 in the period you acquired the goods. Put the purchase price in the Amount column and no VAT. For the first car, that is AED 40,000.",
+      },
+      {
+        type: "numbered",
+        heading: "How to Use the Profit Margin Scheme: Step by Step",
+        items: [
+          { title: "Check the goods and the seller", body: "Confirm that the item is in one of the three groups. Then check the seller: either a person who is not registered for VAT, or a dealer who sold it to you under the scheme." },
+          { title: "Get proof of earlier VAT", body: "Ask the seller for the original tax invoice or other evidence that VAT was charged before. Without it, the scheme does not apply." },
+          { title: "Issue a purchase invoice", body: "When you buy from a person who is not registered, you prepare the purchase invoice. It needs your name, address and TRN, the seller's name and address, the date, the goods, the price and the seller's signature (Article 29(6))." },
+          { title: "Record it in a stock book", body: "Keep a record of each item bought and sold under the scheme." },
+          { title: "Work out the margin per item", body: "Calculate the margin and the VAT separately for every item." },
+          { title: "Issue the right sales invoice", body: "State that VAT was charged on the profit margin and do not show the VAT amount." },
+          { title: "Complete the VAT return", body: "Tick the scheme box and report the sale in Box 1 and the purchase in Box 9." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes to Avoid",
+        items: [
+          "Showing a VAT amount on the sales invoice",
+          "Buying from a private person without any proof that VAT was charged before",
+          "Using the scheme for goods acquired before 1 January 2018",
+          "Using the scheme for goods bought with normal, recoverable VAT",
+          "Setting losses on some items against profits on others",
+          "Adding costs to the purchase price when you also claim the VAT on them",
+          "Having no seller signature on the purchase invoice you prepare",
+          "Forgetting to tick the scheme question in the VAT return",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "What is the VAT profit margin scheme in the UAE?", body: "It is an optional way to calculate VAT on second-hand goods, antiques and collectors' items. You pay VAT on your profit margin instead of on the full selling price." },
+          { title: "Is there VAT on used cars in the UAE?", body: "Yes, when a VAT-registered dealer sells the car. The dealer charges 5% on the full price, or pays VAT on the margin only if the car qualifies for the profit margin scheme." },
+          { title: "Do I pay VAT if I buy a used car from a private owner?", body: "A private person who sells their own car, and is not doing so as a business, does not charge VAT." },
+          { title: "How do I calculate VAT on the profit margin?", body: "Take the selling price less the purchase price and multiply by 5/105. A margin of AED 21,000 gives VAT of AED 1,000." },
+          { title: "Can I use the scheme if the car was bought before 2018?", body: "No. The FTA says goods acquired before VAT began on 1 January 2018 were not subject to VAT, so they do not qualify." },
+          { title: "Do I need FTA approval to use the profit margin scheme?", body: "No prior approval is needed. You tell the FTA by answering the scheme question in your VAT return for the period." },
+          { title: "Can the buyer claim input VAT on goods sold under the scheme?", body: "The invoice does not show a VAT amount, so there is no VAT amount on it for the buyer to recover." },
+          { title: "What if I sell at a loss?", body: "No VAT is due on that item, but the loss cannot be set against the profit on another item." },
+          { title: "Does the scheme apply to second-hand phones and laptops?", body: "Yes, if they were subject to VAT before, you have the proof, and you bought them from a person who is not registered or who used the scheme." },
+          { title: "Can I add repair costs to the purchase price?", body: "Be careful. Since 1 October 2026, only costs to buy the goods can be added, and only if the VAT on them is not recoverable. The Regulation does not mention repairs, so take advice first." },
+        ],
+      },
+      {
+        type: "links",
+        heading: "Official Sources and Related Guides",
+        items: [
+          { title: "VAT Law: Federal Decree-Law No. 8 of 2017 and its amendments", body: "Ministry of Finance. Article 43.", href: "https://mof.gov.ae/wp-content/uploads/2025/12/Federal-Decree-Law-No.-8-of-2017-and-amendments-en-3.12.25.pdf" },
+          { title: "VAT Executive Regulation: Cabinet Decision No. 52 of 2017 and its amendments", body: "Ministry of Finance. Articles 29 and 53.", href: "https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-52-of-2017-of-the-Executive-Regulation-of-Federal-Decree-Law-No-8-of-2017-and-its-amendments_En.pdf" },
+          { title: "Cabinet Decision No. 149 of 2026", body: "Ministry of Finance. New wording of Article 29(5), effective 1 October 2026.", href: "https://mof.gov.ae/wp-content/uploads/2026/09/Cabinet-Decision-No.-149-of-2026-Amending-Certain-Provisions-of-The-Executive-Regulation-of-VAT-EN.pdf" },
+          { title: "FTA VAT Guide on the Profit Margin Scheme (VATGPM1)", body: "Federal Tax Authority, January 2026.", href: "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/Profit%20Margin-Scheme-EN-02-01-2026-re.pdf" },
+          { title: "Tax Invoice Requirements in the UAE", body: "Our guide to full and simplified tax invoices.", href: "/blog/uae-tax-invoice-requirements-full-simplified" },
+          { title: "VAT on Gold in the UAE", body: "Our guide to jewellery, bullion and the reverse charge.", href: "/blog/vat-on-gold-precious-metals-uae-reverse-charge" },
+          { title: "UAE Record Keeping Rules", body: "How long to keep VAT and Corporate Tax records.", href: "/blog/uae-record-keeping-rules-vat-corporate-tax" },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the VAT Law (Federal Decree-Law No. 8 of 2017, as amended), the VAT Executive Regulation as amended up to Cabinet Decision No. 149 of 2026, and the FTA's VAT Guide on the Profit Margin Scheme (VATGPM1), as we understood them on 29 December 2026. The FTA's guide was issued before the October 2026 change to Article 29(5). English texts of UAE legislation are unofficial translations, and the Arabic text prevails. Check your own facts before you apply the scheme.",
+      },
+      {
+        type: "cta",
+        heading: "Selling Used Goods? Get the Margin Right",
+        body: "Marifah Tax Advisory's experienced tax professionals can check whether your goods qualify for the profit margin scheme, set up your stock book and invoice wording, calculate the VAT and prepare your VAT returns. We also handle VAT registration, bookkeeping and VAT health checks. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW VAT BAD DEBT RELIEF (2026-12-29) ──
   {
     title: "VAT Bad Debt Relief in the UAE: Get Back VAT on Unpaid Invoices",
