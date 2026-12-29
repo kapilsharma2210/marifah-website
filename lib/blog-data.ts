@@ -10,6 +10,157 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW HOW TO CHANGE YOUR FINANCIAL YEAR FOR UAE CORPORATE TAX (2027-01-01) ──
+  {
+    title: "How to Change Your Financial Year for UAE Corporate Tax",
+    seoTitle: "Change Financial Year UAE: Corporate Tax Period Rules",
+    seoDescription: "You can apply to the FTA to change your Corporate Tax period within 6 months of the original year end. The 18-month limit, valid reasons, dates and examples.",
+    slug: "change-financial-year-uae-corporate-tax-period",
+    excerpt: "Want to move your company's year end from March to December, or match your parent company? The FTA can approve a change of tax period if you have a valid reason, apply in time and stay within the 18-month limit. Rules, dates and examples.",
+    category: "Corporate Tax",
+    readTime: "9 min read",
+    updated: "2027-01-01",
+    cover: {
+      src: "/office-desk.jpg",
+      alt: "Desk with a calendar and accounts for changing a company's financial year in the UAE",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "Yes, a company can change its financial year for UAE Corporate Tax, but it needs approval from the Federal Tax Authority (FTA). Article 58 of the Corporate Tax Law lets a Taxable Person apply to change the start and end of its tax period. The conditions are in FTA Decision No. 5 of 2023.\n\nYou need a valid reason. You must not have filed the return for the period you want to change. And you must apply before six months have passed from the end of the original tax period.\n\nThere are two ways to do it. You can extend the current tax period to a maximum of 18 months, or you can shorten the next tax period to between 6 and 12 months. You cannot shorten a past or current period.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Law: Corporate Tax Law (Federal Decree-Law No. 47 of 2022, as amended), Articles 57 and 58",
+          "Conditions: FTA Decision No. 5 of 2023, effective 1 June 2023",
+          "Tax period: normally your financial year, which is the calendar year or the 12 months you prepare accounts for (Article 57)",
+          "Who decides: the FTA, on your application",
+          "Accepted reasons: liquidation, matching a group or parent year end, a tax relief, or a valid commercial, economic or legal reason",
+          "Return: must not have been filed yet for the period being changed",
+          "Extend: current tax period, up to 18 months in total",
+          "Shorten: next tax period, to between 6 and 12 months",
+          "Not allowed: shortening a past or current tax period",
+          "Deadline to apply: before 6 months have passed from the end of the original tax period",
+          "Return and payment after the change: within 9 months of the end of the new tax period (Articles 48 and 53)",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/change-financial-year/change-financial-year-uae-corporate-tax.png",
+        alt: "Infographic on changing the financial year for UAE Corporate Tax: valid reasons, extending the current period up to 18 months, shortening the next period to 6 to 12 months, and the six-month application limit",
+        caption: "Changing your Corporate Tax period in the UAE at a glance (rules as of 29 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "What Is a Tax Period in UAE Corporate Tax?",
+        body: "Your tax period is the time covered by one Corporate Tax return. Under Article 57, it is your financial year, or part of it. The financial year is the calendar year from 1 January to 31 December, or the 12-month period for which you prepare your financial statements.\n\nSo a company with accounts to 31 March has a tax period from 1 April to 31 March. If it wants to move to 31 December, it is not enough to prepare the next accounts to a different date. It must apply to the FTA.",
+      },
+      {
+        type: "text",
+        heading: "Reasons the FTA Accepts",
+        body: "Decision No. 5 of 2023 says one of these reasons must apply.\n\nThe first is liquidation of the business. The second is matching another year end. This covers matching another Resident Person so that you can form or join a Tax Group, or matching a head office, subsidiary, parent or ultimate parent company, in the UAE or abroad, for financial reporting. It also covers a change needed to benefit from a tax relief under UAE law or the law of another country.\n\nThe third is a valid commercial, economic or legal reason. The Decision does not list examples, so explain your reason clearly and support it with documents.",
+      },
+      {
+        type: "text",
+        heading: "Option 1: Extend the Current Tax Period",
+        body: "You can make the current period longer, but the total cannot be more than 18 months. This is useful when the new year end falls up to six months after the old one.\n\nExtending the period also moves the filing date, because the return and the tax are due within nine months of the end of the tax period. But that only happens if the FTA approves the change. Until you have approval, work to the original deadline.",
+      },
+      {
+        type: "text",
+        heading: "Option 2: Shorten the Next Tax Period",
+        body: "You can make the next period shorter, as long as it is at least 6 months and not more than 12 months. This is useful when the new year end is more than six months after the old one.\n\nThe Decision says a request to shorten cannot relate to a past or current tax period. In practice, this means you should plan ahead and apply before the shorter period begins.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "From December to March by extending", body: "A company has a 31 December year end and wants 31 March to match its parent in India. It asks to extend the period that began on 1 January 2026 to 31 March 2027. That is 15 months, which is within the 18-month limit. The original period ended on 31 December 2026, so it must apply before six months have passed from that date, and before it files the 2026 return. If approved, the return and payment are due by 31 December 2027." },
+          { title: "From March to December by shortening", body: "A company has a 31 March year end and wants 31 December. It keeps its year to 31 March 2027 and asks to shorten the next period to 1 April 2027 to 31 December 2027. That is 9 months, which is allowed. The return for the 9-month period is due by 30 September 2028." },
+          { title: "A change that does not work by extending", body: "A company with a 31 December year end wants 30 September. Extending from 1 January 2026 to 30 September 2027 would be 21 months, which is over the limit. It can instead ask to shorten the period that starts on 1 January 2027 to 30 September 2027, which is 9 months, if it applies before that period starts." },
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "How to Change Your Financial Year: Step by Step",
+        items: [
+          { title: "Choose the new year end and the method", body: "Count the months. Use the extension if the total is 18 months or less, or shorten the next period to between 6 and 12 months." },
+          { title: "Write down the reason", body: "Prepare a short explanation and evidence, such as the parent company's accounts or your Tax Group plan." },
+          { title: "Check your company documents", body: "Look at your articles of association and the rules of your licensing authority. The financial year may be written there and may need to be changed first." },
+          { title: "Confirm that no return has been filed", body: "If the Corporate Tax return for the period is already filed, that period cannot be changed." },
+          { title: "Apply to the FTA in time", body: "Apply before six months have passed from the end of the original tax period, and keep proof of the date." },
+          { title: "Keep to the old deadline until you have approval", body: "Do not assume the change is accepted. Plan your return and payment for the original date." },
+          { title: "Update your accounting and audit plan", body: "Once approved, tell your accountant and auditor, and prepare the accounts for the new period." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "First Tax Period of a New Company",
+        body: "A new company does not need this application only because its first financial year is not exactly 12 months. The FTA has clarified that a first financial year of between 6 and 18 months can be the first tax period, without a request to change it. The FTA takes the period from the details given at Corporate Tax registration, so enter the right dates.\n\nThe FTA has also said that thresholds such as the revenue limit for Small Business Relief are not reduced or increased in proportion when the first tax period is longer or shorter than 12 months. The AED 12 million limit for net interest is the exception.",
+      },
+      {
+        type: "text",
+        heading: "Does This Change Your VAT Return Periods?",
+        body: "No. VAT tax periods are set separately by the FTA under the VAT rules. Changing your Corporate Tax period does not change your VAT quarters. If you also want different VAT periods, that is a separate request.",
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes to Avoid",
+        items: [
+          "Changing the accounts without applying to the FTA",
+          "Applying after the six-month limit has passed",
+          "Filing the Corporate Tax return first and asking for the change later",
+          "Asking for a period longer than 18 months",
+          "Trying to shorten a period that has already started",
+          "Giving no clear business reason",
+          "Missing the original filing deadline while waiting for an answer",
+          "Forgetting to check the articles of association and licence records",
+          "Assuming that VAT periods change as well",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "Can I change my company's financial year in the UAE?", body: "Yes. For Corporate Tax, you apply to the FTA under Article 58 of the Corporate Tax Law and meet the conditions in FTA Decision No. 5 of 2023." },
+          { title: "What is the deadline to change the tax period?", body: "You must apply before six months have passed from the end of the original tax period, and before you file the return for it." },
+          { title: "How long can a Corporate Tax period be?", body: "Normally 12 months. After an approved change, the current period can be extended to a maximum of 18 months, or the next one shortened to between 6 and 12 months." },
+          { title: "Can I change my year end from March to December?", body: "Yes, if you have a valid reason. The usual route is to shorten the next tax period to the nine months from 1 April to 31 December." },
+          { title: "Is the financial year in the UAE January to December?", body: "For many companies, yes, but it is not compulsory. The law accepts the calendar year or the 12-month period for which you prepare financial statements." },
+          { title: "What reasons does the FTA accept?", body: "Liquidation, matching a Tax Group or a related company's year end, benefiting from a tax relief, or a valid commercial, economic or legal reason." },
+          { title: "Do I need the FTA's approval if my free zone changed my year end?", body: "Yes. A change in your licence or company documents does not change your Corporate Tax period by itself. You still apply to the FTA." },
+          { title: "Can I change my financial year to join a Tax Group?", body: "Yes. Matching the year end of another Resident Person to form or join a Tax Group is one of the listed reasons." },
+          { title: "When is my return due after the change?", body: "Within nine months of the end of the new tax period. The Corporate Tax must be paid by the same date." },
+          { title: "Can an individual change the tax period?", body: "The FTA's guidance says that a natural person's tax period is the Gregorian calendar year. This guide is about companies." },
+        ],
+      },
+      {
+        type: "links",
+        heading: "Official Sources and Related Guides",
+        items: [
+          { title: "Corporate Tax Law: Federal Decree-Law No. 47 of 2022 and its amendments", body: "Ministry of Finance. Articles 48, 53, 57 and 58.", href: "https://mof.gov.ae/wp-content/uploads/2026/01/Federal-Decree-Law-No.-47-of-2022-and-its-amendments-en-v13.1.26.pdf" },
+          { title: "FTA Decision No. 5 of 2023 on the Conditions for Change in Tax Period", body: "Federal Tax Authority.", href: "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/26%20april%20leg%20CT/FTA%20Decision%20No.%205%20of%202023%20on%20the%20Conditions%20for%20Change%20in%20Tax%20Period%20-%20for%20publishing.pdf" },
+          { title: "FTA news: Public Clarification on the First Tax Period", body: "Federal Tax Authority.", href: "https://tax.gov.ae/en/media.centre/news/Corporate.Tax.Public.Clarification.on.the.First.Tax.Period.aspx" },
+          { title: "Tax Groups in the UAE", body: "Our guide to VAT groups and Corporate Tax Groups.", href: "/blog/tax-groups-uae-vat-corporate-tax" },
+          { title: "Audited Financial Statements for Corporate Tax", body: "Our guide to who needs an audit.", href: "/blog/audited-financial-statements-corporate-tax-uae" },
+          { title: "Corporate Tax for Holding Companies", body: "Our guide to dividends, VAT and filing.", href: "/blog/uae-corporate-tax-holding-companies" },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the Corporate Tax Law (Federal Decree-Law No. 47 of 2022, as amended), FTA Decision No. 5 of 2023 and the FTA's published clarification on the first tax period, as we understood them on 29 December 2026. English texts of UAE legislation are unofficial translations, and the Arabic text prevails. The FTA decides each application on its facts, so confirm your dates before you change your accounts.",
+      },
+      {
+        type: "cta",
+        heading: "Need to Change Your Year End?",
+        body: "Marifah Tax Advisory's experienced tax professionals can work out the best way to change your financial year, prepare the reason and documents for the FTA, update your accounting plan and handle your Corporate Tax return for the new period. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW VAT ON DIRECTORS' FEES IN THE UAE (2026-12-31) ──
   {
     title: "VAT on Directors' Fees in the UAE: Do Board Members Charge VAT?",
