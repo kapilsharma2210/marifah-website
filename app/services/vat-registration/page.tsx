@@ -92,8 +92,8 @@ const config: LandingConfig = {
 
 export const metadata = landingMetadata(
   config,
-  "VAT Registration UAE | AED 799 Flat Fee | Marifah Tax Advisory",
-  "UAE VAT registration for AED 799: threshold check (AED 375,000 mandatory, AED 187,500 voluntary), EmaraTax application and your TRN. Deadlines and penalties explained.",
+  "VAT Registration UAE & Dubai: Get Your TRN | AED 799 | Marifah",
+  "VAT registration in the UAE for AED 799. We check your threshold, apply on EmaraTax and get your TRN. Documents, deadline and penalty explained.",
 );
 
 export default function Page() {

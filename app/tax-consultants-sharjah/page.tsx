@@ -45,6 +45,29 @@ const config: LandingConfig = {
       body: "Monthly bookkeeping, reconciliations and financial statements, so your VAT and Corporate Tax figures come from accurate records and you are ready for your free zone's audit requirements.",
     },
   ],
+  sections: [
+    {
+      title: "VAT Consultants for Sharjah Businesses",
+      paragraphs: [
+        "Traders and manufacturers in Sharjah face particular VAT questions: what to charge on goods sold to other emirates, how to treat exports, and how to recover import VAT. We settle those first, then prepare the return.",
+        "The VAT return asks for standard-rated sales by emirate. A business whose only office is in Sharjah reports them in the Sharjah box, even when the customer is in Dubai. Our guide explains [each box of the VAT return](/blog/how-to-file-vat-return-uae-step-by-step).",
+      ],
+    },
+    {
+      title: "Hamriyah and SAIF Zone: Designated Zones for VAT",
+      paragraphs: [
+        "Hamriyah Free Zone and Sharjah Airport International Free Zone (SAIF Zone) are both on the Cabinet's list of Designated Zones. For some sales of goods, these areas are treated as outside the UAE for VAT, so no VAT is charged if the conditions are met.",
+        "This covers certain goods only. Services supplied in the zone normally carry 5% VAT, and goods that leave the zone for the mainland are imports. Shams, Sharjah Publishing City and SRTIP are not on the list, so the normal VAT rules apply there.",
+      ],
+    },
+    {
+      title: "Corporate Tax for Sharjah Free Zone and Small Companies",
+      paragraphs: [
+        "A small service company in Shams or Sharjah Publishing City follows the same Corporate Tax rules as any other company. If revenue is AED 3 million or less, [Small Business Relief](/blog/small-business-relief-uae-who-qualifies-and-how-to-elect-it) can bring the tax to zero, but the company still has to register and file every year.",
+        "Trading companies in Hamriyah or SAIF Zone may qualify for 0% on income from distributing goods from a Designated Zone, if they meet every condition and keep audited accounts. The [free zone checklist](/blog/qualifying-free-zone-person-checklist-de-minimis-uae) shows what to check. You can estimate the normal 9% tax with our [Corporate Tax calculator](/corporate-tax-calculator-uae).",
+      ],
+    },
+  ],
   table: {
     title: "Sharjah Businesses: Same Federal Tax Rules",
     columns: ["Your business", "What applies"],
@@ -66,6 +89,14 @@ const config: LandingConfig = {
   ],
   showBuyRegistration: true,
   faqs: [
+    {
+      q: "How much does a tax consultant in Sharjah cost?",
+      a: "Our prices are fixed: AED 499 for Corporate Tax registration, AED 1,999 for a Corporate Tax return, AED 799 for VAT registration and AED 1,599 for four quarterly VAT returns. The first consultation is free.",
+    },
+    {
+      q: "Is Hamriyah Free Zone VAT free?",
+      a: "Not completely. It is a Designated Zone, so some sales of goods fall outside UAE VAT if the conditions are met. Services and goods sent to the mainland are generally taxed at 5%, and the company must still register if it passes the threshold.",
+    },
     {
       q: "Is Corporate Tax different in Sharjah?",
       a: "No. Corporate Tax is a federal tax administered by the Federal Tax Authority. Sharjah businesses follow the same 0% and 9% rates, registration rules and filing deadlines as businesses in every other emirate.",
@@ -95,7 +126,7 @@ const config: LandingConfig = {
 
 export const metadata = landingMetadata(
   config,
-  "Tax Consultants in Sharjah | Corporate Tax & VAT | Marifah Tax Advisory",
+  "Tax Consultants in Sharjah | VAT & Corporate Tax | Marifah",
   "Corporate Tax registration (AED 499), return filing (AED 1,999), VAT and accounting for Sharjah mainland, SAIF Zone, Hamriyah and Shams businesses.",
 );
 

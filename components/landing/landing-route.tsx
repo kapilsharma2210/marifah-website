@@ -2,6 +2,7 @@ import type React from "react";
 import type { Metadata } from "next";
 import { LandingPage } from "./landing-page";
 import type { LandingConfig } from "./types";
+import { plainText } from "@/components/guides/rich-text";
 import { findService } from "@/lib/service-menu";
 
 const BASE = "https://www.marifahtax.com";
@@ -44,7 +45,7 @@ export function LandingRoute({ config: c, serviceName, offers, areaServed, tool 
       mainEntity: c.faqs.map((f) => ({
         "@type": "Question",
         name: f.q,
-        acceptedAnswer: { "@type": "Answer", text: f.a },
+        acceptedAnswer: { "@type": "Answer", text: plainText(f.a) },
       })),
     },
     {

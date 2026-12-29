@@ -32,6 +32,7 @@ import { slugify } from "@/lib/blog-data";
 import { FEATURED_REVIEWS, ratingSummary, type Review } from "@/lib/reviews/data";
 import { ReviewCard, Stars } from "@/components/reviews/review-card";
 import { SERVICE_MENU } from "@/lib/service-menu";
+import { GUIDES } from "@/lib/guides";
 import { UpcomingVatDeadlines, VatDueDateCalculator } from "@/components/vat/vat-due-date-calculator";
 import { UPDATES as TAX_UPDATES, CATEGORIES as TAX_UPDATE_CATEGORIES, LAST_REVIEWED as TAX_LAST_REVIEWED } from "@/lib/tax-updates";
 
@@ -321,7 +322,20 @@ function Navbar({ onNav, onConsultancy }: { onNav: (p: PageKey | null) => void; 
           </li>
           <li><a href="/packages" onClick={(e) => { e.preventDefault(); onNav("packages"); }} className="text-sm text-foreground hover:text-primary transition-colors">Packages</a></li>
           <li><a href="/blog" onClick={(e) => { e.preventDefault(); onNav("blog"); }} className="text-sm text-foreground hover:text-primary transition-colors">Blog</a></li>
-          <li><a href="/uae-tax-penalty-calculator" className="text-sm text-foreground hover:text-primary transition-colors">Penalty Calculator</a></li>
+          <li className="relative group">
+            <a href="/uae-tax-tools" className="flex items-center gap-1 text-sm text-foreground hover:text-primary transition-colors">
+              Tools &amp; Guides <ChevronDown className="w-3 h-3" />
+            </a>
+            <div className="absolute top-full left-1/2 -translate-x-1/2 pt-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all z-50">
+              <div className="bg-card border border-border rounded-2xl shadow-xl w-[300px] p-5">
+                <ul className="space-y-2.5">
+                  {GUIDES.map((g) => (
+                    <li key={g.href}><a href={g.href} className="text-sm text-muted-foreground hover:text-primary transition-colors flex items-center gap-2"><ChevronRight className="w-3 h-3 text-primary shrink-0" />{g.label}</a></li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </li>
           <li><a href="/contact" onClick={(e) => { e.preventDefault(); onNav("contact"); }} className="text-sm text-foreground hover:text-primary transition-colors">Contact</a></li>
         </ul>
 
@@ -411,9 +425,18 @@ function Navbar({ onNav, onConsultancy }: { onNav: (p: PageKey | null) => void; 
               {label}
             </button>
           ))}
-          <a href="/uae-tax-penalty-calculator" className="text-left text-base text-foreground hover:text-primary py-3 transition-colors">
-            Penalty Calculator
-          </a>
+          <div>
+            <a href="/uae-tax-tools" className="block text-left text-base text-foreground hover:text-primary pt-3 pb-1 transition-colors">Tools &amp; Guides</a>
+            <ul className="pb-3">
+              {GUIDES.map((g) => (
+                <li key={g.href}>
+                  <a href={g.href} className="flex items-center gap-2 py-1.5 text-sm text-muted-foreground hover:text-primary transition-colors">
+                    <ChevronRight className="w-3 h-3 text-primary shrink-0" />{g.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
           <Button
             onClick={() => { onConsultancy(); setMobileOpen(false); }}
             className="mt-3 w-full bg-primary text-primary-foreground rounded-full py-2 text-sm hover:bg-primary/90"
@@ -429,8 +452,8 @@ function Navbar({ onNav, onConsultancy }: { onNav: (p: PageKey | null) => void; 
 function Footer({ onNav }: { onNav: (p: PageKey | null) => void }) {
   return (
     <footer className="dark bg-background text-foreground border-t border-primary/20 mt-20">
-      <div className="max-w-7xl mx-auto px-6 py-16 grid sm:grid-cols-2 md:grid-cols-4 gap-10">
-        <div className="md:col-span-1">
+      <div className="max-w-7xl mx-auto px-6 py-16 grid sm:grid-cols-2 lg:grid-cols-5 gap-10">
+        <div className="lg:col-span-1">
           <h3 className="text-gold font-bold text-base tracking-widest mb-4">{content.brand}</h3>
           <p className="text-sm text-muted-foreground leading-relaxed mb-6">
             UAE's trusted tax advisory firm — VAT, Corporate Tax & Accounting for businesses across all Emirates.
@@ -457,6 +480,7 @@ function Footer({ onNav }: { onNav: (p: PageKey | null) => void }) {
               { s: "VAT Return Filing", href: "/services/vat-return-filing" },
               { s: "VAT Consultancy Dubai", href: "/vat-consultancy-dubai" },
               { s: "Accounting & Bookkeeping Dubai", href: "/accounting-bookkeeping-services-dubai" },
+              { s: "Full Compliance Package", href: "/services/full-compliance-package" },
               { s: "Tax Consultants in Abu Dhabi", href: "/tax-consultants-abu-dhabi" },
               { s: "Tax Consultants in Sharjah", href: "/tax-consultants-sharjah" },
             ].map(({ s, href }) => (
@@ -484,9 +508,15 @@ function Footer({ onNav }: { onNav: (p: PageKey | null) => void }) {
               </li>
             ))}
             <li><a href="/reviews" className="text-sm text-muted-foreground hover:text-primary transition-colors">Reviews</a></li>
-            <li><a href="/uae-tax-penalty-calculator" className="text-sm text-muted-foreground hover:text-primary transition-colors">Tax Penalty Calculator</a></li>
-            <li><a href="/fta-contact-number-uae" className="text-sm text-muted-foreground hover:text-primary transition-colors">FTA Contact Number</a></li>
-            <li><a href="/uae-tax-updates" className="text-sm text-muted-foreground hover:text-primary transition-colors">UAE Tax Updates</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 className="text-foreground font-semibold mb-5 text-sm tracking-wide">Tools &amp; Guides</h4>
+          <ul className="space-y-3">
+            {GUIDES.map((g) => (
+              <li key={g.href}><a href={g.href} className="text-sm text-muted-foreground hover:text-primary transition-colors text-left">{g.label}</a></li>
+            ))}
           </ul>
         </div>
 
@@ -1675,6 +1705,20 @@ export function SiteApp({
             <Calculator className="w-4 h-4" /> Calculate my penalty
           </a>
         </motion.div>
+        <div className="max-w-7xl mx-auto mt-12">
+          <div className="flex flex-wrap items-end justify-between gap-3 mb-6">
+            <h2 className="text-2xl md:text-3xl font-bold text-foreground">Free UAE tax tools and guides</h2>
+            <a href="/uae-tax-tools" className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline">See all <ArrowRight className="w-4 h-4" /></a>
+          </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {GUIDES.filter((g) => g.inSitemap).map((g) => (
+              <a key={g.href} href={g.href} className="group rounded-2xl border border-border bg-card px-6 py-5 hover:border-primary/50 transition-colors">
+                <span className="block text-base font-semibold text-foreground group-hover:text-primary">{g.label}</span>
+                <span className="mt-1 block text-sm leading-6 text-muted-foreground">{g.desc}</span>
+              </a>
+            ))}
+          </div>
+        </div>
       </section>
 
       {/* ── FAQ ── */}

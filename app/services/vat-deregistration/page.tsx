@@ -89,8 +89,8 @@ const config: LandingConfig = {
 
 export const metadata = landingMetadata(
   config,
-  "VAT Deregistration UAE | Application & Final Return | Marifah Tax Advisory",
-  "Cancel your UAE VAT registration correctly: mandatory or voluntary deregistration, the 20-business-day deadline, the EmaraTax application and your final VAT return.",
+  "VAT Deregistration Services UAE & Dubai | Marifah",
+  "Cancel your UAE VAT registration correctly. We handle the EmaraTax application and your final VAT return within the 20-business-day deadline.",
 );
 
 export default function Page() {

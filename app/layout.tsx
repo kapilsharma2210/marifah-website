@@ -11,7 +11,7 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: 'UAE Tax Consultants | Corporate Tax, VAT & Accounting | Marifah',
-  description: 'Tax consultancy in Dubai and across the UAE: Corporate Tax registration and returns, VAT, accounting and transfer pricing by experienced tax professionals. Free consultation.',
+  description: 'UAE tax consultants for Corporate Tax, VAT and accounting. Registration, returns and advice from experienced tax professionals. Free first consultation.',
   generator: 'Marifah Tax Advisory',
   authors: [{ name: 'Marifah Tax Advisory' }],
   creator: 'Marifah Tax Advisory',
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
     locale: 'en_AE',
     url: 'https://www.marifahtax.com',
     siteName: 'Marifah Tax Advisory',
-    title: 'Marifah Tax Advisory | Best UAE VAT & Corporate Tax Consultants',
-    description: 'UAE trusted tax advisory firm. VAT registration, Corporate Tax filing & Accounting across all Emirates. Free consultation available.',
+    title: 'UAE Tax Consultants | Corporate Tax, VAT & Accounting | Marifah',
+    description: 'Corporate Tax, VAT and accounting for businesses in every emirate, by experienced tax professionals. Free first consultation.',
     images: [
       {
         url: 'https://www.marifahtax.com/og-image.jpg',
@@ -87,7 +87,7 @@ export default function RootLayout({
               "url": "https://www.marifahtax.com",
               "logo": "https://www.marifahtax.com/logo.png",
               "image": "https://www.marifahtax.com/og-image.jpg",
-              "description": "Top-rated UAE tax consultancy providing expert VAT registration, Corporate Tax filing, FTA compliance, and accounting services in Dubai, Abu Dhabi and all Emirates.",
+              "description": "UAE tax consultancy for Corporate Tax registration and returns, VAT registration and returns, and accounting, for businesses in Dubai, Abu Dhabi, Sharjah and every other emirate.",
               "telephone": "+971505815245",
               "email": "info@marifahtax.com",
               "address": {

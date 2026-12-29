@@ -10,6 +10,8 @@ import { ConsultancyForm } from "@/components/consultancy-form";
 import { AddToCartButton, BuyRegistrationCard } from "@/components/cart/add-to-cart-button";
 import { SiteShell } from "@/components/site-app";
 import { findService, relatedServices } from "@/lib/service-menu";
+import { guidesFor } from "@/lib/guides";
+import { RichText } from "@/components/guides/rich-text";
 import { LANDING_LINKS, type LandingConfig, type LandingIcon } from "./types";
 
 const WHATSAPP = "971505815245";
@@ -120,6 +122,16 @@ export function LandingPage({ config: c, tool }: { config: LandingConfig; tool?:
           </div>
         </section>
 
+        {/* EXTRA SECTIONS */}
+        {c.sections?.map((sec) => (
+          <section key={sec.title}>
+            <h2 className="text-xl sm:text-2xl font-bold text-foreground mb-4 leading-snug">{sec.title}</h2>
+            <div className="space-y-4">
+              {sec.paragraphs.map((p) => <p key={p} className="text-base leading-7 text-foreground/80"><RichText text={p} /></p>)}
+            </div>
+          </section>
+        ))}
+
         {/* KEY FACTS TABLE */}
         {c.table && (
           <section>
@@ -173,7 +185,7 @@ export function LandingPage({ config: c, tool }: { config: LandingConfig; tool?:
                   <h3 className="text-sm font-semibold text-foreground pr-4">{faq.q}</h3>
                   <ChevronDown className="w-4 h-4 text-primary shrink-0 transition-transform group-open:rotate-180" />
                 </summary>
-                <p className="px-5 pb-4 text-sm text-muted-foreground leading-relaxed">{faq.a}</p>
+                <p className="px-5 pb-4 text-sm text-muted-foreground leading-relaxed"><RichText text={faq.a} /></p>
               </details>
             ))}
           </div>
@@ -186,6 +198,19 @@ export function LandingPage({ config: c, tool }: { config: LandingConfig; tool?:
             <p className="text-sm text-muted-foreground">{c.cta.body}</p>
           </div>
           {ctaButtons(true)}
+        </section>
+
+        {/* FREE TOOLS */}
+        <section>
+          <h2 className={sectionHeading}>Free Tools and Guides</h2>
+          <div className="grid sm:grid-cols-2 gap-3">
+            {guidesFor(`${c.h1} ${c.eyebrow}`, 4).map((g) => (
+              <a key={g.href} href={g.href} className="group bg-card border border-primary/10 rounded-xl px-4 py-3 hover:border-primary/30 transition-colors">
+                <span className="block text-sm font-semibold text-foreground group-hover:text-primary">{g.label}</span>
+                <span className="mt-0.5 block text-sm text-muted-foreground leading-relaxed">{g.desc}</span>
+              </a>
+            ))}
+          </div>
         </section>
 
         {/* RELATED */}

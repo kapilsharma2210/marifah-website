@@ -1,5 +1,6 @@
 // Shared "document" styles so articles and service pages read like one consistent, professional publication.
 import type { ReactNode } from "react";
+import { RichText } from "@/components/guides/rich-text";
 import { ArrowRight, CheckCircle2, Download, ExternalLink, FileText, Info } from "lucide-react";
 
 /** White page that holds the content; sections inside are separated by thin rules. */
@@ -26,7 +27,7 @@ export function DocParagraphs({ paragraphs }: { paragraphs: string[] }) {
     <div className="space-y-5">
       {paragraphs.map((p, i) => (
         <p key={i} className="text-base md:text-[17px] leading-8 text-foreground/85">
-          {p}
+          <RichText text={p} newTab />
         </p>
       ))}
     </div>
@@ -39,7 +40,7 @@ export function DocList({ items, columns = 1 }: { items: string[]; columns?: 1 |
       {items.map((item, i) => (
         <li key={i} className="flex items-start gap-3 text-base leading-7 text-foreground/85">
           <CheckCircle2 className="w-5 h-5 text-gold shrink-0 mt-1" />
-          <span>{item}</span>
+          <span><RichText text={item} newTab /></span>
         </li>
       ))}
     </ul>
@@ -58,7 +59,7 @@ export function DocTable({ rows }: { rows: [string, string][] }) {
                   <th scope="row" className="block sm:table-cell sm:w-[42%] text-left align-top font-semibold text-foreground bg-secondary/50 px-4 pt-3 pb-1 sm:py-3.5 leading-relaxed">
                     {label}
                   </th>
-                  <td className="block sm:table-cell align-top text-foreground/80 px-4 pb-3 pt-0 sm:py-3.5 leading-relaxed">{value}</td>
+                  <td className="block sm:table-cell align-top text-foreground/80 px-4 pb-3 pt-0 sm:py-3.5 leading-relaxed"><RichText text={value} newTab /></td>
                 </>
               ) : (
                 <td colSpan={2} className="block sm:table-cell text-foreground/80 px-4 py-3.5 leading-relaxed">
@@ -86,7 +87,7 @@ export function DocSteps({ steps }: { steps: { num: number; title: string; parag
           <div className="space-y-3">
             {s.paragraphs.map((p, j) => (
               <p key={j} className="text-base leading-7 text-foreground/80">
-                {p}
+                <RichText text={p} newTab />
               </p>
             ))}
           </div>
@@ -118,7 +119,7 @@ export function DocFaq({ items }: { items: { title: string; body: string }[] }) 
       {items.map((q, i) => (
         <div key={i} className="py-5 first:pt-0 last:pb-0">
           <dt className="text-base md:text-lg font-semibold text-foreground leading-snug">{q.title}</dt>
-          <dd className="mt-2 text-base leading-7 text-foreground/80">{q.body}</dd>
+          <dd className="mt-2 text-base leading-7 text-foreground/80"><RichText text={q.body} newTab /></dd>
         </div>
       ))}
     </dl>

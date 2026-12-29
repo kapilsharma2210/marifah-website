@@ -6,11 +6,11 @@ export const sitePages = {
     description: "Marifah Tax Advisory helps UAE businesses with Corporate Tax, VAT and accounting. See who we are, how we work and why businesses across all Emirates trust us.",
   },
   services: {
-    title: "Our Services | Corporate Tax, VAT & Accounting UAE | Marifah Tax Advisory",
+    title: "Tax & Accounting Services in Dubai, UAE | Marifah",
     description: "Corporate Tax registration and filing, VAT registration and returns, bookkeeping and tax advisory for businesses across all Emirates.",
   },
   packages: {
-    title: "Packages & Pricing | Flat-Fee UAE Tax Services | Marifah Tax Advisory",
+    title: "UAE Tax & Accounting Prices: Flat-Fee Packages | Marifah",
     description: "Transparent flat-fee pricing: Corporate Tax from AED 499, VAT from AED 799, accounting from AED 4,499 and a full compliance package.",
   },
   blog: {
@@ -25,19 +25,19 @@ export const sitePages = {
 
 export const servicePages: Record<string, { title: string; description: string }> = {
   "corporate-tax": {
-    title: "Corporate Tax Services UAE | Registration & Filing from AED 499 | Marifah",
+    title: "Corporate Tax Services in UAE & Dubai | From AED 499 | Marifah",
     description: "FTA Corporate Tax registration, return filing, free zone advisory and deregistration for UAE businesses. Registration from AED 499.",
   },
   "uae-vat": {
-    title: "UAE VAT Services | Registration & Return Filing from AED 799 | Marifah",
+    title: "VAT Services in UAE & Dubai | From AED 799 | Marifah",
     description: "VAT registration (TRN), quarterly VAT return filing and VAT advisory across the UAE. Registration from AED 799.",
   },
   "accounting": {
-    title: "Accounting & Bookkeeping UAE | From AED 4,499 | Marifah Tax Advisory",
+    title: "Accounting & Bookkeeping Services UAE | Marifah",
     description: "Monthly bookkeeping, financial statements, MIS reporting and FTA-compliant records for UAE businesses.",
   },
   "full-compliance-package": {
-    title: "Full Compliance Package UAE | VAT, Corporate Tax & Accounting | Marifah",
+    title: "VAT, Corporate Tax & Accounting Package UAE | Marifah",
     description: "One package for VAT, Corporate Tax and accounting — everything your UAE business needs to stay FTA compliant.",
   },
 };

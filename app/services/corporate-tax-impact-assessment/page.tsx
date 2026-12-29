@@ -95,7 +95,7 @@ const config: LandingConfig = {
 export const metadata = landingMetadata(
   config,
   "Corporate Tax Impact Assessment UAE | Marifah Tax Advisory",
-  "Find out how UAE Corporate Tax affects your business: estimated tax, Small Business Relief and free zone eligibility, related-party rules and a written action plan.",
+  "See how UAE Corporate Tax affects your business: estimated tax, Small Business Relief, free zone status, related-party rules and a written action plan.",
 );
 
 export default function Page() {

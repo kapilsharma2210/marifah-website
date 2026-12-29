@@ -86,8 +86,8 @@ const config: LandingConfig = {
 
 export const metadata = landingMetadata(
   config,
-  "Corporate Tax Deregistration UAE | Final Return & FTA Application | Marifah",
-  "Deregister from UAE Corporate Tax within 3 months of ceasing business. We clear outstanding returns, file the final return and submit your EmaraTax deregistration application.",
+  "Corporate Tax Deregistration Services UAE | Marifah",
+  "Closing your UAE business? You have 3 months to deregister from Corporate Tax. We file the final return and submit your application on EmaraTax.",
 );
 
 export default function Page() {

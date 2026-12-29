@@ -93,8 +93,8 @@ const config: LandingConfig = {
 
 export const metadata = landingMetadata(
   config,
-  "Corporate Tax Return Filing UAE | AED 1,999 Flat Fee | Marifah Tax Advisory",
-  "UAE Corporate Tax return filing for AED 1,999: taxable income calculation, Small Business Relief and free zone checks, and EmaraTax submission before your deadline.",
+  "Corporate Tax Return Filing UAE & Dubai | AED 1,999 | Marifah",
+  "Corporate Tax return filing in the UAE for a flat AED 1,999. We calculate your taxable income, check every relief and file on EmaraTax before the deadline.",
 );
 
 export default function Page() {

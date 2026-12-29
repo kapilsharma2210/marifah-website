@@ -82,7 +82,7 @@ const config: LandingConfig = {
 export const metadata = landingMetadata(
   config,
   "MIS Reporting Services UAE | Monthly Management Reports | Marifah",
-  "Monthly MIS and management reports for UAE businesses: profit and loss against budget, cash flow, receivables and payables, profitability and VAT and Corporate Tax tracking.",
+  "Monthly MIS reports for UAE businesses: profit and loss against budget, cash flow, receivables, payables, and VAT and Corporate Tax tracking.",
 );
 
 export default function Page() {

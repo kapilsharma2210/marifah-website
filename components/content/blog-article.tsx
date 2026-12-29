@@ -7,6 +7,10 @@ import { BlogCard } from "./blog-index";
 import { toBlocks, type Block } from "./article-blocks";
 import { DocCallout, DocFaq, DocFigure, DocLinks, DocList, DocParagraphs, DocSection, DocSteps, DocTable, DocTimeline, Paper } from "./doc-blocks";
 import { formatDate, type BlogPost } from "./types";
+import { addInlineLinks } from "./inline-links";
+import { relatedArticles } from "./related";
+import { blogSlug } from "@/lib/blog-data";
+import { guidesFor } from "@/lib/guides";
 
 /** A single blog article: header, readable body, "On this page" menu, help box and related articles. */
 export function BlogArticle({
@@ -24,7 +28,8 @@ export function BlogArticle({
   onConsultancy: () => void;
   whatsapp: string;
 }) {
-  const blocks = useMemo(() => toBlocks(blog.sections ?? []), [blog]);
+  const blocks = useMemo(() => addInlineLinks(toBlocks(blog.sections ?? []), `/blog/${blogSlug(blog)}`), [blog]);
+  const tools = guidesFor(`${blog.title} ${blog.category ?? ""}`);
   const body = blocks.filter((b) => b.kind !== "cta");
   const ctas = blocks.filter((b): b is Extract<Block, { kind: "cta" }> => b.kind === "cta");
   const toc = body.filter((b) => b.heading && b.kind !== "callout").map((b) => ({ id: b.id, heading: b.heading }));
@@ -46,11 +51,7 @@ export function BlogArticle({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [blog.title]);
 
-  const related = useMemo(() => {
-    const others = allBlogs.filter((b) => b.title !== blog.title);
-    const same = others.filter((b) => b.category === blog.category);
-    return [...same, ...others.filter((b) => b.category !== blog.category)].slice(0, 3);
-  }, [allBlogs, blog]);
+  const related = useMemo(() => relatedArticles(blog, allBlogs), [allBlogs, blog]);
 
   const allArticlesLink = {
     href: "/blog",
@@ -173,6 +174,19 @@ export function BlogArticle({
                 <BlockView key={b.id} block={b} />
               ))}
             </Paper>
+            <section className="mt-8 rounded-2xl border border-border bg-card p-6 sm:p-7">
+              <h2 className="text-lg font-bold text-foreground mb-4">Tools for this topic</h2>
+              <ul className="space-y-4">
+                {tools.map((g) => (
+                  <li key={g.href}>
+                    <a href={g.href} target="_blank" rel="noopener" className="group block">
+                      <span className="text-base font-semibold text-primary group-hover:underline">{g.label}</span>
+                      <span className="block text-sm leading-6 text-foreground/75">{g.desc}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
             {ctas.map((c) => (
               <ArticleCta key={c.id} heading={c.heading} body={c.body} onConsultancy={onConsultancy} whatsapp={whatsapp} />
             ))}

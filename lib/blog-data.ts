@@ -4883,6 +4883,8 @@ export const blogs = [
   // ── NEW UAE CORPORATE TAX LOSSES: CARRY FORWARD AND TRANSFER (2026-12-04) ─
   {
     title: "UAE Corporate Tax Losses: Carry Forward and Transfer Rules",
+    seoTitle: "UAE Corporate Tax Losses: Carry Forward & Transfer Rules",
+    seoDescription: "Corporate Tax losses in the UAE carry forward with no time limit but cover only 75% of taxable income. Transfer and ownership rules, with worked examples.",
     slug: "uae-corporate-tax-losses-carry-forward-transfer",
     excerpt: "A Corporate Tax loss in the UAE can be carried forward with no time limit, but it can only cover 75% of a later year's taxable income. Moving it to another company needs 75% common ownership. How the rules work, with worked examples and the FTA's November 2026 clarifications.",
     category: "Corporate Tax",
@@ -5024,6 +5026,8 @@ export const blogs = [
   // ── NEW OLD VAT CREDIT BALANCES: 31 DECEMBER 2026 DEADLINE (2026-11-26) ─
   {
     title: "Old VAT Credit Balances in the UAE: Claim or Use Them by 31 December 2026",
+    seoTitle: "Old UAE VAT Credits: Claim Them by 31 December 2026",
+    seoDescription: "Unused UAE VAT credits now expire after five years. Older credits can be claimed or used only until 31 December 2026. Check your dates and what to do.",
     slug: "uae-vat-credit-balance-deadline-31-december-2026",
     excerpt: "Since 1 January 2026, unused VAT credits expire five years after the tax period they arose in. A one-off window lets you rescue credits from tax periods that ended up to the end of 2021, but only until 31 December 2026. Which credits are affected, how to work out your dates and what to do now.",
     category: "VAT",
@@ -5153,6 +5157,8 @@ export const blogs = [
   // ── NEW SUPPLIER VERIFICATION BEFORE CLAIMING INPUT VAT (2026-11-26) ────
   {
     title: "Supplier Verification Before Claiming Input VAT in the UAE: FTA Decision No. 13 of 2026 Explained",
+    seoTitle: "Supplier Verification for Input VAT: FTA Decision 13 of 2026",
+    seoDescription: "What UAE businesses must check about suppliers before claiming input VAT under FTA Decision No. 13 of 2026, with the AED 10,000, 100,000 and 375,000 limits.",
     slug: "supplier-verification-input-vat-uae-fta-decision-13-2026",
     excerpt: "Since 1 October 2026, UAE businesses are expected to check their suppliers and purchases before deducting input VAT. What FTA Decision No. 13 of 2026 and Public Clarification VATP048 require, the AED 10,000, AED 100,000 and AED 375,000 thresholds, and how to protect your input VAT if a supplier turns out to be part of tax evasion.",
     category: "VAT",
@@ -5291,6 +5297,8 @@ export const blogs = [
   // ── NEW BUSINESS BANK ACCOUNT: UAE RESIDENTS (2026-11-17) ───────────────
   {
     title: "How to Open a Business Bank Account in the UAE as a Resident",
+    seoTitle: "How to Open a Business Bank Account in Dubai & UAE (Residents)",
+    seoDescription: "Documents, steps, minimum balance and monthly fees at six UAE banks for company owners with an Emirates ID, and the new 3-business-day account rule.",
     slug: "open-business-bank-account-uae-residents",
     excerpt: "For company owners with an Emirates ID: the documents banks ask for, the new 3-business-day rule, what you receive when the account opens, minimum balances and monthly fees at six UAE banks, and which accounts suit trading and service companies.",
     category: "Business Banking",
@@ -5461,6 +5469,8 @@ export const blogs = [
   // ── NEW BUSINESS BANK ACCOUNT: NON-RESIDENTS (2026-11-17) ───────────────
   {
     title: "How to Open a UAE Business Bank Account as a Non-Resident Without an Emirates ID",
+    seoTitle: "UAE Business Bank Account for Non-Residents: No Emirates ID",
+    seoDescription: "Live abroad and own a UAE company? Three ways to open a business bank account in Dubai without an Emirates ID, the extra documents, fees and how long it takes.",
     slug: "open-business-bank-account-uae-non-residents",
     excerpt: "For company owners who live outside the UAE: your three routes to a business account, the extra documents banks ask non-residents for, realistic timelines, minimum balances and monthly fees, and the right type of bank for trading and service companies.",
     category: "Business Banking",
@@ -5816,6 +5826,8 @@ export const blogs = [
   // ── NEW IFZA FINANCIAL REPORT FOR LICENCE RENEWAL (2026-11-05) ─────────
   {
     title: "IFZA Financial Report for Licence Renewal: Simplified Form, Audit and E-Signing",
+    seoTitle: "IFZA Financial Report for Licence Renewal: Form & Audit Rules",
+    seoDescription: "IFZA companies must submit financial statements before licence renewal. Who can use the simplified form, who needs an audit, every field and e-signing.",
     excerpt: "Every IFZA company must now submit financial statements before its licence can be renewed. Here is who can use the simplified form, who needs an audit, how to fill in every field and how the e-signing works.",
     category: "Free Zone Compliance",
     readTime: "9 min read",
@@ -5971,6 +5983,8 @@ export const blogs = [
   // ── NEW UAE TAX RESIDENCY CERTIFICATE (TRC) (2026-11-01) ───────────────
   {
     title: "UAE Tax Residency Certificate (TRC): Rules, Documents and Fees",
+    seoTitle: "UAE Tax Residency Certificate (TRC): Rules, Documents & Fees",
+    seoDescription: "How to get a UAE Tax Residency Certificate: residency tests for individuals and companies, documents, FTA fees, EmaraTax steps and why applications fail.",
     excerpt: "A UAE Tax Residency Certificate proves you are UAE tax resident for a treaty claim or a foreign bank. Here are the residency tests, documents, FTA fees, EmaraTax steps and the reasons applications fail.",
     category: "Tax Residency",
     readTime: "9 min read",
@@ -6146,6 +6160,8 @@ export const blogs = [
   // ── ARTICLE 13 — E-INVOICING (NEW) ─────────────────────────────
   {
     title: "E-Invoicing in the UAE: Deadlines, Requirements and Penalties",
+    seoTitle: "UAE E-Invoicing Explained: Rules, Peppol Model & Obligations",
+    seoDescription: "How UAE e-invoicing works: the law, the Peppol five-corner model, what Accredited Service Providers do, every obligation and the penalties for getting it wrong.",
     excerpt: "Mandatory e-invoicing starts on 1 January 2027 for UAE businesses with revenue of AED 50 million or more. Here is who is covered, the exact deadlines, how the Peppol-based system works, and the penalties for getting it wrong.",
     category: "E-Invoicing",
     readTime: "9 min read",
@@ -6460,6 +6476,8 @@ export const blogs = [
   // ── NEW VOLUNTARY DISCLOSURE UAE (2026-11-01) ──────────────────────────
   {
     title: "Voluntary Disclosure UAE: Correcting VAT and Corporate Tax Errors",
+    seoTitle: "Voluntary Disclosure UAE: Correct VAT & Corporate Tax Errors",
+    seoDescription: "When an error in a UAE VAT or Corporate Tax return needs a voluntary disclosure, the AED 10,000 rule, time limits and the penalty since 14 April 2026.",
     excerpt: "When an error in a VAT or Corporate Tax return needs a voluntary disclosure, when the next return will do, the time limits after the 2026 amendments, and what it costs under the penalty rules in force since 14 April 2026.",
     category: "Tax Procedures",
     readTime: "9 min read",
@@ -6590,6 +6608,8 @@ export const blogs = [
   // ── NEW TRANSFER PRICING IN THE UAE FOR SMES (2026-11-01) ──────────────
   {
     title: "Transfer Pricing in the UAE for SMEs: Related Parties and Disclosure",
+    seoTitle: "Transfer Pricing UAE for SMEs: Related Parties & Disclosure",
+    seoDescription: "UAE transfer pricing for small and medium businesses: who is a related party or connected person, arm's length prices, owner salaries and what to disclose.",
     excerpt: "If you own several companies, pay yourself or relatives a salary, or lend between your businesses, UAE transfer pricing rules apply to you. Here is what arm's length means, who is related or connected, and what to file.",
     category: "Corporate Tax",
     readTime: "9 min read",
@@ -6743,6 +6763,8 @@ export const blogs = [
   // ── NEW CORPORATE TAX DEREGISTRATION IN THE UAE (2026-11-01) ───────────
   {
     title: "Corporate Tax Deregistration in the UAE: Deadline, Steps and Penalty",
+    seoTitle: "Corporate Tax Deregistration UAE: Deadline, Steps & Penalty",
+    seoDescription: "Closing a UAE company? Apply to deregister from Corporate Tax within 3 months. What the FTA needs first, the EmaraTax steps and the penalty for applying late.",
     excerpt: "Closing a company or stopping business for good means applying to deregister from Corporate Tax within 3 months. Here is what counts as cessation, what the FTA needs before it approves, the late penalty and the EmaraTax steps.",
     category: "Corporate Tax",
     readTime: "9 min read",
@@ -6885,6 +6907,8 @@ export const blogs = [
   // ── NEW VAT DEREGISTRATION IN THE UAE (2026-11-01) ─────────────────────
   {
     title: "VAT Deregistration in the UAE: Deadlines, Penalties and Steps",
+    seoTitle: "VAT Deregistration UAE: Deadline, Steps & Penalties",
+    seoDescription: "When you must or may cancel UAE VAT registration, the 20-business-day deadline, documents, EmaraTax steps, the final return and the late penalty.",
     excerpt: "Stopped trading, or taxable supplies under AED 187,500 for the last 12 months? You must apply to cancel your VAT registration. When it is mandatory or optional, the deadline, the penalty and the EmaraTax steps.",
     category: "VAT",
     readTime: "9 min read",
@@ -7035,6 +7059,8 @@ export const blogs = [
   // ── ARTICLE 1 ──────────────────────────────────────────────────
   {
     title: "Corporate Tax Registration Deadline UAE",
+    seoTitle: "Corporate Tax Registration Deadline UAE & AED 10,000 Penalty",
+    seoDescription: "Corporate Tax registration deadlines for every UAE business and individual, the AED 10,000 late penalty and the FTA waiver you can still use.",
     excerpt: "Miss the FTA registration deadline and face an automatic AED 10,000 penalty. Here are the exact deadlines for every entity type — and the current penalty waiver you can still use.",
     category: "Corporate Tax",
     readTime: "6 min read",
@@ -7151,75 +7177,165 @@ export const blogs = [
 
   // ── ARTICLE 3 ──────────────────────────────────────────────────
   {
-    title: "How to File VAT Return UAE — Step by Step",
-    excerpt: "A complete step-by-step guide to filing your UAE VAT return on EmaraTax — deadlines, boxes explained, common errors, and penalties to avoid.",
+    title: "How to File a VAT Return in the UAE: Every Box Explained",
+    seoTitle: "VAT Return Filing UAE: How to File, Box by Box",
+    seoDescription: "How to file a VAT return in the UAE on EmaraTax: what goes in boxes 1 to 14, the 28-day deadline, how to pay, nil returns and penalties. With an example.",
+    slug: "how-to-file-vat-return-uae-step-by-step",
+    excerpt: "How VAT filing works in the UAE, from logging in to EmaraTax to paying. What goes in each box of the VAT201 form, a worked example, the deadline, nil returns and the mistakes that lead to penalties.",
     category: "VAT",
-    readTime: "7 min read",
-    updated: "2026-12-23",
+    readTime: "9 min read",
+    updated: "2026-12-30",
     sections: [
       {
         type: "text",
-        heading: "VAT Return Filing — Overview",
-        body: "Every VAT-registered business in the UAE must file a VAT return with the Federal Tax Authority (FTA) at the end of each tax period. For most businesses, the tax period is quarterly. The return must be filed and any tax due must be paid within 28 days of the end of the tax period. VAT returns are filed exclusively through the EmaraTax portal at tax.gov.ae.",
+        heading: "The Short Answer",
+        body: "You file a UAE VAT return online, on the FTA's EmaraTax portal, using a form called VAT201. The return and the payment are both due by the 28th day after the end of your tax period. If that day is a weekend or a public holiday, the deadline moves to the next working day.\n\nThe form has three parts. You report VAT on your sales, then VAT on your costs, and EmaraTax works out the difference. If you collected more than you paid, you pay the difference to the FTA. If you paid more, you can carry the credit forward or ask for a refund.\n\nEvery VAT-registered business must file for every period, even if it had no sales.",
       },
       {
         type: "checklist",
-        heading: "Before You File — Prepare These",
+        heading: "UAE VAT Return Filing at a Glance",
         items: [
-          "All sales invoices issued during the period (output VAT)",
-          "All purchase invoices with valid VAT numbers (input VAT)",
-          "Import declarations / customs documents",
-          "Credit notes issued or received",
-          "Reverse charge records for imported services",
-          "Bank statements for reconciliation",
+          "Form: VAT201, on EmaraTax (eservices.tax.gov.ae)",
+          "Deadline: 28th day after the tax period ends, for both the return and the payment",
+          "How often: quarterly for most businesses, monthly for some; the FTA sets your periods",
+          "Currency: UAE dirhams, to the nearest fils",
+          "Late return: AED 1,000, or AED 2,000 if repeated within 24 months",
+          "Late payment: 14% a year on the unpaid tax, charged monthly (from 14 April 2026)",
+          "Records: keep invoices and working papers in case the FTA asks for them",
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "What to Prepare Before You File",
+        items: [
+          "Sales invoices and credit notes for the period, sorted by emirate",
+          "Purchase invoices that meet the tax invoice rules and show the supplier's TRN",
+          "Customs declarations for goods you imported",
+          "Invoices from foreign suppliers for services, for the reverse charge",
+          "Your VAT control account, reconciled to your bookkeeping",
+          "A list of costs on which VAT cannot be recovered, such as client entertainment",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "How to File a VAT Return on EmaraTax",
+        items: [
+          { title: "Log in", body: "Go to the EmaraTax portal and sign in with UAE Pass or your email and password. Choose the business you are filing for." },
+          { title: "Open the return", body: "In the VAT section, open the list of returns and pick the period that is due. Check the start and end dates before you continue." },
+          { title: "Fill in sales, boxes 1 to 8", body: "Enter net sales and VAT for each emirate, then the reverse charge, zero-rated sales, exempt sales and imports. The boxes are explained below." },
+          { title: "Fill in costs, boxes 9 to 11", body: "Enter the net value of your purchases and only the VAT you are allowed to recover." },
+          { title: "Check the net position, boxes 12 to 14", body: "EmaraTax calculates these. Compare them with your own books before you go further." },
+          { title: "Submit", body: "Answer the remaining questions, confirm the declaration and submit. Save the confirmation. If you are owed VAT, the form asks whether you want a refund or want to carry the credit forward." },
+          { title: "Pay", body: "Pay by card in EmaraTax, or by bank transfer to your GIBAN, which is your own payment number at the FTA. Allow time for a transfer to arrive, because the money must reach the FTA by the deadline." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "VAT Return Boxes 1 to 8: Sales and Other Outputs",
+        items: [
+          "Box 1, standard-rated supplies: sales at 5%, split into boxes 1a to 1g by emirate. Enter the net amount and the VAT",
+          "Box 2, tourist refunds: filled in by the system, only for shops in the Tax Refunds for Tourists Scheme",
+          "Box 3, reverse charge: services bought from abroad and other supplies where you account for the VAT yourself. Goods declared to customs do not go here",
+          "Box 4, zero-rated supplies: exports and other sales at 0%. Net amount only",
+          "Box 5, exempt supplies: for example most residential rent. Net amount only",
+          "Box 6, imported goods: filled in from customs declarations linked to your TRN, at 5%",
+          "Box 7, corrections to imports: use it only if box 6 is wrong or incomplete, and keep proof",
+          "Box 8, totals: added up by the system",
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "VAT Return Boxes 9 to 14: Costs and Net VAT",
+        items: [
+          "Box 9, standard-rated expenses: the net value of purchases on which you claim VAT, and the VAT you can recover",
+          "Box 10, reverse charge: the full net value of the supplies and imports in boxes 3, 6 and 7, and the part of that VAT you can recover",
+          "Box 11, totals: added up by the system",
+          "Box 12, total VAT due: everything from the sales side",
+          "Box 13, total VAT you can recover: everything from the costs side",
+          "Box 14, VAT payable: box 12 minus box 13. A positive figure is what you pay. A negative one is a credit",
         ],
       },
       {
         type: "text",
-        heading: "Step 1 — Log In to EmaraTax",
-        body: "Go to tax.gov.ae and log in to your EmaraTax account using your registered UAE Pass or username and password. Select your VAT registration (TRN) from the dashboard and click 'File Return' for the relevant tax period.",
-      },
-      {
-        type: "text",
-        heading: "Step 2 — Complete Boxes 1 to 8 (Sales / Output VAT)",
-        body: "Box 1: Enter the value of your standard-rated supplies (sales at 5% VAT) and the VAT due, split by emirate. Box 2 shows tax refunds provided to tourists and only applies to retailers in the Tax Refunds for Tourists Scheme. Box 3: Enter supplies subject to the reverse charge, such as imported services. Box 4: Enter zero-rated supplies (exports, international transport and other supplies taxed at 0%) — these are taxable but at 0%. Box 5: Enter any exempt supplies (subsequent supplies of residential property, local passenger transport, bare land) — no VAT charged and no input VAT recovery on related costs. Box 6 covers goods imported into the UAE, Box 7 any adjustments to those imports, and Box 8 totals your outputs.",
-      },
-      {
-        type: "text",
-        heading: "Step 3 — Complete Boxes 9 to 11 (Purchases / Input VAT)",
-        body: "Box 9: Enter your standard-rated expenses/purchases made during the period and the input VAT you are recovering. Box 10: Enter the recoverable VAT on supplies subject to the reverse charge — the input side of the reverse charge amounts you declared as outputs. Box 11 totals your inputs. Out-of-scope supplies are not reported in any box.",
-      },
-      {
-        type: "text",
-        heading: "Step 4 — Review the Net VAT Position",
-        body: "EmaraTax will automatically calculate your net VAT due (output VAT minus input VAT). If output exceeds input, you owe that amount to the FTA. If input exceeds output, you have a VAT credit — you may carry it forward to the next period or submit a refund request. Since 1 January 2026, a credit that you do not use or claim within five years from the end of the tax period in which it arose is normally lost. If the five years have already passed, or end during 2026, you can still claim or use the credit until 31 December 2026. Always cross-check the calculated figure against your own accounting records before submitting.",
-      },
-      {
-        type: "text",
-        heading: "Step 5 — Submit and Pay",
-        body: "Once you are satisfied the return is accurate, click 'Submit'. Payment of VAT due must reach the FTA within 28 days of the tax period end. You can pay through EmaraTax by Visa or Mastercard credit/debit card, or by bank transfer using your GIBAN and the payment reference number (the FTA no longer accepts e-Dirham). The payment deadline is the same as the filing deadline — you can file and pay on different days, but both must be done within the 28 days.",
+        heading: "Which Emirate Do You Report Sales In?",
+        body: "Box 1 asks for standard-rated sales by emirate. Use the emirate of the office or branch most closely connected with the sale, not the emirate where the customer lives. A company with one office in Sharjah reports its standard-rated sales under Sharjah, even when it sells to customers in Dubai.\n\nThere is a separate rule for large online sellers. If your e-commerce sales passed AED 100 million in a calendar year, you report those sales by the emirate where the customer receives them.\n\nThe split does not change how much VAT you pay, but a wrong split is still an error in the return.",
       },
       {
         type: "checklist",
-        heading: "Common Mistakes That Trigger FTA Penalties",
+        heading: "Worked Example: One Quarter",
         items: [
-          "Claiming input VAT on non-business expenses (e.g., entertainment, personal vehicles)",
-          "Missing the 28-day filing deadline — AED 1,000 first offence, AED 2,000 repeat",
-          "Failing to report reverse charge on imported services",
-          "Issuing non-compliant tax invoices (missing TRN, wrong VAT amount)",
-          "Errors in Box 5 (classifying standard-rated supplies as exempt)",
-          "Late payment penalty: 14% per annum from 14 April 2026 (Cabinet Decision No. 129 of 2025)",
+          "Sales at 5% from a Dubai office: AED 400,000, so box 1b shows VAT of AED 20,000",
+          "Exports at 0%: AED 100,000 in box 4, with no VAT",
+          "Software from a US supplier: AED 20,000 in box 3, with VAT of AED 1,000 under the reverse charge",
+          "Purchases with tax invoices: AED 150,000 in box 9, with VAT of AED 7,500",
+          "Client dinner of AED 2,000 plus AED 100 VAT: left out, because this VAT cannot be recovered",
+          "Box 10: the same software, AED 20,000 and AED 1,000 recoverable",
+          "Box 12, total VAT due: AED 21,000",
+          "Box 13, total VAT recoverable: AED 8,500",
+          "Box 14, to pay: AED 12,500",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Nil VAT Returns",
+        body: "If you had no sales, no purchases and no imports in the period, you still file. Enter 0 in the boxes and submit. A missed nil return carries the same penalty as any other missed return, which is AED 1,000 the first time.\n\nIf your business has stopped or your taxable sales have dropped well below the threshold, look at VAT deregistration instead of filing nil returns for years. You must keep filing until the FTA approves it.",
+      },
+      {
+        type: "text",
+        heading: "If You Are Owed VAT",
+        body: "When box 14 is negative, you can carry the credit into the next return or apply for a VAT refund on form VAT311. New exporters and businesses with large start-up costs are often in this position.\n\nThere is now a time limit. Since 1 January 2026, a credit that you do not use or claim within five years from the end of the tax period in which it arose is normally lost.",
+      },
+      {
+        type: "text",
+        heading: "Correcting a Mistake in a Past Return",
+        body: "If the mistake changed the tax due by AED 10,000 or less, you can normally correct it in the return for the period in which you found it. If it is more, you must make a voluntary disclosure within 20 business days of becoming aware of it. An error with no effect on the tax due has its own rules, so check before you file again.\n\nPurchase invoices are different. If you simply missed one, you may be able to claim it in a later return. Our guide on a missed invoice in a VAT return explains the time limits.",
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes That Lead to Penalties",
+        items: [
+          "Claiming VAT on client entertainment, or on cars that staff can use privately",
+          "Leaving out the reverse charge on foreign software, advertising and consultants",
+          "Putting imported goods in box 3 when customs has already placed them in box 6",
+          "Mixing up exempt sales (box 5) and zero-rated sales (box 4)",
+          "Claiming VAT without a valid tax invoice",
+          "Filing on time but paying late: these are two separate penalties",
+          "Assuming that no business means no return",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "When is my VAT return due in the UAE?", body: "By the 28th day after your tax period ends. For the quarter ending 31 December 2026, that is 28 January 2027. Weekends and public holidays move it to the next working day." },
+          { title: "Can I file a VAT return online myself?", body: "Yes. EmaraTax is open to the business owner or an authorised person, and there is no FTA fee for filing. Many businesses use an accountant because the work is in the reconciliation, not the form." },
+          { title: "Do I file VAT returns monthly or quarterly in Dubai?", body: "The FTA decides when it registers you. Most businesses file every three months. Some larger businesses file every month. Your periods are shown in EmaraTax, and they are the same whichever emirate you are in." },
+          { title: "How do I pay my VAT return?", body: "By Visa or Mastercard inside EmaraTax, or by bank transfer to your GIBAN. The payment must arrive by the filing deadline." },
+          { title: "What is VAT201?", body: "It is the name of the UAE VAT return form in EmaraTax. VAT311 is the refund form and VAT211 is the voluntary disclosure form." },
+          { title: "What goes in box 9 of the VAT return?", body: "The net value of purchases at 5% on which you claim VAT, and the VAT you can recover on them. Leave out costs on which VAT cannot be recovered, salaries, and purchases with no VAT." },
+          { title: "Can I change a VAT return after I submit it?", body: "Not directly. You correct it in the next return or through a voluntary disclosure, depending on the amount." },
+          { title: "What is the penalty for filing a VAT return late?", body: "AED 1,000 for the first time and AED 2,000 if it happens again within 24 months. Tax paid late is charged at 14% a year on top." },
+          { title: "How much does VAT return filing cost in the UAE?", body: "The FTA charges nothing. If you want someone to do it, Marifah files four quarterly returns for AED 1,599." },
+        ],
+      },
+      {
+        type: "links",
+        heading: "Official Documents and Useful Pages",
+        items: [
+          { title: "FTA VAT Returns User Guide", body: "The FTA's own explanation of each box.", href: "https://tax.gov.ae/DataFolder/Files/Pdf/VAT%20Returns%20User%20GuideEnglishV40%2015%2008%202021%20SEP2021.pdf" },
+          { title: "VAT return due date calculator", body: "Your exact deadline, moved for weekends and public holidays.", href: "/services/vat-return-filing" },
+          { title: "Tax penalty calculator", body: "The penalty for a late return or a late payment.", href: "/uae-tax-penalty-calculator" },
         ],
       },
       {
         type: "alert",
-        heading: "Nil Returns — Do Not Skip",
-        body: "Even if you made no sales and no purchases in a quarter, you must still file a nil VAT return before the deadline. Failing to file a nil return carries the same AED 1,000 penalty as missing any other return.",
+        heading: "Checked Against FTA Guidance",
+        body: "The boxes follow the FTA's VAT Returns User Guide and its EmaraTax manuals. Penalties are those in Cabinet Decision No. 129 of 2025, in force since 14 April 2026. Position as of 30 December 2026. This is general information, not advice on your own return.",
       },
       {
         type: "cta",
-        heading: "Let Marifah Handle Your VAT Filing",
-        body: "Our team prepares and submits accurate VAT returns on your behalf — every quarter, on time, with full reconciliation. Never miss an FTA deadline again. Contact us for a free consultation.",
+        heading: "Want Your VAT Returns Done for You?",
+        body: "We reconcile your sales and purchases, check every claim, prepare the VAT201 and file it on EmaraTax before the deadline. Four quarterly returns cost AED 1,599. Contact us for a free consultation.",
       },
     ],
   },
@@ -7227,6 +7343,8 @@ export const blogs = [
   // ── ARTICLE 4 ──────────────────────────────────────────────────
   {
     title: "Free Zone Corporate Tax UAE — Complete Guide",
+    seoTitle: "Free Zone Corporate Tax UAE: 0% Rate, Conditions & Filing",
+    seoDescription: "Free zone companies are not automatically exempt from UAE Corporate Tax. The conditions for the 0% rate, qualifying activities, audit rule and filing.",
     excerpt: "Free zone companies are NOT automatically exempt from UAE Corporate Tax. Here is the complete guide to Qualifying Free Zone Person (QFZP) status, the conditions, and what happens if you fail.",
     category: "Corporate Tax",
     readTime: "8 min read",
@@ -7363,6 +7481,8 @@ export const blogs = [
   // ── ARTICLE 6 ──────────────────────────────────────────────────
   {
     title: "UAE Corporate Tax for Small Business — Complete Guide",
+    seoTitle: "UAE Corporate Tax for Small Business: Rates & 0% Relief",
+    seoDescription: "What small businesses in the UAE pay in Corporate Tax, how Small Business Relief brings it to 0% up to AED 3 million revenue, and what you must still file.",
     slug: "uae-corporate-tax-for-small-business-complete-guide-2025",
     excerpt: "Small Business Relief allows eligible UAE businesses to pay 0% Corporate Tax. Here is who qualifies, how to elect it, and what changes after 31 December 2029.",
     category: "Corporate Tax",
@@ -7421,6 +7541,7 @@ export const blogs = [
   // ── ARTICLE 7 ──────────────────────────────────────────────────
   {
     title: "Penalty for Late VAT Registration UAE",
+    seoDescription: "Late VAT registration in the UAE costs AED 10,000, plus VAT due from the date you should have registered. How the FTA works it out and how to limit it.",
     excerpt: "Late VAT registration in the UAE carries an automatic AED 10,000 penalty — plus retroactive VAT liability. Here is exactly what the FTA charges, and how to avoid it.",
     category: "VAT",
     readTime: "5 min read",
@@ -7691,77 +7812,138 @@ export const blogs = [
 
   // ── ARTICLE 11 ──────────────────────────────────────────────────
   {
-    title: "UAE Corporate Tax Return Filing — Step by Step",
-    excerpt: "Your Corporate Tax return must be filed within 9 months of your financial year-end. Here is exactly how to file on EmaraTax — boxes explained, deadlines, and common mistakes to avoid.",
+    title: "How to File a Corporate Tax Return in the UAE: Step by Step",
+    seoTitle: "Corporate Tax Return UAE: How to File, Step by Step",
+    seoDescription: "How to file a Corporate Tax return in the UAE on EmaraTax: the 9-month deadline, what each part of the form asks, documents, payment and late penalties.",
+    slug: "uae-corporate-tax-return-filing-step-by-step",
+    excerpt: "Corporate Tax filing in the UAE, explained in order: when the return is due, what to prepare, what each part of the EmaraTax form asks for, how the tax is worked out and how to pay.",
     category: "Corporate Tax",
-    readTime: "7 min read",
-    updated: "2026-12-23",
+    readTime: "9 min read",
+    updated: "2026-12-30",
     sections: [
       {
         type: "text",
-        heading: "What is a Corporate Tax Return?",
-        body: "A Corporate Tax return is the annual declaration you file with the Federal Tax Authority (FTA) declaring your taxable income, allowable deductions, and the Corporate Tax amount due for a financial year. Every UAE business that has registered for Corporate Tax must file a return — even if the tax owed is zero. The return is filed exclusively through the EmaraTax portal at tax.gov.ae.",
-      },
-      {
-        type: "text",
-        heading: "Filing Deadline — 9 Months from Year-End",
-        body: "You must file your Corporate Tax return and pay any tax due within 9 months from the end of your financial year. For example: if your financial year ends on 31 December, your return is due by 30 September of the next year. If your year ends on 31 March, your return is due by 31 December of the same year. There is no general extension (the FTA can direct a different date, but has only done so in specific cases it has announced) — late filing triggers a fixed AED 500 penalty per month for the first 12 months, and AED 1,000 per month thereafter.",
+        heading: "The Short Answer",
+        body: "Every business registered for UAE Corporate Tax files one return for each tax period, on the FTA's EmaraTax portal. The return and the payment are both due within 9 months of the end of the period. For a year ending 31 December 2026, that is 30 September 2027.\n\nYou start from the profit in your financial statements, make the adjustments the law requires, choose any reliefs, and EmaraTax works out the tax. The rate is 0% on the first AED 375,000 of taxable income and 9% on the rest.\n\nYou must file even if you made a loss, owe no tax or choose Small Business Relief.",
       },
       {
         type: "checklist",
-        heading: "What You Need Before Filing",
+        heading: "Corporate Tax Return Deadlines",
         items: [
-          "Audited or management financial statements for the full tax year",
-          "Trial balance and general ledger",
-          "List of related party transactions (transfer pricing disclosure)",
-          "Details of exempt income (dividends, capital gains under Participation Exemption)",
-          "Depreciation schedule and fixed asset register",
-          "Loan agreements (to check the interest limitation rules)",
-          "Free zone income breakdown (qualifying vs non-qualifying) if applicable",
+          "Year ending 31 December 2026: file and pay by 30 September 2027",
+          "Year ending 31 March 2027: file and pay by 31 December 2027",
+          "Year ending 30 June 2027: file and pay by 31 March 2028",
+          "Year ending 30 September 2027: file and pay by 30 June 2028",
+          "Individuals in business: calendar year, so file and pay by 30 September of the next year",
+          "Extension: there is no general extension. The FTA can set a different date only in specific cases",
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Documents You Need",
+        items: [
+          "Financial statements for the full tax period, audited if the law requires it",
+          "Trial balance and general ledger, to support the adjustments",
+          "Details of fines, donations and entertainment costs",
+          "Dividends, share sales and any other exempt income",
+          "Loans and interest, including loans from owners and related companies",
+          "Transactions with related parties and connected persons, such as directors' pay",
+          "Tax losses brought forward from earlier returns",
+          "For free zone companies: income split between qualifying and other income",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "What Each Part of the Return Asks For",
+        items: [
+          { title: "Part A: Taxable Person information", body: "Your details, tax period and status. Your answers decide which later parts appear, so update your EmaraTax profile first. A free zone company states here whether it is a Qualifying Free Zone Person." },
+          { title: "Part B: Elections", body: "Choices that change how you are taxed. Small Business Relief is chosen here. So are the realisation basis for gains and the transitional rules, which are decided in the first return. Read each question carefully, because some choices are hard to reverse." },
+          { title: "Part C: Accounting schedule", body: "Figures from your financial statements, including income, costs, assets and liabilities. You also state whether the accounts are audited and by whom." },
+          { title: "Part D: Accounting adjustments and exempt income", body: "Adjustments for unrealised gains and losses where the realisation basis was chosen, and income that is exempt, such as dividends from UAE companies." },
+          { title: "Part E: Reliefs", body: "Transfers within a Qualifying Group and Business Restructuring Relief. Most small companies have nothing to enter." },
+          { title: "Part F: Other adjustments", body: "Costs that are not deductible, half of client entertainment, the interest limit, and transfer pricing adjustments." },
+          { title: "Part G: Tax liability and tax credits", body: "Losses brought forward are used here, up to 75% of taxable income. The system then applies the rates and any foreign tax credit." },
+          { title: "Part H: Review and declaration", body: "You review the figures, confirm they are correct and submit. Extra schedules, such as the one for related parties, are filled in where your answers require them." },
         ],
       },
       {
         type: "text",
-        heading: "Step 1 — Log in to EmaraTax",
-        body: "Go to tax.gov.ae and log in using your registered credentials. From the dashboard, select your business entity and click 'Corporate Tax' from the left-hand menu. You will see your registered tax periods listed. Click on the relevant period to begin your return.",
-      },
-      {
-        type: "text",
-        heading: "Step 2 — Enter Your Financial Data",
-        body: "The return has several sections. You will enter your accounting profit or loss as per your financial statements, then make adjustments for: non-deductible expenses (entertainment above 50%, personal expenses, fines), exempt income (qualifying dividends, capital gains), and prior-year tax losses if you are carrying them forward. The system calculates your taxable income automatically.",
-      },
-      {
-        type: "text",
-        heading: "Step 3 — Apply Reliefs and Exemptions",
-        body: "At this stage you elect any available reliefs. Small Business Relief (SBR) is available if your revenue does not exceed AED 3 million and the tax period ends on or before 31 December 2029 — electing SBR treats your taxable income as nil. Free Zone Persons must confirm their Qualifying Free Zone Person (QFZP) status and separately declare qualifying vs non-qualifying income. Participation Exemption applies to dividends and capital gains from qualifying shareholdings.",
-      },
-      {
-        type: "text",
-        heading: "Step 4 — Calculate and Pay",
-        body: "Once all data is entered, EmaraTax calculates your tax liability. 0% applies on taxable income up to AED 375,000. 9% applies on income above AED 375,000. Any tax due must be paid within the same 9-month window as the return. Payment is made by bank transfer using your GIBAN or by credit/debit card through EmaraTax. There is no instalment option under the standard regime.",
+        heading: "If You Choose Small Business Relief",
+        body: "Businesses with revenue of AED 3 million or less in this and every earlier tax period can choose the relief if they are UAE resident, and if the period ends on or before 31 December 2029. The form becomes much shorter, because your taxable income is treated as nil.\n\nThere is a cost to consider. A loss made in a year in which you choose the relief cannot be carried forward. A new business that expects large early losses may be better off without it. Qualifying Free Zone Persons cannot choose it.",
       },
       {
         type: "checklist",
-        heading: "Most Common Filing Mistakes",
+        heading: "Worked Example: From Profit to Tax",
         items: [
-          "Filing late — the 9-month deadline is fixed unless the FTA directs otherwise in specific cases",
-          "Not electing Small Business Relief when eligible",
-          "Claiming 100% of entertainment expenses (only 50% is deductible)",
-          "Not checking the interest cap when net interest expense is above AED 12 million",
-          "Missing related party disclosures — FTA can impose penalties for incomplete transfer pricing documentation",
-          "Free zone companies filing as mainland — losing QFZP status unnecessarily",
-          "Forgetting to carry forward prior-year losses in the return",
+          "Accounting profit for the year: AED 900,000 on revenue of AED 5,000,000",
+          "Add back a traffic and licence fine: AED 10,000",
+          "Add back half of client entertainment of AED 40,000: AED 20,000",
+          "Take out a dividend from a UAE company: AED 80,000",
+          "Taxable income before losses: AED 850,000",
+          "Loss brought forward and used: AED 100,000 (the limit would be 75%, or AED 637,500)",
+          "Taxable income: AED 750,000",
+          "Corporate Tax: 9% of AED 375,000 = AED 33,750",
+        ],
+      },
+      {
+        type: "text",
+        heading: "How to Pay",
+        body: "You can pay by Visa or Mastercard in EmaraTax, or by bank transfer to your GIBAN, which is your own payment number at the FTA. The money must arrive by the same 9-month deadline. There is no standard instalment plan.\n\nPaying is a separate step from filing. A return submitted on time does not protect you from the late payment penalty.",
+      },
+      {
+        type: "checklist",
+        heading: "Penalties for Filing or Paying Late",
+        items: [
+          "Late return: AED 500 for each month or part of a month in the first 12 months, then AED 1,000 a month",
+          "Late payment: 14% a year on the unpaid tax, charged monthly",
+          "Late registration: AED 10,000",
+          "Waiver: the AED 10,000 registration penalty can be cancelled if you file your first return within 7 months of the end of your first tax period",
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Filing Mistakes",
+        items: [
+          "Forgetting to choose Small Business Relief when you qualify, or choosing it and losing a useful loss",
+          "Claiming all client entertainment instead of 50%",
+          "Deducting an owner's pay above market value, or an owner's drawings in a sole establishment",
+          "Leaving out related party transactions that must be disclosed",
+          "Filing as a Qualifying Free Zone Person without audited accounts",
+          "Using figures that do not match the VAT returns for the same period",
+          "Waiting until September to start the bookkeeping",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "When is the Corporate Tax return due in the UAE?", body: "Within 9 months of the end of your tax period. A business with a calendar year files by 30 September of the next year." },
+          { title: "Do I have to file a Corporate Tax return if there is no profit?", body: "Yes. Every registered business files, including one with a loss or no activity. Filing the loss return is also what lets you use the loss later." },
+          { title: "Can I file a Corporate Tax return myself?", body: "Yes, on EmaraTax. You need complete financial statements first. Many owners ask a professional because the adjustments and elections decide how much tax is due." },
+          { title: "How do I file Corporate Tax in Dubai?", body: "In the same way as in any emirate, because Corporate Tax is federal. Log in to EmaraTax, open the Corporate Tax section, choose the tax period and complete the return." },
+          { title: "Do I need audited accounts to file?", body: "Only in some cases: revenue above AED 50 million, a Qualifying Free Zone Person, or a tax group. Your free zone may ask for an audit for licence renewal as well." },
+          { title: "Can I correct a Corporate Tax return after filing?", body: "Yes, through a voluntary disclosure or a later return, depending on the size and type of the error. Acting before the FTA finds it keeps the penalty lower." },
+          { title: "How much does Corporate Tax return filing cost?", body: "The FTA does not charge for filing. Marifah prepares and files the return for a flat fee of AED 1,999." },
+        ],
+      },
+      {
+        type: "links",
+        heading: "Official Documents and Useful Pages",
+        items: [
+          { title: "FTA Corporate Tax Guide: Tax Returns (CTGTXR1)", body: "The FTA's guide to every part and schedule of the return.", href: "https://www.tax.gov.ae/Datafolder/Files/Guides/CT/CT-Returns-EN-11-11-2024.pdf" },
+          { title: "Corporate Tax calculator", body: "Estimate the tax and your deadline before you start.", href: "/corporate-tax-calculator-uae" },
+          { title: "Corporate Tax return filing service", body: "What we check and what we need from you.", href: "/corporate-tax-return-filing-uae" },
         ],
       },
       {
         type: "alert",
-        heading: "Penalty for Late Filing",
-        body: "Filing your Corporate Tax return even one day late triggers an automatic AED 500 per month penalty for the first 12 months, then AED 1,000 per month. Separately, late payment of any tax due attracts a monthly penalty at 14% per annum under Cabinet Decision No. 75 of 2023, which has applied to Corporate Tax since 1 August 2023. Both penalties run simultaneously — there is no grace period.",
+        heading: "Checked Against FTA Guidance",
+        body: "The parts of the return follow the FTA's Tax Returns guide (CTGTXR1). The FTA can change the form between tax periods. Position as of 30 December 2026. This is general information, not advice on your own return.",
       },
       {
         type: "cta",
         heading: "Need Help Filing Your Corporate Tax Return?",
-        body: "Marifah Tax Advisory prepares and files UAE Corporate Tax returns accurately and on time. We handle the full return — from financial data extraction to EmaraTax submission. Contact us for a free consultation.",
+        body: "We check your accounts, work out the adjustments and reliefs, go through the figures with you and file on EmaraTax before the deadline. Flat fee of AED 1,999. Contact us for a free consultation.",
       },
     ],
   },

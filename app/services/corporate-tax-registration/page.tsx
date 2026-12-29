@@ -91,8 +91,8 @@ const config: LandingConfig = {
 
 export const metadata = landingMetadata(
   config,
-  "Corporate Tax Registration UAE | AED 499 Flat Fee | Marifah Tax Advisory",
-  "UAE Corporate Tax registration for AED 499: eligibility check, EmaraTax application and your Corporate Tax Registration Number. Deadlines, documents and the AED 10,000 penalty explained.",
+  "Corporate Tax Registration UAE & Dubai | AED 499 | Marifah",
+  "Corporate Tax registration in the UAE for AED 499. We apply on EmaraTax and get your registration number. Documents, deadlines and the AED 10,000 penalty.",
 );
 
 export default function Page() {

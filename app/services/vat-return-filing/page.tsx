@@ -93,8 +93,8 @@ const config: LandingConfig = {
 
 export const metadata = landingMetadata(
   config,
-  "VAT Return Filing UAE | 4 Quarters for AED 1,599 | Marifah Tax Advisory",
-  "UAE VAT return filing: sales and purchase reconciliation, input VAT checks and VAT201 submission on EmaraTax before the 28-day deadline. Four quarterly returns for AED 1,599.",
+  "VAT Return Filing Services UAE & Dubai | AED 1,599 a Year",
+  "VAT return filing services in Dubai and the UAE. We reconcile, check input VAT and file on EmaraTax before the 28-day deadline. Four returns, AED 1,599.",
 );
 
 export default function Page() {

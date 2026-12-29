@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { SiteApp } from "@/components/site-app";
 import { blogs, blogSlug, findBlog } from "@/lib/blog-data";
 import type { BlogPost } from "@/components/content/types";
+import { toBlocks } from "@/components/content/article-blocks";
 
 export const dynamicParams = false;
 
@@ -39,7 +40,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     headline: blog.title,
     description: blog.excerpt,
     url: `https://www.marifahtax.com/blog/${slug}`,
-    ...(cover?.src ? { image: cover.src } : {}),
+    ...(cover?.src ? { image: cover.src.startsWith("/") ? `https://www.marifahtax.com${cover.src}` : cover.src } : {}),
     ...(updated ? { dateModified: updated } : {}),
     author: { "@type": "Organization", name: "Marifah Tax Advisory" },
     publisher: { "@id": "https://www.marifahtax.com/#organization" },
@@ -53,8 +54,17 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       { "@type": "ListItem", position: 3, name: blog.title, item: `https://www.marifahtax.com/blog/${slug}` },
     ],
   };
+  const questions = toBlocks((blog as BlogPost).sections ?? []).flatMap((b) => (b.kind === "faq" ? b.items : []));
+  const faqSchema = questions.length
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: questions.map((q) => ({ "@type": "Question", name: q.title, acceptedAnswer: { "@type": "Answer", text: q.body } })),
+      }
+    : null;
   return (
     <>
+      {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbs) }} />
       <SiteApp initialBlogSlug={slug} />

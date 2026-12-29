@@ -16,6 +16,8 @@ export type LandingConfig = {
   included: string[];
   helpTitle: string;
   help: { title: string; body: string }[];
+  /** Extra written sections, shown after "How we help". [label](/path) links work here. */
+  sections?: { title: string; paragraphs: string[] }[];
   table?: { title: string; columns: [string, string]; rows: [string, string][]; note?: string };
   pricing: { label: string; price: string; buyOnline?: boolean }[];
   pricingNote?: string;

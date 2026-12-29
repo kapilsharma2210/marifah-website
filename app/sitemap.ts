@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { blogs, blogSlug } from "@/lib/blog-data";
 import { servicePages } from "@/lib/site-pages";
 import { SERVICE_DETAIL_PAGES } from "@/lib/service-menu";
+import { GUIDES } from "@/lib/guides";
 
 // Generated at build time: every page, service and blog article is listed automatically,
 // so new articles added to lib/blog-data.ts appear here with no manual editing.
@@ -30,6 +31,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/blog`, changeFrequency: "weekly", priority: 0.8 },
   ];
 
+  // Standalone tools and topic pages from lib/guides.ts
+  const guides: MetadataRoute.Sitemap = [
+    { url: `${BASE}/uae-tax-tools`, changeFrequency: "monthly", priority: 0.8 },
+    ...GUIDES.filter((g) => g.inSitemap).map((g) => ({
+      url: `${BASE}${g.href}`,
+      lastModified: new Date("2026-12-30"),
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    })),
+  ];
+
   const services: MetadataRoute.Sitemap = Object.keys(servicePages).map((slug) => ({
     url: `${BASE}/services/${slug}`,
     changeFrequency: "monthly",
@@ -53,5 +65,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     };
   });
 
-  return [...pages, ...services, ...serviceDetails, ...articles];
+  return [...pages, ...guides, ...services, ...serviceDetails, ...articles];
 }

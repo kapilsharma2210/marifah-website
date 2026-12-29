@@ -82,8 +82,8 @@ const config: LandingConfig = {
 
 export const metadata = landingMetadata(
   config,
-  "Accounting Review UAE | Books Health Check & Tax Readiness | Marifah",
-  "An independent review of your books: reconciliations, VAT returns against your accounts, Corporate Tax readiness and a clear report of what to fix before it becomes an FTA penalty.",
+  "Accounting Review Services UAE | Books Health Check | Marifah",
+  "A review of your books: reconciliations, VAT returns checked against your accounts, Corporate Tax readiness and a clear list of what to fix.",
 );
 
 export default function Page() {

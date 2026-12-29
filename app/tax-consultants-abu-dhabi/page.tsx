@@ -45,6 +45,29 @@ const config: LandingConfig = {
       body: "Monthly books, reconciliations and financial statements so your VAT and Corporate Tax returns are accurate and your records are ready for an audit.",
     },
   ],
+  sections: [
+    {
+      title: "VAT Consultants for Abu Dhabi Businesses",
+      paragraphs: [
+        "We handle VAT registration and quarterly returns for contractors, suppliers and service companies, and answer questions such as when to invoice VAT on long contracts and retention payments.",
+        "The VAT return asks for standard-rated sales by emirate. A business whose only office is in Abu Dhabi, Al Ain or Al Dhafra reports them in the Abu Dhabi box, wherever in the UAE the customer is. See [each box of the VAT return](/blog/how-to-file-vat-return-uae-step-by-step), or read about [selling to clients abroad](/blog/vat-on-export-of-services-uae).",
+      ],
+    },
+    {
+      title: "Which Abu Dhabi Free Zones Are Designated Zones for VAT?",
+      paragraphs: [
+        "The Cabinet's list for Abu Dhabi includes the Free Trade Zone of Khalifa Port, Khalifa Industrial Zone, Abu Dhabi Airport Free Zone and Al Ain International Airport Free Zone. Certain sales of goods in these areas can fall outside UAE VAT.",
+        "ADGM, Masdar City and twofour54 are not on that list. A consultancy or technology company there follows the normal VAT rules, the same as a mainland company.",
+      ],
+    },
+    {
+      title: "Corporate Tax in ADGM, Masdar City and KEZAD",
+      paragraphs: [
+        "A free zone licence does not remove Corporate Tax. A company in ADGM, Masdar City or KEZAD registers and files every year, and pays 0% only on qualifying income if it is a [Qualifying Free Zone Person](/blog/qualifying-free-zone-person-checklist-de-minimis-uae). Ordinary consulting and software income usually does not qualify.",
+        "An ADGM holding company is a taxable person too. Dividends from UAE companies are exempt, but the company still files a return. Our guide to [Corporate Tax for holding companies](/blog/uae-corporate-tax-holding-companies) covers the details, and the [Corporate Tax calculator](/corporate-tax-calculator-uae) gives a quick estimate.",
+      ],
+    },
+  ],
   table: {
     title: "Abu Dhabi Businesses: Same Federal Tax Rules",
     columns: ["Your business", "What applies"],
@@ -66,6 +89,14 @@ const config: LandingConfig = {
   ],
   showBuyRegistration: true,
   faqs: [
+    {
+      q: "How much does a tax consultant in Abu Dhabi cost?",
+      a: "Our prices are fixed: AED 499 for Corporate Tax registration, AED 1,999 for a Corporate Tax return, AED 799 for VAT registration and AED 1,599 for four quarterly VAT returns. The first consultation is free.",
+    },
+    {
+      q: "Can you file the VAT return for my Abu Dhabi company?",
+      a: "Yes. We reconcile your sales and purchases, prepare the VAT201 form and file it on EmaraTax before the 28-day deadline. You review the figures before anything is submitted.",
+    },
     {
       q: "Is Corporate Tax different in Abu Dhabi?",
       a: "No. UAE Corporate Tax is a federal tax administered by the Federal Tax Authority, so the same 0% and 9% rates, registration rules and filing deadlines apply in Abu Dhabi as in every other emirate.",
@@ -95,7 +126,7 @@ const config: LandingConfig = {
 
 export const metadata = landingMetadata(
   config,
-  "Tax Consultants in Abu Dhabi | Corporate Tax & VAT | Marifah Tax Advisory",
+  "Tax Consultants in Abu Dhabi | VAT & Corporate Tax | Marifah",
   "Corporate Tax registration (AED 499), return filing (AED 1,999), VAT and accounting for Abu Dhabi mainland, ADGM, KEZAD and Masdar City businesses.",
 );
 

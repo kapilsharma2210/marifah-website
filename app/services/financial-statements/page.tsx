@@ -86,8 +86,8 @@ const config: LandingConfig = {
 
 export const metadata = landingMetadata(
   config,
-  "Financial Statements Preparation UAE | IFRS & Audit Ready | Marifah",
-  "Year-end financial statements under IFRS or IFRS for SMEs, ready for your auditor and your UAE Corporate Tax return. Which standard applies and when an audit is required.",
+  "Financial Statements Preparation UAE | IFRS | Marifah",
+  "Year-end financial statements for UAE companies under IFRS or IFRS for SMEs, ready for your auditor and your Corporate Tax return.",
 );
 
 export default function Page() {

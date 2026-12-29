@@ -86,8 +86,8 @@ const config: LandingConfig = {
 
 export const metadata = landingMetadata(
   config,
-  "VAT Refund UAE | Claim Excess Input VAT (VAT311) | Marifah Tax Advisory",
-  "Claim your UAE VAT refund before credits expire: five-year limit, the 31 December 2026 deadline for older credits, VAT311 on EmaraTax and how long the FTA takes to decide.",
+  "VAT Refund Services UAE: Claim Excess Input VAT | Marifah",
+  "Claim your UAE VAT refund before the five-year limit. We prepare form VAT311 and the documents, submit on EmaraTax and answer the FTA's questions.",
 );
 
 export default function Page() {

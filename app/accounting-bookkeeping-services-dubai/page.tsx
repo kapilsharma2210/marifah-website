@@ -97,8 +97,8 @@ const config: LandingConfig = {
 
 export const metadata = landingMetadata(
   config,
-  "Accounting & Bookkeeping Services Dubai | From AED 4,499 | Marifah Tax Advisory",
-  "Monthly bookkeeping, bank reconciliations, financial statements and MIS reports for Dubai businesses, with books ready for VAT and Corporate Tax. From AED 4,499.",
+  "Accounting & Bookkeeping Services Dubai, UAE | Marifah",
+  "Monthly bookkeeping and accounting for Dubai businesses from AED 4,499: reconciliations, financial statements and books ready for VAT and Corporate Tax.",
 );
 
 export default function Page() {
