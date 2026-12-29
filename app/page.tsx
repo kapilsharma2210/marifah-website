@@ -23,7 +23,7 @@ const faqSchema = {
                   "name": "How long does VAT registration take in the UAE?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "VAT registration in the UAE typically takes 3 to 5 working days when all documents are correctly submitted to the Federal Tax Authority (FTA) via the EmaraTax portal. Marifah Tax Advisory completes VAT registrations within this timeframe and handles the entire process on your behalf."
+                    "text": "The Federal Tax Authority (FTA) takes up to 20 business days to process a complete VAT registration application on EmaraTax. Marifah Tax Advisory prepares the documents, submits the application and answers the FTA's questions on your behalf."
                   }
                 },
                 {

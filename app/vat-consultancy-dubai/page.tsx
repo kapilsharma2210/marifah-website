@@ -31,7 +31,7 @@ const steps = [
   { step: "01", title: "Free Consultation", desc: "We review your business turnover and confirm whether mandatory or voluntary registration applies." },
   { step: "02", title: "Document Collection", desc: "Trade Licence, MOA, bank account details, Emirates ID, and 12-month turnover summary." },
   { step: "03", title: "FTA Application", desc: "We submit your registration on EmaraTax, answer any FTA queries, and track the application." },
-  { step: "04", title: "TRN Issued (Day 3–5)", desc: "Your Tax Registration Number is issued. You are now legally VAT-registered in the UAE." },
+  { step: "04", title: "TRN Issued", desc: "The FTA processes a complete application within 20 business days. Your Tax Registration Number is issued. You are now legally VAT-registered in the UAE." },
 ];
 
 const penalties = [
@@ -45,7 +45,7 @@ const penalties = [
 
 const faqs = [
   { q: "What is the VAT registration threshold in UAE?", a: "AED 375,000 in taxable turnover in the previous 12 months triggers mandatory VAT registration. Voluntary registration is possible above AED 187,500." },
-  { q: "How long does VAT registration take?", a: "3–5 working days when documents are correctly submitted. We manage the full process end to end." },
+  { q: "How long does VAT registration take?", a: "The FTA lists a processing time of 20 business days from a complete application, and some approvals come sooner. We manage the full process end to end." },
   { q: "What is a Tax Registration Number (TRN)?", a: "A TRN is your unique 15-digit VAT identification number issued by the FTA. You must show it on your VAT returns and tax invoices. Your customers need a valid tax invoice to recover the VAT you charge them." },
   { q: "Can I claim back VAT paid on business expenses?", a: "Yes. Input VAT on business expenses can be offset against output VAT you collect. This is calculated in your VAT return. We ensure you claim every dirham you are entitled to." },
   { q: "Do free zone companies pay UAE VAT?", a: "Yes. Free zone companies follow the same VAT registration rules as mainland companies. In a Designated Zone, some sales of goods can be treated as made outside the UAE if strict conditions are met. Services supplied there are generally treated as made in the UAE." },
@@ -156,7 +156,7 @@ export default function VATConsultancyDubai() {
           <h2 className="text-xs font-bold tracking-widest uppercase text-gold mb-5">How We Help</h2>
           <div className="space-y-4">
             {[
-              { title: "VAT Registration (TRN)", body: "We obtain your Tax Registration Number from the FTA — typically within 3–5 working days. We handle document preparation, EmaraTax submission, and follow-up." },
+              { title: "VAT Registration (TRN)", body: "We obtain your Tax Registration Number from the FTA, which processes complete applications within 20 business days. We handle document preparation, EmaraTax submission, and follow-up." },
               { title: "Quarterly VAT Return Filing", body: "Accurate input/output VAT reconciliation and timely return submission before every FTA deadline. You get a summary report after every filing." },
               { title: "VAT Advisory & Consultancy", body: "Not sure which supplies are zero-rated vs exempt? We advise on VAT treatment for your specific business — retail, real estate, healthcare, export." },
               { title: "VAT Deregistration", body: "If you stop making taxable supplies, your turnover drops below the AED 187,500 voluntary threshold, or you qualify to deregister voluntarily below AED 375,000, we manage the deregistration application and final VAT return with the FTA." },

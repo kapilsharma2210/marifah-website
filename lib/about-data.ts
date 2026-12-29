@@ -75,7 +75,7 @@ export const about = {
     "Experienced tax and accounting professionals",
     "Every filing prepared and reviewed by our professionals",
     "Transparent pricing — no hidden charges",
-    "Fast turnaround — registrations done in days",
+    "Fast turnaround — registrations prepared and submitted promptly",
     "Dedicated support — we answer your calls and emails",
     "Serving 2000+ businesses across the UAE",
   ],
@@ -94,7 +94,7 @@ export const about = {
   faq: [
     { title: "Do you work with businesses in every Emirate?", body: "Yes. We serve mainland and free zone businesses across all seven Emirates, and the whole process can be completed online." },
     { title: "How much do your services cost?", body: "Our fees are flat and published on our Packages page — for example, Corporate Tax registration from AED 499 and VAT registration from AED 799. There are no hidden charges." },
-    { title: "How quickly can you start?", body: "Right after your free consultation we send your quote and document checklist. VAT registration (TRN) is typically completed within 3–5 working days once all documents are submitted." },
+    { title: "How quickly can you start?", body: "Right after your free consultation we send your quote and document checklist. Once we submit your VAT registration, the FTA's processing time is 20 business days for a complete application." },
     { title: "Will I have one point of contact?", body: "Yes. Every client is assigned a dedicated advisor who knows your business and handles your filings from start to finish." },
   ] as AboutFaq[],
 

@@ -7662,7 +7662,7 @@ export const blogs = [
       {
         type: "cta",
         heading: "Avoid the Penalty — Register Today",
-        body: "Marifah Tax Advisory completes VAT registration with the FTA in as little as 3–5 working days. We review your turnover position, confirm your threshold status, and file a complete, accurate application. Contact us before the FTA contacts you.",
+        body: "Marifah Tax Advisory prepares and submits your VAT registration to the FTA. We review your turnover position, confirm your threshold status, and file a complete, accurate application. Contact us before the FTA contacts you.",
       },
     ],
   },

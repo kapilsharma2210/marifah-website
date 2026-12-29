@@ -101,7 +101,7 @@ const services = [
     sections: [
       {
         title: "VAT Registration",
-        body: "We obtain your Tax Registration Number (TRN) from the FTA — typically within 3–5 working days.",
+        body: "We obtain your Tax Registration Number (TRN) from the FTA, which processes complete applications within 20 business days.",
       },
       {
         title: "Quarterly VAT Filing",
@@ -187,7 +187,7 @@ const services = [
 
 const whyUs = [
   { icon: ShieldCheck, title: "Tax Experts", desc: "Fully compliant with the Federal Tax Authority. We stay updated with every regulation change so you don't have to." },
-  { icon: Clock, title: "Fast Turnaround", desc: "VAT & Corporate Tax registrations completed within days. We respect your deadlines as much as you do." },
+  { icon: Clock, title: "Fast Turnaround", desc: "We prepare and submit your VAT and Corporate Tax registrations promptly. We respect your deadlines as much as you do." },
   { icon: Users, title: "Dedicated Advisor", desc: "You get a dedicated tax advisor — not a call centre. One person who knows your business inside out." },
   { icon: Award, title: "Transparent Pricing", desc: "No hidden charges. No surprises. Clear flat-fee pricing for every service. What you see is what you pay." },
   { icon: TrendingUp, title: "Tax Planning", desc: "We don't just file — we advise. Our experts help structure your business to legally minimise your tax liability." },
@@ -204,7 +204,7 @@ const process = [
 
 const faqs = [
   { q: "Is Corporate Tax mandatory for all UAE businesses?", a: "Yes. Every UAE business that is a taxable person must register for Corporate Tax with the FTA and file a return, whatever its profit. Profit up to AED 375,000 is taxed at 0% and profit above that at 9%. Even exempt businesses may need to register. The penalty for late registration is AED 10,000." },
-  { q: "How long does VAT registration take?", a: "With Marifah, VAT registration (TRN) is typically completed within 3–5 working days once all documents are submitted. We guide you through every step." },
+  { q: "How long does VAT registration take?", a: "The FTA lists a processing time of 20 business days from a complete application, and some approvals come sooner. We prepare and submit everything and guide you through every step." },
   { q: "What documents are needed for Corporate Tax registration?", a: "Your trade licence, the passport of the authorised signatory, proof of their authority such as the Memorandum of Association, and the passport of any individual who directly owns 25% or more. UAE residents also need their Emirates ID, and the FTA can ask for more. We provide a full checklist after your free consultation." },
   { q: "Can free zone companies avoid Corporate Tax?", a: "Qualifying Free Zone Persons (QFZPs) can enjoy 0% on qualifying income — but strict FTA conditions apply. Non-qualifying income is taxed at 9%. Our experts assess your eligibility." },
   { q: "What happens if I file VAT returns late?", a: "Late VAT filing attracts penalties starting at AED 1,000 for the first offence, increasing to AED 2,000 if it is repeated within 24 months. VAT paid late also has a penalty of 14% a year on the unpaid amount, charged monthly." },
@@ -1259,7 +1259,7 @@ export function SiteApp({
                 <div className="grid grid-cols-2 gap-x-5 gap-y-4">
                   {[
                     { icon: ShieldCheck, text: "Experienced Tax Professionals" },
-                    { icon: Clock, text: "Registration in 3–5 Working Days" },
+                    { icon: FileText, text: "VAT & Corporate Tax Registration" },
                     { icon: Users, text: "Dedicated Tax Advisor Assigned" },
                     { icon: Award, text: "Transparent, Flat-Fee Pricing" },
                     { icon: TrendingUp, text: "2000+ UAE Businesses Served" },

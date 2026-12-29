@@ -77,7 +77,7 @@ const config: LandingConfig = {
     },
     {
       q: "How long does VAT registration take?",
-      a: "Most registrations are completed within 3–5 working days once we have complete documents. The FTA can take longer if it asks for more information, and we reply to those requests for you.",
+      a: "The FTA lists a processing time of 20 business days from a complete application, and some approvals come sooner. It can take longer if the FTA asks for more information, and we reply to those requests for you.",
     },
     {
       q: "Do I need a separate registration for each branch?",
