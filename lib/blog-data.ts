@@ -10,6 +10,156 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW VAT ON DIRECTORS' FEES IN THE UAE (2026-12-31) ──
+  {
+    title: "VAT on Directors' Fees in the UAE: Do Board Members Charge VAT?",
+    seoTitle: "VAT on Directors' Fees UAE: Do Board Members Pay VAT?",
+    seoDescription: "No VAT applies to fees an individual earns as a board member in the UAE since 1 January 2023. Corporate directors differ. VATP037 rules and examples.",
+    slug: "vat-on-directors-fees-uae-board-members",
+    excerpt: "Do directors' fees carry VAT in the UAE? For an individual appointed to a board, no, since 1 January 2023. But corporate directors and extra consultancy work are treated differently. See the VAT, Corporate Tax and e-invoicing position.",
+    category: "VAT",
+    readTime: "9 min read",
+    updated: "2026-12-31",
+    cover: {
+      src: "/team-discussion.jpg",
+      alt: "Board members in a meeting discussing VAT on directors' fees in the UAE",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "If you are an individual who sits on the board of a company or government entity in the UAE, you do not charge VAT on your director's fee. Since 1 January 2023, Article 3(2) of the VAT Executive Regulation says that a natural person's work as a board member is not a supply of services.\n\nThis covers any government entity and any private sector establishment. It also covers directors who live outside the UAE, and work on a committee that is formed from the same board.\n\nThe rule does not cover everything. If a company, rather than an individual, holds the board role, normal VAT rules apply. And if you also provide consultancy or other services outside your board duties, those services can be subject to 5% VAT.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Law: VAT Executive Regulation (Cabinet Decision No. 52 of 2017, as amended), Article 3(2)",
+          "FTA guidance: Public Clarification VATP037, issued 13 May 2024, which replaced VATP031",
+          "Effective from: 1 January 2023",
+          "Who is covered: a natural person appointed to a board of directors",
+          "Which boards: any government entity or private sector establishment",
+          "Type of pay: money or benefits in kind",
+          "Committees: covered, if the committee is formed from the same board",
+          "Non-resident individuals: covered, with no reverse charge and no UAE VAT registration for this work",
+          "Companies acting as directors: not covered",
+          "Other services by the same person: not covered, and may be taxable",
+          "VAT registration threshold: board fees are left out of the calculation",
+          "Corporate Tax: director fees are generally not a Business or Business Activity of the individual",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/vat-directors-fees/vat-on-directors-fees-uae.png",
+        alt: "Infographic on VAT on directors' fees in the UAE: individuals appointed to a board, committee work, corporate directors, other services, and the Corporate Tax and e-invoicing position",
+        caption: "VAT on directors' fees in the UAE at a glance (rules as of 29 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "Why Directors' Fees Are Outside VAT",
+        body: "Before 2023, a director who earned fees on a regular and independent basis could have to register for VAT and charge 5%. Many individuals registered only because of their board fees.\n\nCabinet Decision No. 99 of 2022 changed the VAT Executive Regulation from 1 January 2023. The work of an individual board member is now not treated as a supply of services at all. This is different from being exempt or zero-rated. The fee is outside the VAT system, so it does not go in a VAT return as a sale and does not count towards the VAT registration threshold.",
+      },
+      {
+        type: "text",
+        heading: "When a Company Is the Director",
+        body: "The exclusion is only for natural persons, meaning individuals. VATP037 says it does not extend to a legal person, public or private, that delegates an individual to act as director in its own name.\n\nSo if a shareholder company or a corporate services firm holds the board role and sends one of its people to the meetings, the fee the company earns is not covered by the exclusion. The usual VAT rules decide whether 5% applies. If that company is outside the UAE, the business paying the fee should also check the reverse charge rules for imported services.\n\nLook at the appointment documents. They should show whether the individual or the company was appointed to the board, and who is entitled to the fee.",
+      },
+      {
+        type: "text",
+        heading: "Other Services by a Director",
+        body: "Only the work you do in your formal role as a director is outside VAT. The FTA says other services are still supplies of services.\n\nFor example, a board member who also has a paid contract to run a training programme, manage a project or give legal advice is providing a separate service. If the value of taxable supplies goes above the mandatory registration threshold of AED 375,000, the individual must register for VAT and charge it on those services.\n\nThe same applies to a freelancer who attends board or committee meetings but is not a director. Attending the meeting does not make the fee a director's fee.",
+      },
+      {
+        type: "text",
+        heading: "Directors Who Live Outside the UAE",
+        body: "A non-resident individual on a UAE board gets the same treatment. VATP037 confirms that the reverse charge does not apply and that the director does not need to register for VAT in the UAE for this work.\n\nFor the company paying the fee, this means there is no import of services to report in the VAT return for the board fee.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "Individual board member of an LLC", body: "Ms A is appointed to the board of a Dubai company and earns AED 400,000 a year in board fees. She has no other business. The fees are outside VAT and do not count towards the AED 375,000 threshold, so she does not register for VAT." },
+          { title: "Board member who also consults", body: "Mr B earns AED 200,000 in board fees and AED 450,000 from his own consultancy business. The AED 200,000 is left out. The AED 450,000 of taxable consultancy is above AED 375,000, so he must register and charge VAT on the consultancy, but not on the board fees." },
+          { title: "A company that holds the board seat", body: "Company C, which is registered for VAT, is appointed to a board in its own name and sends an employee to meetings. The fee of AED 100,000 is not covered by the exclusion. If normal VAT applies, Company C charges AED 5,000 of VAT." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "Are Directors' Fees Subject to Corporate Tax?",
+        body: "For an individual, generally no. The FTA's guide on natural persons (CTGTNP1) says director fees are generally not a Business or Business Activity. Where the director is also an employee, the FTA says board fees would typically be treated as Wage, which is also outside Corporate Tax.\n\nThe company paying the fees has a different question: can it deduct them? A director is a Connected Person under Article 36 of the Corporate Tax Law. A payment to a Connected Person is deductible only if it matches the market value of the service and is spent wholly and exclusively for the business. The FTA's Public Clarification CTP010, issued on 1 April 2026, explains who counts as a director or officer. A job title with the word director in it is not enough by itself.",
+      },
+      {
+        type: "text",
+        heading: "Directors' Fees and E-Invoicing",
+        body: "Ministerial Decision No. 269 of 2026 adds board work to the list of transactions left out of e-invoicing. The exclusion covers duties a board member performs for that board or for any of its sub-committees. The decision takes effect when it is published in the Official Gazette.\n\nOther services by the same person are not covered by this exclusion and must be checked separately.",
+      },
+      {
+        type: "numbered",
+        heading: "What Companies and Directors Should Do",
+        items: [
+          { title: "Check who was appointed", body: "Read the board resolution and appointment letter. Confirm whether the director is an individual or a company." },
+          { title: "Separate the services", body: "Put board duties and any consultancy in separate agreements with separate fees." },
+          { title: "Stop charging VAT on individual board fees", body: "If VAT was added by mistake, it is a case of tax charged in error, which is normally corrected with a tax credit note under Articles 61 and 62 of the VAT Law." },
+          { title: "Review the director's VAT registration", body: "A registered individual who no longer meets the registration rules because of this change must apply to deregister. The FTA's clarification refers to a limit of 20 business days." },
+          { title: "Keep support for the amount", body: "Keep the approval of the fee and evidence that it is in line with the market, for Corporate Tax." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes to Avoid",
+        items: [
+          "Adding 5% VAT to an individual director's board fee",
+          "Counting board fees towards the AED 375,000 VAT threshold",
+          "Assuming a corporate director gets the same treatment as an individual",
+          "Mixing board fees and consultancy fees in one invoice",
+          "Applying the reverse charge to fees paid to a non-resident individual director",
+          "Treating every person with the word director in their job title as a board member",
+          "Keeping a VAT registration that is no longer needed",
+          "Deducting directors' fees for Corporate Tax without checking market value",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "Is there VAT on directors' fees in the UAE?", body: "Not for an individual appointed to a board. Since 1 January 2023, this work is not a supply of services. Fees earned by a company that holds a board role are not covered by this rule." },
+          { title: "Do board members need to register for VAT in the UAE?", body: "Not because of their board fees. Those fees are left out of the registration threshold. Other taxable business still counts." },
+          { title: "Does the rule apply to non-resident directors?", body: "Yes, if the director is an individual. No reverse charge applies and no UAE VAT registration is needed for that work." },
+          { title: "Are board committee fees subject to VAT?", body: "No, if you serve on a committee that is formed from the same board you sit on. A person who is not a director but attends a committee may be making a taxable supply." },
+          { title: "Is a corporate director's fee subject to VAT?", body: "It can be. The exclusion does not cover a legal person that sends an individual to act as director in its own name, so normal VAT rules apply." },
+          { title: "Are directors' fees exempt or out of scope?", body: "They are out of scope, because the work is not treated as a supply of services. Exempt and zero-rated supplies are different." },
+          { title: "Do individual directors pay Corporate Tax on their fees in the UAE?", body: "Generally no. The FTA says director fees are generally not a Business or Business Activity of the individual." },
+          { title: "Can a company deduct directors' fees for Corporate Tax?", body: "Yes, if the amount matches market value and is wholly and exclusively for the business. Directors are Connected Persons under Article 36 of the Corporate Tax Law." },
+          { title: "What if I am already registered for VAT only because of board fees?", body: "Review your position and apply to deregister if you no longer meet the registration rules. Obligations for past periods still apply." },
+        ],
+      },
+      {
+        type: "links",
+        heading: "Official Sources and Related Guides",
+        items: [
+          { title: "VAT Executive Regulation: Cabinet Decision No. 52 of 2017 and its amendments", body: "Ministry of Finance. Article 3(2).", href: "https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-52-of-2017-of-the-Executive-Regulation-of-Federal-Decree-Law-No-8-of-2017-and-its-amendments_En.pdf" },
+          { title: "FTA Public Clarification VATP037: Director services by a natural person", body: "Federal Tax Authority, 13 May 2024.", href: "https://tax.gov.ae/Datafolder/Files/Guides/VAT/PublicClarifications/VATP037%20-%20Director%20services%20-%20for%20publishing%20-%2013%2005%202024.pdf" },
+          { title: "FTA Corporate Tax Guide: Taxation of Natural Persons (CTGTNP1)", body: "Federal Tax Authority, November 2023.", href: "https://tax.gov.ae/Datafolder/Files/Guides/CT/Taxation%20of%20natural%20persons%20-%2025%2011%202023.pdf" },
+          { title: "Corporate Tax guides and public clarifications, including CTP010", body: "Federal Tax Authority.", href: "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.guides.references.aspx" },
+          { title: "Ministerial Decision No. 269 of 2026 on e-invoicing exclusions", body: "Ministry of Finance.", href: "https://mof.gov.ae/wp-content/uploads/2026/12/Ministerial-Decision-No.-269-of-2026-amending-MD-No.-243-of-2025-En.pdf" },
+          { title: "Who Is Exempt from E-Invoicing in the UAE?", body: "Our guide to the full list of exclusions.", href: "/blog/who-is-exempt-from-e-invoicing-uae" },
+          { title: "Reverse Charge VAT in the UAE", body: "Our guide to imported services.", href: "/blog/uae-vat-reverse-charge-imported-services" },
+          { title: "Deductible and Non-Deductible Expenses Under UAE Corporate Tax", body: "Including payments to Connected Persons.", href: "/blog/deductible-non-deductible-expenses-uae-corporate-tax" },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the VAT Executive Regulation as amended up to Cabinet Decision No. 149 of 2026, FTA Public Clarifications VATP037 and CTP010, the FTA's guide on natural persons (CTGTNP1), Article 36 of the Corporate Tax Law and Ministerial Decision No. 269 of 2026, as we understood them on 29 December 2026. English texts of UAE legislation are unofficial translations, and the Arabic text prevails. The answer depends on the appointment documents and the services actually provided.",
+      },
+      {
+        type: "cta",
+        heading: "Paying or Receiving Directors' Fees?",
+        body: "Marifah Tax Advisory's experienced tax professionals can review your board appointments and fee agreements, confirm the VAT and Corporate Tax treatment, correct VAT charged by mistake, and handle VAT deregistration where it is no longer needed. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW VAT PROFIT MARGIN SCHEME IN THE UAE (2026-12-30) ──
   {
     title: "VAT Profit Margin Scheme in the UAE: Used Cars and Second-Hand Goods",
