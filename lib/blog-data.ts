@@ -10,6 +10,168 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW CORPORATE TAX ON PARTNERSHIPS IN THE UAE (2027-01-03) ──
+  {
+    title: "Corporate Tax on Partnerships in the UAE: Who Pays, Partners or Firm?",
+    seoTitle: "Corporate Tax on Partnerships UAE: Who Pays the Tax?",
+    seoDescription: "In an unincorporated UAE partnership, each partner pays Corporate Tax on their share. An LLP or civil company is taxed itself. Registration, dates, examples.",
+    slug: "corporate-tax-on-partnerships-uae-unincorporated-partnership",
+    excerpt: "Who pays Corporate Tax in a UAE partnership, the partners or the firm? It depends on whether the partnership is a legal person. Learn the rules for joint ventures, partner salaries, registration, the annual declaration and the option to be taxed as one firm.",
+    category: "Corporate Tax",
+    readTime: "10 min read",
+    updated: "2027-01-03",
+    cover: {
+      src: "/team-discussion.jpg",
+      alt: "Business partners reviewing Corporate Tax on their UAE partnership",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "It depends on the type of partnership. If the partnership is a legal person, such as a limited liability partnership or a civil company, it pays Corporate Tax itself, like an LLC.\n\nIf it is an unincorporated partnership, meaning a contract between two or more persons with no separate legal personality, the partnership does not pay Corporate Tax. Each partner is taxed on its own share of the income and expenses. This is the default rule in Article 16 of the Corporate Tax Law.\n\nPartners in an unincorporated partnership can apply to the FTA to have the partnership taxed as one Taxable Person instead. Even when it does not pay tax itself, the partnership must still be registered with the FTA and file an annual declaration.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Law: Corporate Tax Law (Federal Decree-Law No. 47 of 2022, as amended), Article 16",
+          "Partnership rules: Ministerial Decision No. 261 of 2024, which replaced No. 127 of 2023",
+          "Compliance rules: FTA Decision No. 5 of 2025, effective 1 July 2025",
+          "FTA guidance: Corporate Tax Guide on Taxation of Partnerships, March 2024",
+          "Partnership that is a legal person: taxed in its own right",
+          "Unincorporated partnership: each partner taxed on its share, by default",
+          "Individual partner: taxed if business turnover is above AED 1 million in a calendar year",
+          "Company partner: must register, whatever its turnover",
+          "Partnership registration: within 3 months of the end of its first financial year, if that year did not end before 1 July 2025",
+          "Annual declaration: within 9 months of the end of the partnership's financial year",
+          "If shares are not clear: income and expenses are split equally",
+          "Rates: 0% up to AED 375,000 of taxable income and 9% above it",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/corporate-tax-partnerships/corporate-tax-on-partnerships-uae.png",
+        alt: "Infographic on Corporate Tax for UAE partnerships: partnerships that are legal persons are taxed themselves, unincorporated partnerships are taxed through the partners, with registration and declaration deadlines",
+        caption: "Corporate Tax on UAE partnerships at a glance (rules as of 29 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "Which UAE Partnerships Are Legal Persons?",
+        body: "The FTA's guide lists general partnerships, limited partnerships, limited liability partnerships, civil companies, joint liability companies and limited partnership companies as juridical persons. They have their own legal personality. They are taxed on their own profits, register themselves and file their own return.\n\nA partner's profit share from such a partnership is generally treated like a dividend from a UAE company, so it is generally not taxed again.\n\nAn unincorporated partnership is a contractual relationship. Typical examples are a joint venture between two contractors for one project, or a consortium. The FTA says even a verbal agreement can be enough. If the partners set up a separate LLC for the project, that LLC is a normal taxable company and not an unincorporated partnership.\n\nThe name on the agreement does not decide the answer. Check the licence, the law under which the partnership was formed and whether it can own assets and be sued in its own name.",
+      },
+      {
+        type: "text",
+        heading: "How Partners Are Taxed in an Unincorporated Partnership",
+        body: "Under Article 16, each partner is treated as carrying on the business itself. The assets, liabilities, income and expenses are divided by each partner's distributive share. If the shares cannot be identified, FTA Decision No. 5 of 2025 divides them equally.\n\nA partner can also deduct its own costs that it paid directly for the partnership's business. Foreign tax paid by the partnership is divided between the partners in the same way and can be used as a Foreign Tax Credit.\n\nEach partner adds its share to its other taxable income and files its own Corporate Tax return.",
+      },
+      {
+        type: "text",
+        heading: "Individual Partners and the AED 1 Million Rule",
+        body: "An individual pays Corporate Tax only if turnover from business in the UAE is more than AED 1 million in a Gregorian calendar year. For a partner, this includes the partner's share of the partnership's gross income, before expenses, plus turnover from any other business.\n\nWages, personal investment income and real estate investment income are left out. If the total is AED 1 million or less, the individual does not have to register.\n\nA company that is a partner is different. It must register for Corporate Tax whatever its turnover.",
+      },
+      {
+        type: "text",
+        heading: "Partner Salaries, Drawings and Interest",
+        body: "A salary that an unincorporated partnership pays to a partner is not a deductible expense. The same is true for drawings. The FTA treats them as part of the partner's share of profit, so the partner adds them back.\n\nInterest paid to a partner on capital is also treated as a share of income, not as a cost (Article 16(5)). Interest on a real loan from a partner can be deductible, if it is at an arm's length rate, and the partner who lent the money is taxed on it.",
+      },
+      {
+        type: "text",
+        heading: "Small Business Relief for Partners",
+        body: "For an unincorporated partnership that is not taxed itself, Small Business Relief is checked for each partner separately. A Resident Person with revenue of AED 3 million or less in the current and earlier tax periods can elect for it, if the other conditions are met. The relief now covers tax periods ending on or before 31 December 2029.\n\nIf the partnership is taxed in its own right, the test is applied to the partnership.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "A project joint venture", body: "Mr A (60%) and Company B (40%) run a joint venture by contract. In 2026 the gross income is AED 3,000,000 and expenses are AED 1,800,000. Mr A's share of gross income is AED 1,800,000, which is above AED 1 million, so he must register. His taxable share is AED 720,000. If he has no other income and does not elect for Small Business Relief, his tax is 9% of AED 345,000, which is AED 31,050. Company B's taxable share is AED 480,000. On the same basis, its tax is 9% of AED 105,000, which is AED 9,450." },
+          { title: "A partner's salary", body: "Two partners share profits equally. The partnership's profit is AED 600,000 after paying one partner a salary of AED 200,000. Each has a profit share of AED 300,000. The partner with the salary adds it back, so that partner's taxable share is AED 500,000. The other partner's is AED 300,000." },
+          { title: "Registration and declaration dates", body: "A joint venture starts in 2026 with a first financial year ending 31 December 2026. The authorised partner must register it by 31 March 2027 and file the first annual declaration by 30 September 2027." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "Registration and the Annual Declaration",
+        body: "The partners must appoint one of them as the authorised partner. This partner registers the partnership with the FTA for all of them. If the first financial year did not end before 1 July 2025, registration is due within three months of the end of that year. For older partnerships, the date was 31 August 2025.\n\nThe authorised partner must also file an annual declaration within nine months of the end of the partnership's financial year. It gives the FTA the information needed to work out each partner's taxable income. When the business stops, the authorised partner must apply for deregistration within three months.\n\nThe declaration does not replace the partners' own returns. Each partner that is a Taxable Person still files within nine months of the end of its own tax period.",
+      },
+      {
+        type: "text",
+        heading: "Can a Partnership Choose to Pay Corporate Tax Itself?",
+        body: "Yes. Under Article 16(8), the partners can apply to the FTA for the partnership to be treated as a Taxable Person. The application must be made before the end of the financial year. If approved, it applies from the start of the tax period in which they applied, or from a later period named in the application.\n\nThis can be simpler, because there is one return and one AED 375,000 band. But think carefully. The choice is normally irrevocable. It can be reversed only in exceptional circumstances and with FTA approval. The partners also stay jointly and severally liable for the partnership's tax for the periods when they were partners.\n\nOnce the partnership is taxed itself, one partner is responsible for its filings. Partners who joined or left during the period are reported with the tax return.",
+      },
+      {
+        type: "text",
+        heading: "Foreign Partnerships",
+        body: "A partnership formed under foreign law is treated as an unincorporated partnership if it is not subject to a similar tax in its own country and each partner is taxed individually on its share. Ministerial Decision No. 261 of 2024 says the second test is met if the partnership is not taxed in its own right abroad.\n\nA declaration must be filed each year to confirm this. A partner that is a Taxable Person in the UAE files it together with its own Corporate Tax return.",
+      },
+      {
+        type: "numbered",
+        heading: "What Partners Should Do: Step by Step",
+        items: [
+          { title: "Confirm the legal form", body: "Find out whether the partnership is a legal person. This decides who pays the tax." },
+          { title: "Put the shares in writing", body: "State each partner's share of income, expenses, assets and liabilities. Without this, the split is equal." },
+          { title: "Appoint the authorised partner", body: "Record who will register the partnership and file the annual declaration." },
+          { title: "Register on time", body: "Diarise three months from the end of the first financial year." },
+          { title: "Check each individual partner's turnover", body: "Use the share of gross income, not profit, and add other business turnover." },
+          { title: "Decide on the election early", body: "If one return for the whole partnership suits you, apply before the financial year ends." },
+          { title: "Prepare partnership accounts", body: "Keep accounts that show totals and each partner's share. The FTA can ask for both." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes to Avoid",
+        items: [
+          "Assuming every partnership is taxed through its partners",
+          "Not registering an unincorporated partnership because it pays no tax itself",
+          "Using net profit instead of gross income for the AED 1 million test",
+          "Deducting partner salaries or drawings",
+          "Filing only the partnership declaration and forgetting each partner's own return",
+          "Choosing to be taxed as one firm without knowing it is normally irrevocable",
+          "Having no written agreement on the partners' shares",
+          "Forgetting to deregister when a joint venture ends",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "Do partnerships pay Corporate Tax in the UAE?", body: "A partnership that is a legal person does. An unincorporated partnership does not, unless its partners apply and the FTA approves. Otherwise the partners are taxed on their shares." },
+          { title: "What is an unincorporated partnership?", body: "It is a contractual relationship between two or more persons, such as a joint venture or consortium, that has no separate legal personality." },
+          { title: "Is an LLP taxed in the UAE?", body: "The FTA's guide lists limited liability partnerships as juridical persons, so an LLP is taxed in its own right." },
+          { title: "Is a civil company subject to Corporate Tax?", body: "Yes. The FTA's guide lists civil companies as juridical persons, so the company is taxed itself." },
+          { title: "Does a joint venture need to register for Corporate Tax?", body: "Yes. An unincorporated joint venture must be registered by the authorised partner, even though the partners pay the tax." },
+          { title: "Do individual partners need to register?", body: "Only if total business turnover, including the share of the partnership's gross income, is more than AED 1 million in a calendar year." },
+          { title: "Can partners claim Small Business Relief?", body: "Yes, each partner is tested separately if the partnership is not taxed itself and the other conditions are met." },
+          { title: "Is a partner's salary tax-free?", body: "Not automatically. In an unincorporated partnership, the FTA treats it as part of the partner's share of profit, not as a deductible salary." },
+          { title: "Can an unincorporated partnership be a Free Zone Person?", body: "No. The FTA's guide says it cannot be a Free Zone Person, even if all its partners are companies. A free zone company can be a partner." },
+          { title: "What happens if the partners do not agree their shares?", body: "If the shares cannot be identified, income, expenses, assets and liabilities are divided equally between the partners." },
+        ],
+      },
+      {
+        type: "links",
+        heading: "Official Sources and Related Guides",
+        items: [
+          { title: "Corporate Tax Law: Federal Decree-Law No. 47 of 2022 and its amendments", body: "Ministry of Finance. Article 16.", href: "https://mof.gov.ae/wp-content/uploads/2026/01/Federal-Decree-Law-No.-47-of-2022-and-its-amendments-en-v13.1.26.pdf" },
+          { title: "Ministerial Decision No. 261 of 2024 on partnerships and family foundations", body: "Ministry of Finance.", href: "https://mof.gov.ae/wp-content/uploads/2024/11/Ministerial-Decision-No-261-of-2024-on-Unincorporated-Partnership-Foreign-Partnership-and-Family-Foundation-for-the-Purposes-of-Federal-Decree.pdf" },
+          { title: "FTA Decision No. 5 of 2025", body: "Federal Tax Authority. Registration, declarations and deadlines.", href: "https://tax.gov.ae/Datafolder/Files/Legislation/CT-2025/Federal-Tax-Authority-Decision-No-5-of-2025-for-Publishing.pdf" },
+          { title: "FTA Corporate Tax Guide: Taxation of Partnerships", body: "Federal Tax Authority, March 2024.", href: "https://tax.gov.ae/Datafolder/Files/Guides/CT/CT%20Guide%20-%20Partnerships%20-%2004%2003%202024%20-%20for%20publishing.pdf" },
+          { title: "Sole Proprietorship Tax in the UAE", body: "Our guide for individual business owners.", href: "/blog/sole-proprietorship-tax-uae-corporate-tax-vat" },
+          { title: "Business Restructuring Relief in the UAE", body: "Our guide to moving a business into a company.", href: "/blog/business-restructuring-relief-uae-corporate-tax" },
+          { title: "Tax Groups in the UAE", body: "Our guide to VAT groups and Corporate Tax Groups.", href: "/blog/tax-groups-uae-vat-corporate-tax" },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects Article 16 of the Corporate Tax Law (Federal Decree-Law No. 47 of 2022, as amended), Ministerial Decision No. 261 of 2024, FTA Decision No. 5 of 2025 and the FTA's March 2024 guide on partnerships, as we understood them on 29 December 2026. The FTA's guide is older than the two decisions, so where they differ, follow the decisions. English texts of UAE legislation are unofficial translations, and the Arabic text prevails.",
+      },
+      {
+        type: "cta",
+        heading: "In a Partnership or Joint Venture?",
+        body: "Marifah Tax Advisory's experienced tax professionals can confirm how your partnership is taxed, register it, prepare the annual declaration, work out each partner's share and file the partners' Corporate Tax returns. We can also check whether being taxed as one firm would suit you. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW FTA PRIVATE CLARIFICATION (2027-01-02) ──
   {
     title: "FTA Private Clarification: How to Ask the UAE Tax Authority a Question",
