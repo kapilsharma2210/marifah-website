@@ -10,6 +10,163 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW CAPITAL ASSETS SCHEME IN UAE VAT (2027-01-05) ──
+  {
+    title: "Capital Assets Scheme in UAE VAT: The 10-Year and 5-Year Adjustments",
+    seoTitle: "Capital Assets Scheme UAE VAT: 10-Year Rule Explained",
+    seoDescription: "Assets costing AED 5 million or more need yearly input VAT checks in the UAE: 10 years for buildings, 5 for other assets. Formula, sale rules and examples.",
+    slug: "capital-assets-scheme-uae-vat",
+    excerpt: "Bought or built something worth AED 5 million or more in the UAE? The VAT Capital Assets Scheme means your input VAT claim is checked every year for 10 or 5 years. See the October 2026 definition, the formula, examples and what happens on a sale.",
+    category: "VAT",
+    readTime: "10 min read",
+    updated: "2027-01-05",
+    cover: {
+      src: "/office-reception.jpg",
+      alt: "Reception of a commercial building covered by the UAE VAT Capital Assets Scheme",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "The Capital Assets Scheme is a UAE VAT rule for expensive, long-life business assets. When you buy such an asset, you claim input VAT based on how you plan to use it in the first year. The scheme then checks every year whether the use has changed.\n\nIt applies to a business asset that costs AED 5 million or more, excluding VAT. The check runs for 10 years for buildings and 5 years for other assets.\n\nIf you use the asset more for taxable business than in Year 1, you claim more VAT. If you use it more for exempt business, such as renting out homes, you pay some VAT back. A business that makes only taxable supplies usually has nothing to adjust, but it still needs to keep the register.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Law: VAT Law (Federal Decree-Law No. 8 of 2017, as amended), Article 60",
+          "Detailed rules: VAT Executive Regulation (Cabinet Decision No. 52 of 2017, as amended), Articles 57 and 58",
+          "Latest change: Cabinet Decision No. 149 of 2026, effective 1 October 2026",
+          "Cost limit: AED 5,000,000 or more, excluding VAT",
+          "Buildings or parts of buildings: useful life of at least 10 years, checked over 10 years",
+          "Other assets: useful life of at least 5 years, checked over 5 years",
+          "Not included: goods held for resale",
+          "Start: the day the owner first uses the asset in the business",
+          "Year 1: the VAT tax year in which the asset is acquired",
+          "Yearly adjustment: normally in the first tax period of the next VAT tax year",
+          "On a sale: in the return for the tax period of the sale",
+          "Records: at least 10 years for Capital Assets, and 15 years for real estate records",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/capital-assets-scheme/capital-assets-scheme-uae-vat.png",
+        alt: "Infographic on the UAE VAT Capital Assets Scheme: the AED 5 million threshold, 10 years for buildings and 5 years for other assets, the yearly formula, and what happens on a sale",
+        caption: "The UAE VAT Capital Assets Scheme at a glance (rules as of 29 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "What Is a Capital Asset for VAT?",
+        body: "Article 57 of the Executive Regulation defines it as a business asset with a cost of AED 5,000,000 or more, excluding VAT, on which VAT is payable. It must have an estimated useful life of at least 10 years for a building or part of a building, or at least 5 years for anything else.\n\nCabinet Decision No. 149 of 2026 changed this wording from 1 October 2026. The old text referred to a single item of expenditure. The new text looks at the cost of the business asset. If you left a large asset out under the old wording, check it again.\n\nExamples are office towers, hotels, warehouses, schools, factories, large production lines and vessels. Items you hold for resale, such as units a developer builds to sell, are not Capital Assets.",
+      },
+      {
+        type: "text",
+        heading: "Staged Payments and Fit-Out Works",
+        body: "You cannot stay below the limit by splitting the cost. Smaller payments that add up to AED 5 million or more are treated as one item if they are stages of buying or constructing a building, or of extending, refurbishing or fitting it out. The same applies to goods delivered in parts for assembly or installation.\n\nThere is one exception for works on a building. If there is a distinct break between two sets of works, they are separate items. For example, a fit-out finished in 2024 and an unrelated renovation started in 2026 may be tested separately.",
+      },
+      {
+        type: "text",
+        heading: "Who Needs to Worry About This Scheme?",
+        body: "The scheme matters most for businesses that make both taxable and exempt supplies. In the UAE, this often means owners of mixed-use buildings with shops and flats, because renting out residential property is generally exempt from VAT while commercial rent is taxed at 5%.\n\nIt also affects banks and other financial businesses, local passenger transport companies, and any business that changes the use of a building, for example from serviced hotel rooms to long-term homes.",
+      },
+      {
+        type: "text",
+        heading: "How the Yearly Adjustment Works",
+        body: "In Year 1, you record the input VAT on the asset and the percentage you recovered. In every later year, you work out the recovery percentage for that year at the year end. If it is the same as in Year 1, there is nothing to adjust.\n\nIf it is different, compare two amounts. The first is the input VAT x this year's percentage, divided by 10 for a building or 5 for other assets. The second is the input VAT x the Year 1 percentage, divided by the same number. If the first is higher, you claim the difference. If it is lower, you pay the difference back.\n\nYou always compare with Year 1, not with the year before.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "A mixed-use building", body: "You buy a building for AED 10,000,000 plus AED 500,000 VAT. In Year 1 your recovery percentage is 80%, so you claim AED 400,000. In Year 2, more units are let as homes and the percentage falls to 50%. The amount for Year 2 is AED 500,000 x 50% / 10 = AED 25,000. The Year 1 basis gives AED 500,000 x 80% / 10 = AED 40,000. You pay back AED 15,000. In Year 3, the building is let only to businesses and the percentage is 100%. The amount is AED 50,000, so you claim AED 10,000." },
+          { title: "A production line", body: "A company buys machinery for AED 6,000,000 plus AED 300,000 VAT and recovers 60% in Year 1, which is AED 180,000. In Year 2 the percentage is 80%. The Year 2 amount is AED 300,000 x 80% / 5 = AED 48,000, and the Year 1 basis is AED 36,000. The company claims another AED 12,000." },
+          { title: "Selling the building early", body: "The owner in the first example sells the building in a way that is exempt from VAT, with six years of the 10-year period left. The remaining years are treated as exempt use, so the percentage is 0%. The adjustment is AED 40,000 x 6 = AED 240,000 to pay back, in the return for the period of the sale. This is a simplified example." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "What Happens If You Sell the Asset or Deregister?",
+        body: "If you sell, dispose of or lose the asset before the period ends, the scheme stops for that asset. For a disposal, one final adjustment covers the remaining years.\n\nIf the disposal is a taxable supply, the remaining years are treated as taxable use. If the disposal is exempt, they are treated as exempt use, and you may have to pay VAT back. Similar rules apply if you deregister for VAT and account for VAT on the asset as a deemed supply.\n\nSo check the scheme before you sign a sale contract. Selling a commercial building is normally taxable. Selling a residential building after its first supply is normally exempt, which can create a cost.",
+      },
+      {
+        type: "text",
+        heading: "Selling a Whole Business or Joining a VAT Group",
+        body: "If you transfer your whole business or an independent part of it to another Taxable Person who continues it, the transfer is not a supply under Article 7(2) of the VAT Law. The scheme does not end. Your VAT tax year ends on that day, and the new owner continues with the remaining years.\n\nThe same approach applies when a company joins or leaves a VAT Tax Group. Buyers should ask for the capital asset register before they sign, because they take over the remaining adjustments.",
+      },
+      {
+        type: "text",
+        heading: "What Changes From October 2027?",
+        body: "Cabinet Decision No. 149 of 2026 also changes the standard way to work out your recovery percentage. Today it is based on input VAT. From the first VAT tax year that starts after 1 October 2027, it will be based on the value of your supplies.\n\nThis can change your yearly percentage even if you use the building in the same way. If you have a Capital Asset, estimate the effect before the new method starts.",
+      },
+      {
+        type: "numbered",
+        heading: "How to Comply: Step by Step",
+        items: [
+          { title: "List your large assets", body: "Find every asset with a cost of AED 5 million or more, excluding VAT. Add up staged payments." },
+          { title: "Create a capital asset register", body: "Record the cost, the input VAT, the date of first use, the Year 1 percentage and every later adjustment." },
+          { title: "Work out the percentage each year", body: "Do it at the end of your VAT tax year, together with your annual input VAT adjustment." },
+          { title: "Compare with Year 1", body: "Use 10 years for buildings and 5 for other assets." },
+          { title: "Report the adjustment", body: "Include it in the first tax period of the next VAT tax year, or in the period of the sale if you sold the asset." },
+          { title: "Review before any change", body: "Check the effect before you sell, change use, join a VAT group or deregister." },
+          { title: "Keep the records", body: "Keep Capital Asset records for at least 10 years, and records about real estate for 15 years after the end of the tax period." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes to Avoid",
+        items: [
+          "Not knowing that an asset is inside the scheme",
+          "Testing each invoice instead of the total cost of the asset",
+          "Including VAT when checking the AED 5 million limit",
+          "Comparing with last year's percentage instead of Year 1",
+          "Changing a building from commercial to residential use without an adjustment",
+          "Forgetting the final adjustment when the asset is sold",
+          "Buying a business without asking for the capital asset register",
+          "Throwing away records after five years",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "What is the Capital Assets Scheme in UAE VAT?", body: "It is a rule that adjusts the input VAT you claimed on assets costing AED 5 million or more, based on how you use them over 10 or 5 years." },
+          { title: "What is the threshold for the Capital Assets Scheme?", body: "AED 5,000,000 or more, excluding VAT. The asset must also have a useful life of at least 10 years for buildings or 5 years for other assets." },
+          { title: "Does the scheme apply if I make only taxable supplies?", body: "The asset is still a Capital Asset and belongs in your register. But if you recover 100% every year, there is no difference to adjust." },
+          { title: "Is land a Capital Asset for VAT?", body: "It depends on the facts. VAT must be payable on the asset, and bare land is exempt from VAT. Take advice if you buy land with a building or build on it." },
+          { title: "Do software or intangible assets count?", body: "The definition refers to a business asset and does not list types. If the cost and useful life tests are met, take advice before you leave it out." },
+          { title: "When do I make the yearly adjustment?", body: "Normally in the first tax period after the end of your VAT tax year. If you sold the asset, in the return for the period of the sale." },
+          { title: "What if I sell the building before 10 years?", body: "You make one final adjustment for the remaining years. A taxable sale is treated as taxable use and an exempt sale as exempt use." },
+          { title: "How is this different from depreciation?", body: "Depreciation is an accounting cost. The scheme only looks at how much input VAT you may keep, and uses fixed periods of 10 or 5 years." },
+          { title: "Do assets I owned before VAT registration count?", body: "The Regulation covers them. If you used the asset for business before you registered, Year 1 starts on the date you first used it." },
+          { title: "How long must I keep the records?", body: "At least 10 years for Capital Assets under the VAT Law. Records about real estate must be kept for 15 years after the end of the tax period." },
+        ],
+      },
+      {
+        type: "links",
+        heading: "Official Sources and Related Guides",
+        items: [
+          { title: "VAT Law: Federal Decree-Law No. 8 of 2017 and its amendments", body: "Ministry of Finance. Articles 7, 58 and 60.", href: "https://mof.gov.ae/wp-content/uploads/2025/12/Federal-Decree-Law-No.-8-of-2017-and-amendments-en-3.12.25.pdf" },
+          { title: "VAT Executive Regulation: Cabinet Decision No. 52 of 2017 and its amendments", body: "Ministry of Finance. Articles 55, 57, 58 and 71.", href: "https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-52-of-2017-of-the-Executive-Regulation-of-Federal-Decree-Law-No-8-of-2017-and-its-amendments_En.pdf" },
+          { title: "Cabinet Decision No. 149 of 2026", body: "Ministry of Finance. New definition from 1 October 2026.", href: "https://mof.gov.ae/wp-content/uploads/2026/09/Cabinet-Decision-No.-149-of-2026-Amending-Certain-Provisions-of-The-Executive-Regulation-of-VAT-EN.pdf" },
+          { title: "VAT on Residential vs Commercial Property in the UAE", body: "Our guide to VAT on sale and rent.", href: "/blog/vat-on-residential-vs-commercial-property-uae" },
+          { title: "Business Restructuring Relief in the UAE", body: "Our guide to transferring a business.", href: "/blog/business-restructuring-relief-uae-corporate-tax" },
+          { title: "UAE Record Keeping Rules", body: "How long to keep VAT and Corporate Tax records.", href: "/blog/uae-record-keeping-rules-vat-corporate-tax" },
+          { title: "What Is Exempt from VAT in the UAE?", body: "The full list with examples.", href: "/blog/vat-exempt-items-uae-full-list" },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects Article 60 of the VAT Law (Federal Decree-Law No. 8 of 2017, as amended) and Articles 55, 57, 58 and 71 of the VAT Executive Regulation as amended up to Cabinet Decision No. 149 of 2026, as we understood them on 29 December 2026. English texts of UAE legislation are unofficial translations, and the Arabic text prevails. The amounts can be large, so check your own figures before you file.",
+      },
+      {
+        type: "cta",
+        heading: "Own a Building or a Large Asset?",
+        body: "Marifah Tax Advisory's experienced tax professionals can check which of your assets fall inside the Capital Assets Scheme, build your capital asset register, calculate the yearly adjustment and review the VAT effect before you sell or change use. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW FOREIGN TAX CREDIT IN THE UAE (2027-01-04) ──
   {
     title: "Foreign Tax Credit in the UAE: Avoid Paying Tax Twice on Foreign Income",
