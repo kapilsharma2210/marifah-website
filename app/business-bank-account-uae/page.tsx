@@ -96,6 +96,7 @@ const config: GuideConfig = {
   ],
   sources: "Central Bank of the UAE SME Customer Protection Regulation (Circular No. 2/2026) and the published fees of Wio, Mashreq, RAKBANK, Emirates NBD, ADCB and FAB.",
   checked: "2026-12-30",
+  basis: "Bank fees taken from each bank's published charges on 17 November 2026",
   cta: {
     title: "Want help with the application?",
     body: "We help UAE company owners, here and abroad, choose a bank and prepare the file. We can also set up your bookkeeping, VAT and Corporate Tax.",

@@ -33,6 +33,8 @@ export type GuideConfig = {
   sources: string;
   /** yyyy-mm-dd */
   checked: string;
+  /** Replaces the default "Based on UAE law…" line under the introduction. */
+  basis?: string;
   cta: { title: string; body: string; whatsapp: string; service?: { label: string; href: string } };
   /** Set for pages whose main feature is a calculator or checker. */
   appName?: string;
@@ -183,7 +185,7 @@ export function GuidePage({ config: c, tool }: { config: GuideConfig; tool?: Rea
           <h1 className="max-w-3xl text-3xl md:text-4xl font-bold text-foreground leading-tight mb-4">{c.h1}</h1>
           <p className="max-w-3xl text-base md:text-lg text-muted-foreground leading-relaxed">{c.intro}</p>
           <p className="mt-4 inline-flex items-center gap-2 text-xs text-muted-foreground">
-            <ShieldCheck className="w-4 h-4 text-primary" aria-hidden /> Checked against UAE law and FTA guidance on {formatDate(c.checked)}
+            <ShieldCheck className="w-4 h-4 text-primary" aria-hidden /> {c.basis ?? `Based on UAE law and FTA guidance as of ${formatDate(c.checked)}`}
           </p>
         </div>
       </header>
