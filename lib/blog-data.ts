@@ -10,6 +10,171 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW FOREIGN TAX CREDIT IN THE UAE (2027-01-04) ──
+  {
+    title: "Foreign Tax Credit in the UAE: Avoid Paying Tax Twice on Foreign Income",
+    seoTitle: "Foreign Tax Credit UAE: Rules, Limits and Examples",
+    seoDescription: "UAE companies can deduct foreign income tax from UAE Corporate Tax, up to the 9% due on that income. The formula, lost credits, proof needed and examples.",
+    slug: "foreign-tax-credit-uae-corporate-tax",
+    excerpt: "Did a foreign customer deduct withholding tax from your invoice? A UAE company can use a Foreign Tax Credit to reduce its Corporate Tax. See which taxes count, how the limit is worked out, when the credit is lost and what proof the FTA expects.",
+    category: "Corporate Tax",
+    readTime: "10 min read",
+    updated: "2027-01-04",
+    cover: {
+      src: "/client-meeting.jpg",
+      alt: "UAE company discussing the Foreign Tax Credit on income earned abroad",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "A UAE company pays Corporate Tax on its income from the UAE and from abroad. If another country has already taxed the foreign income, for example by withholding tax from your customer's payment, the same income could be taxed twice.\n\nThe Foreign Tax Credit prevents this. Under Article 47 of the Corporate Tax Law, you can reduce your UAE Corporate Tax by the foreign tax you paid on that income. The credit cannot be more than the UAE Corporate Tax due on the same income.\n\nAny part you cannot use is lost. It cannot be carried forward or back. You must also keep proof that the foreign tax was paid. You do not need a tax treaty between the UAE and the other country to claim the credit.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Law: Corporate Tax Law (Federal Decree-Law No. 47 of 2022, as amended), Article 47",
+          "FTA guidance: Corporate Tax Guide on Taxation of Foreign Source Income (CTGFSI1), November 2023",
+          "Who can claim: resident companies, resident individuals in business, and non-residents with a UAE Permanent Establishment",
+          "Which taxes: compulsory taxes on profit or net income, paid to a foreign national or state government",
+          "Credit: the lower of the foreign tax paid and the UAE Corporate Tax due on that income",
+          "Method: worked out separately for each source of income",
+          "Unused credit: lost, with no carry forward or carry back (Article 47(3))",
+          "Order of use: after any Withholding Tax Credit and before other credits and incentives (Article 44)",
+          "Expense deduction: foreign income tax is not a deductible expense (Article 33(8))",
+          "Treaty: not required, but a treaty can limit the foreign tax you may claim",
+          "Currency: convert to AED using UAE Central Bank rates",
+          "Records: keep everything needed to support the claim (Article 47(4))",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/foreign-tax-credit/foreign-tax-credit-uae.png",
+        alt: "Infographic on the Foreign Tax Credit under UAE Corporate Tax: the credit is the lower of foreign tax paid and UAE tax on the same income, with an example, the cases with no credit and the records to keep",
+        caption: "The Foreign Tax Credit under UAE Corporate Tax at a glance (rules as of 29 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "Which Foreign Taxes Can You Claim?",
+        body: "The FTA's guide says the foreign tax must be similar in nature to UAE Corporate Tax. It must be compulsory, enforceable, charged on profit or net income, and paid to a foreign national or state government. Withholding tax on business income can qualify. The name of the tax does not matter.\n\nThese do not qualify: VAT, sales tax, customs and excise duties, stamp duty, property and wealth taxes, and estate taxes. Interest, fines and penalties paid to a foreign tax authority do not qualify either.\n\nThe tax must be final. A tax that you are disputing, or that has been or will be refunded to you, does not count as paid. The guide accepts a tax that is still to be paid if it is already a fixed amount due to the foreign authority.",
+      },
+      {
+        type: "text",
+        heading: "How to Calculate the Foreign Tax Credit",
+        body: "First work out your UAE Corporate Tax before any credit. The rate is 0% on taxable income up to AED 375,000 and 9% above that.\n\nThen find the part of that tax that relates to the foreign income. Multiply the total UAE tax by the net foreign income and divide by the total taxable income. Net foreign income means after deducting the costs linked to it.\n\nThe credit is the lower of this figure and the foreign tax you actually paid. If you have income from several countries, or different types of income, do this for each source. An unused credit from one source cannot be used against another.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "Foreign tax lower than UAE tax", body: "A UAE consultancy has taxable income of AED 1,000,000. This includes AED 200,000 net from a foreign client, on which AED 5,000 was withheld. UAE tax before credit is 9% of AED 625,000, which is AED 56,250. The part for the foreign income is AED 56,250 x 200,000 / 1,000,000 = AED 11,250. The credit is the lower figure, AED 5,000. The company pays AED 51,250." },
+          { title: "Foreign tax higher than UAE tax", body: "The facts are the same, but AED 15,000 was withheld. The credit is limited to AED 11,250, so the company pays AED 45,000. The other AED 3,750 is lost." },
+          { title: "Two countries", body: "The same company has AED 100,000 net from Country X with AED 2,000 of tax, and AED 100,000 net from Country Y with AED 9,000 of tax. The limit for each is AED 5,625. The credit is AED 2,000 for X and AED 5,625 for Y, a total of AED 7,625. The company pays AED 48,625. The unused limit for X cannot be used for the extra AED 3,375 paid in Y." },
+        ],
+      },
+      {
+        type: "text",
+        heading: "When You Cannot Claim the Credit",
+        body: "There is no credit if no UAE Corporate Tax is due on the foreign income. The FTA's guide gives several cases.\n\nForeign dividends that are exempt under the Participation Exemption carry no credit, even if tax was withheld abroad. A business that elects for Small Business Relief has no UAE tax to reduce. A Qualifying Free Zone Person has no credit against Qualifying Income taxed at 0%. And if your business has a tax loss for the year, there is no UAE tax to reduce, so the foreign tax is lost.\n\nThis matters for planning. If you pay a lot of tax abroad, check the effect before you elect for Small Business Relief or for the foreign Permanent Establishment exemption.",
+      },
+      {
+        type: "text",
+        heading: "Foreign Branches: Credit or Exemption",
+        body: "If a UAE company has a branch abroad that is a Foreign Permanent Establishment, it has a choice. It can include the branch profit in its UAE return and claim a Foreign Tax Credit. Or it can elect under Article 24 to leave out the income and expenses of its foreign branches.\n\nThe exemption applies only to a foreign branch that is taxed abroad under a similar tax at a rate of at least 9%. The election covers all foreign branches that meet this test. If you elect, you cannot use the losses of those branches, and you cannot claim a Foreign Tax Credit for them.",
+      },
+      {
+        type: "text",
+        heading: "Tax Treaties and Tax Residency Certificates",
+        body: "The UAE has tax treaties with many countries. A treaty can reduce the tax the other country may take. If the treaty limit is 5% and the foreign customer withheld 10%, the UAE credit is limited to the treaty rate. You would need to ask the foreign tax authority to refund the difference.\n\nSo check the treaty before the payment is made. The foreign customer often asks for a UAE Tax Residency Certificate before it applies the lower rate. Where a treaty and the Corporate Tax Law say different things, the treaty prevails.",
+      },
+      {
+        type: "text",
+        heading: "Which Year to Claim the Credit In",
+        body: "Claim the credit in the tax period in which the foreign income is included in your UAE taxable income, even if the foreign tax is paid in another period. For example, if you record a foreign fee in 2026 and the tax on it is paid in 2027, the credit belongs to the 2026 return.\n\nIf the foreign tax is refunded later, your credit was too high and must be corrected. Depending on the amount, this may need a voluntary disclosure to the FTA.",
+      },
+      {
+        type: "numbered",
+        heading: "How to Claim the Foreign Tax Credit: Step by Step",
+        items: [
+          { title: "List your foreign income", body: "Show each country, type of income, amount and the tax taken." },
+          { title: "Check the treaty rate", body: "Confirm that the customer or branch did not pay more tax abroad than the treaty allows." },
+          { title: "Collect proof of payment", body: "Ask for the withholding tax certificate or the official receipt early. It can take time." },
+          { title: "Work out net income", body: "Deduct the costs that relate to each item of foreign income." },
+          { title: "Convert to AED", body: "Use UAE Central Bank rates and use one method consistently in the period." },
+          { title: "Calculate the limit for each source", body: "Compare the foreign tax with the UAE tax on the same income and take the lower figure." },
+          { title: "Claim it in the Corporate Tax return", body: "Enter the credit in the return, which is due within nine months of the end of the tax period." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Records to Keep",
+        items: [
+          "The foreign income in its original currency",
+          "The exchange rate used and its source",
+          "The financial year in which the income was earned",
+          "The type and amount of the foreign tax",
+          "The date the foreign tax was paid",
+          "Whether the tax was withholding tax, an advance payment or a final payment",
+          "An official receipt, withholding tax certificate, foreign tax return or a letter from the foreign tax authority",
+          "A certified translation, if the document is not in Arabic or English",
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes to Avoid",
+        items: [
+          "Deducting foreign income tax as a business expense",
+          "Claiming the full foreign tax without checking the UAE limit",
+          "Adding all countries together instead of working out each source",
+          "Using gross foreign income without taking off related costs",
+          "Expecting to carry forward an unused credit",
+          "Claiming a credit on exempt dividends",
+          "Claiming tax above the treaty rate",
+          "Having no certificate that shows the tax was paid",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "What is the Foreign Tax Credit in the UAE?", body: "It is a reduction of UAE Corporate Tax for income tax already paid in another country on the same income, under Article 47 of the Corporate Tax Law." },
+          { title: "Do UAE companies pay tax on foreign income?", body: "Yes. A resident company is taxed on income from the UAE and abroad. Some foreign income, such as qualifying dividends, can be exempt." },
+          { title: "Can I claim withholding tax deducted by a foreign customer?", body: "Yes, if it is a tax on income, it was properly due and you have proof. The credit is limited to the UAE tax on that income." },
+          { title: "Can I carry forward an unused Foreign Tax Credit?", body: "No. Article 47(3) says an unused credit cannot be carried forward or back." },
+          { title: "Do I need a double tax treaty to claim the credit?", body: "No. The FTA says the credit is available even if the UAE has no treaty with the other country." },
+          { title: "Can I claim foreign VAT as a tax credit?", body: "No. VAT and sales taxes are not taxes on income, so they do not qualify." },
+          { title: "Can I claim the credit if I use Small Business Relief?", body: "No. With Small Business Relief, no Corporate Tax is due, so there is nothing to reduce." },
+          { title: "Can a free zone company claim a Foreign Tax Credit?", body: "Not against Qualifying Income taxed at 0%. If UAE Corporate Tax is due on other foreign income, ask for advice on whether a credit applies." },
+          { title: "Is there withholding tax in the UAE?", body: "The rate is currently 0% on the UAE income of non-residents that falls under Article 45. This is separate from tax that other countries withhold from you." },
+          { title: "What proof does the FTA accept?", body: "The guide lists an official receipt, a withholding tax certificate, a copy of the foreign tax return, or a letter from the foreign tax authority." },
+        ],
+      },
+      {
+        type: "links",
+        heading: "Official Sources and Related Guides",
+        items: [
+          { title: "Corporate Tax Law: Federal Decree-Law No. 47 of 2022 and its amendments", body: "Ministry of Finance. Articles 24, 33, 44, 45 and 47.", href: "https://mof.gov.ae/wp-content/uploads/2026/01/Federal-Decree-Law-No.-47-of-2022-and-its-amendments-en-v13.1.26.pdf" },
+          { title: "FTA Corporate Tax Guide: Taxation of Foreign Source Income (CTGFSI1)", body: "Federal Tax Authority, November 2023.", href: "https://tax.gov.ae/Datafolder/Files/Guides/CT/Taxation%20of%20Foreign%20Source%20Income%20-%20EN%20-%2016%2011%202023.pdf" },
+          { title: "UAE Tax Residency Certificate (TRC)", body: "Our guide to rules, documents and fees.", href: "/blog/uae-tax-residency-certificate-trc-rules-documents-and-fees" },
+          { title: "UAE Corporate Tax on Dividends and Capital Gains", body: "Our guide to the Participation Exemption.", href: "/blog/uae-corporate-tax-dividends-capital-gains-participation-exemption" },
+          { title: "UAE Corporate Tax Losses", body: "Our guide to carrying forward and transferring losses.", href: "/blog/uae-corporate-tax-losses-carry-forward-transfer" },
+          { title: "VAT on Export of Services in the UAE", body: "Our guide to VAT on foreign clients.", href: "/blog/vat-on-export-of-services-uae" },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects the Corporate Tax Law (Federal Decree-Law No. 47 of 2022, as amended up to Federal Decree-Law No. 28 of 2025) and the FTA's guide on foreign source income (CTGFSI1, November 2023), as we understood them on 29 December 2026. English texts of UAE legislation are unofficial translations, and the Arabic text prevails. Foreign tax rules and treaties differ by country, so check the other country's position as well.",
+      },
+      {
+        type: "cta",
+        heading: "Earning Income From Abroad?",
+        body: "Marifah Tax Advisory's experienced tax professionals can review tax withheld by your foreign customers, check the treaty rate, calculate your Foreign Tax Credit, prepare the supporting file and file your Corporate Tax return. We also help with UAE Tax Residency Certificates. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW CORPORATE TAX ON PARTNERSHIPS IN THE UAE (2027-01-03) ──
   {
     title: "Corporate Tax on Partnerships in the UAE: Who Pays, Partners or Firm?",
