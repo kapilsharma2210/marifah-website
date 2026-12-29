@@ -10,6 +10,145 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
+  // ── NEW VAT BAD DEBT RELIEF (2026-12-29) ──
+  {
+    title: "VAT Bad Debt Relief in the UAE: Get Back VAT on Unpaid Invoices",
+    seoTitle: "VAT Bad Debt Relief UAE: Claim VAT on Unpaid Invoices",
+    seoDescription: "You can reduce output VAT on an unpaid invoice if it is written off, over 6 months old and the customer is notified. Article 64 rules, examples and steps.",
+    slug: "vat-bad-debt-relief-uae",
+    excerpt: "Paid VAT on an invoice your customer never paid? UAE VAT bad debt relief under Article 64 lets you reduce your output tax once the debt is written off, more than six months have passed and you notify the customer. Conditions, examples and the customer's side.",
+    category: "VAT",
+    readTime: "9 min read",
+    updated: "2026-12-29",
+    cover: {
+      src: "/document-review.jpg",
+      alt: "Accountant reviewing unpaid invoices to claim VAT bad debt relief in the UAE",
+    },
+    sections: [
+      {
+        type: "text",
+        heading: "The Short Answer",
+        body: "In the UAE you usually pay VAT to the FTA when you make a sale, not when your customer pays you. If the customer never pays, you have paid VAT on money you never received. Bad debt relief is the rule that lets you get that VAT back.\n\nUnder Article 64 of the UAE VAT Law, a VAT-registered supplier may reduce its output tax for an unpaid invoice if four conditions are all met. The VAT was charged and paid. The debt has been written off as a bad debt in your accounts. More than six months have passed since the date of supply. And you have told the customer how much you wrote off.\n\nThe relief covers only the VAT inside the amount you write off. The customer has a matching duty: if it is VAT registered and claimed the input VAT, it must reduce its input tax once it receives your notice and the amount has been unpaid for more than six months.",
+      },
+      {
+        type: "checklist",
+        heading: "The Rules at a Glance",
+        items: [
+          "Law: VAT Law (Federal Decree-Law No. 8 of 2017, as amended), Article 64",
+          "FTA guidance: VAT Public Clarification VATP024, Adjustment on account of Bad Debts (17 March 2021)",
+          "Who can claim: a VAT-registered supplier (Article 64(1))",
+          "Condition 1: goods or services supplied, and the VAT charged and paid",
+          "Condition 2: the amount written off, in full or in part, as a bad debt in your accounts",
+          "Condition 3: more than 6 months since the date of supply",
+          "Condition 4: the customer notified of the amount written off",
+          "Notice must show: at least the invoice number, invoice date and amount written off (VATP024)",
+          "Form of notice: no fixed form; a letter or email works, and the customer does not have to acknowledge it",
+          "Amount of relief: the VAT included in the amount written off (Article 64(3))",
+          "Where it goes: Adjustment column of Box 1 of the VAT return, for the relevant Emirate (VATP024)",
+          "Customer's side: a registered customer must reduce its input tax (Article 64(2))",
+        ],
+      },
+      {
+        type: "image",
+        src: "/blog/vat-bad-debt-relief/vat-bad-debt-relief-uae.png",
+        alt: "Infographic on UAE VAT bad debt relief: the four conditions under Article 64, the six-month rule, the notice to the customer, how to calculate the VAT and the customer's input tax adjustment",
+        caption: "UAE VAT bad debt relief at a glance (rules as of 29 December 2026).",
+      },
+      {
+        type: "text",
+        heading: "Why You Pay VAT Before Your Customer Pays You",
+        body: "VAT is due on the date of supply. Under Article 25 of the VAT Law, that is the earliest of events such as the transfer of the goods, the completion of a service, the receipt of payment, or the issue of the tax invoice. For most businesses, the tax invoice comes before the payment, so the VAT goes into the return for the period in which the invoice was issued.\n\nThis means a customer who pays late, or never pays, does not delay your VAT. You still report and pay the output tax on time. Bad debt relief is the way the law corrects this when the money is truly lost.",
+      },
+      {
+        type: "text",
+        heading: "The Four Conditions for Bad Debt Relief in the UAE",
+        body: "All four conditions in Article 64(1) must be met before you adjust. If one is missing, you cannot claim the relief yet.\n\nThe VAT was charged and paid. The supply must have been made, and the VAT must have been charged and paid. The FTA's clarification treats this as met when the VAT was charged on the tax invoice and accounted for in your VAT return. A zero-rated or exempt sale has no VAT in it, so there is nothing to relieve.\n\nThe debt is written off in your accounts. The unpaid amount, or part of it, must be written off as a bad debt in your books. The relief is limited to the amount you actually write off.\n\nMore than six months have passed since the date of supply. The clock runs from the date of supply, not from the payment due date on the invoice. The FTA expects you to try to recover the money during this time.\n\nYou have notified the customer. You must tell the customer the amount you have written off. The FTA says the notice should at least show the number and date of the unpaid tax invoice and the amount written off. No form is set by law, so a letter or email is fine. The customer does not have to reply or accept it, but you must keep proof that you sent it.",
+      },
+      {
+        type: "text",
+        heading: "How Much VAT Can You Claim Back?",
+        body: "Under Article 64(3), the reduction equals the VAT that relates to the amount written off. If your invoice includes VAT at 5%, the VAT inside any VAT-inclusive amount is that amount multiplied by 5/105.\n\nIf you write off the whole invoice, you get back all the VAT on it. If the customer paid part of the invoice and you write off only the rest, you get back only the VAT in the part written off. This follows the FTA's own example: on an invoice of AED 105 (AED 100 plus AED 5 VAT), writing off the full amount gives an adjustment of AED 5, while collecting half and writing off AED 52.50 gives an adjustment of AED 2.50.",
+      },
+      {
+        type: "numbered",
+        heading: "Worked Examples",
+        items: [
+          { title: "Full write-off", body: "On 10 March 2026 you issue a tax invoice for AED 50,000 plus AED 2,500 VAT, a total of AED 52,500, and report the AED 2,500 in your VAT return for that period. The customer pays nothing. Six months from the date of supply ends on 10 September 2026, so the six-month test is met after that. On 30 November 2026 you write off the full AED 52,500 in your accounts, and on 1 December 2026 you email the customer with the invoice number, date and amount written off. All four conditions are now met, and you can reduce your output tax by AED 2,500." },
+          { title: "Partial payment", body: "You issue an invoice for AED 21,000 including VAT (AED 20,000 plus AED 1,000 VAT). The customer pays AED 10,500 and then stops paying. After more than six months, you write off the remaining AED 10,500 and notify the customer. The VAT in the amount written off is AED 10,500 x 5/105 = AED 500, so you reduce your output tax by AED 500, not AED 1,000." },
+          { title: "The customer's side", body: "In the partial payment example, suppose the customer is VAT registered and recovered the full AED 1,000 as input tax. When it receives your notice, and the AED 10,500 has been unpaid for more than six months, it must reduce its recoverable input tax by AED 500 under Article 64(2)." },
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "How to Claim VAT Bad Debt Relief: Step by Step",
+        items: [
+          { title: "Check the invoice and the VAT", body: "Confirm the invoice charged VAT and that the output tax was included in a VAT return you filed." },
+          { title: "Chase the debt and keep records", body: "Keep reminders, statements and any legal letters. The FTA expects recovery efforts during the six months." },
+          { title: "Count the six months", body: "Work out the date of supply and make sure more than six months have passed before you adjust." },
+          { title: "Write off the debt in your books", body: "Record the bad debt write-off in your accounting system, for the full amount or the part you have given up on. Keep the journal entry and approval." },
+          { title: "Send the notice to the customer", body: "Send a letter or email showing at least the invoice number, the invoice date and the amount written off. Keep proof that it was sent." },
+          { title: "Adjust your VAT return", body: "Enter the VAT in the written-off amount in the Adjustment column of Box 1, for the Emirate where the original sale was reported." },
+          { title: "Keep a bad debt file", body: "Keep the invoice, the return in which the VAT was paid, the write-off entry, the notice and your recovery efforts together, ready for any FTA review." },
+        ],
+      },
+      {
+        type: "checklist",
+        heading: "Common Mistakes to Avoid",
+        items: [
+          "Adjusting before more than six months have passed since the date of supply",
+          "Counting the six months from the payment due date instead of the date of supply",
+          "Claiming relief without writing the debt off in your accounts",
+          "Claiming the VAT on the whole invoice when only part of it was written off",
+          "Forgetting to notify the customer, or not keeping proof of the notice",
+          "Claiming relief on a zero-rated or exempt sale that had no VAT in it",
+          "As a customer, ignoring a supplier's write-off notice and keeping the input VAT",
+          "Not linking each claim to the original invoice and the VAT return in which the VAT was paid",
+        ],
+      },
+      {
+        type: "numbered",
+        heading: "Frequently Asked Questions",
+        items: [
+          { title: "What is bad debt relief in UAE VAT?", body: "It is the rule in Article 64 of the VAT Law that lets a VAT-registered supplier reduce its output tax for VAT it already paid on a sale the customer has not paid for, once the debt is written off, more than six months have passed and the customer has been notified." },
+          { title: "Can I get VAT back if my customer does not pay the invoice?", body: "Yes, through bad debt relief, if all four conditions in Article 64(1) are met. Until then, the VAT stays payable even though the customer has not paid." },
+          { title: "How long do I have to wait before claiming bad debt relief?", body: "More than six months from the date of supply. The date of supply is often the date of the tax invoice, but check Article 25 of the VAT Law for your type of sale." },
+          { title: "Do I need the customer's agreement or acknowledgement?", body: "No. You must notify the customer of the amount written off, but the FTA does not require the customer to acknowledge it. Keep proof that you sent the notice." },
+          { title: "What should the bad debt notice to the customer include?", body: "At least the invoice number and date of the unpaid tax invoice and the amount written off, according to the FTA's clarification VATP024. There is no set form, so a letter or email works." },
+          { title: "Where do I show the bad debt adjustment in the VAT return?", body: "In the Adjustment column of Box 1 (standard-rated supplies) for the relevant Emirate, entering only the VAT amount, as set out in VATP024." },
+          { title: "Can I claim relief if only part of the invoice is unpaid?", body: "Yes. You can write off part of the amount and claim the VAT in that part only. The VAT in a VAT-inclusive amount is that amount x 5/105 at the 5% rate." },
+          { title: "Does bad debt relief apply if my customer is not registered for VAT?", body: "Yes. The supplier's conditions in Article 64(1) do not depend on whether the customer is registered. The customer's duty to reduce input tax under Article 64(2) applies only to a registered customer that recovered the VAT." },
+          { title: "I am the customer and received a write-off notice. What do I do?", body: "If you are VAT registered, recovered the input VAT, and the amount has been unpaid for more than six months, you must reduce your recoverable input tax by the VAT in the amount written off, in your VAT return for the current tax period." },
+          { title: "What if the customer pays after I have claimed the relief?", body: "Article 64 and the FTA's clarification do not set out this case. If a written-off debt is later paid, get advice on how to account for the VAT on the amount received." },
+          { title: "Is a bad debt also deductible for Corporate Tax?", body: "Corporate Tax has its own rules for bad debts, separate from VAT. See our guide to deductible and non-deductible expenses under UAE Corporate Tax." },
+        ],
+      },
+      {
+        type: "links",
+        heading: "Official Sources and Related Guides",
+        items: [
+          { title: "VAT Law: Federal Decree-Law No. 8 of 2017 and its amendments", body: "Ministry of Finance. Articles 25, 26 and 64.", href: "https://mof.gov.ae/wp-content/uploads/2025/12/Federal-Decree-Law-No.-8-of-2017-and-amendments-en-3.12.25.pdf" },
+          { title: "FTA VAT Public Clarification VATP024: Adjustment on account of Bad Debts", body: "Federal Tax Authority, 17 March 2021.", href: "https://tax.gov.ae/DataFolder/Files/Pdf/VATP024%20-%20Adjustment%20on%20account%20of%20Bad%20Debts%20-%2017%2003%202021.pdf" },
+          { title: "FTA VAT guides and public clarifications", body: "Federal Tax Authority.", href: "https://tax.gov.ae/en/taxes/vat/guides.references.aspx" },
+          { title: "Cabinet Decision No. 149 of 2026 amending the VAT Executive Regulation", body: "Ministry of Finance. Effective 1 October 2026; it does not change the bad debt rules.", href: "https://mof.gov.ae/wp-content/uploads/2026/09/Cabinet-Decision-No.-149-of-2026-Amending-Certain-Provisions-of-The-Executive-Regulation-of-VAT-EN.pdf" },
+          { title: "Missed an Invoice in Your UAE VAT Return?", body: "Our guide to correcting VAT returns.", href: "/blog/missed-invoice-vat-return-uae-next-quarter" },
+          { title: "Voluntary Disclosure in the UAE", body: "Our guide to correcting VAT and Corporate Tax errors.", href: "/blog/voluntary-disclosure-uae-correcting-vat-and-corporate-tax-errors" },
+          { title: "Deductible and Non-Deductible Expenses Under UAE Corporate Tax", body: "Including bad debts.", href: "/blog/deductible-non-deductible-expenses-uae-corporate-tax" },
+          { title: "UAE Record Keeping Rules", body: "How long to keep VAT and Corporate Tax records.", href: "/blog/uae-record-keeping-rules-vat-corporate-tax" },
+        ],
+      },
+      {
+        type: "alert",
+        heading: "Check the Position Before You Act",
+        body: "This guide reflects Article 64 of the VAT Law (Federal Decree-Law No. 8 of 2017, as amended up to Federal Decree-Law No. 16 of 2025), the VAT Executive Regulation as amended up to Cabinet Decision No. 149 of 2026, and the FTA's Public Clarification VATP024, as we understood them on 29 December 2026. English texts of UAE legislation are unofficial translations, and the Arabic text prevails. If you have already claimed relief that did not meet the conditions, you may need to correct it, so get advice before your next VAT return.",
+      },
+      {
+        type: "cta",
+        heading: "Customers Not Paying? Recover the VAT Correctly",
+        body: "Marifah Tax Advisory's experienced tax professionals can review your old unpaid invoices, check which ones qualify for VAT bad debt relief, prepare the customer notices, make the adjustment in your VAT return and keep your bad debt file ready for the FTA. We also handle VAT return filing, VAT health checks, bookkeeping and voluntary disclosures. Contact us for a free consultation.",
+      },
+    ],
+  },
+
   // ── NEW BUSINESS RESTRUCTURING RELIEF (2026-12-28) ──
   {
     title: "Business Restructuring Relief in the UAE: Tax-Free Mergers and Transfers",
