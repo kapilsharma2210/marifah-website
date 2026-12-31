@@ -10,7 +10,7 @@ export function slugify(text: string): string {
 }
 
 export const blogs = [
-  // ── NEW VAT PROFIT MARGIN SCHEME IN THE UAE (2026-12-30) ──
+  // ── NEW VAT PROFIT MARGIN SCHEME IN THE UAE (2026-12-31) ──
   {
     title: "VAT Profit Margin Scheme in the UAE: Used Cars and Second-Hand Goods",
     seoTitle: "VAT Profit Margin Scheme UAE: Used Cars and Goods",
@@ -19,7 +19,7 @@ export const blogs = [
     excerpt: "Do you sell used cars, second-hand goods, antiques or collectibles in the UAE? The VAT profit margin scheme lets you pay VAT on your profit instead of the full selling price. See which goods qualify, the proof you need and how to report it.",
     category: "VAT",
     readTime: "10 min read",
-    updated: "2026-12-30",
+    updated: "2026-12-31",
     cover: {
       src: "/client-meeting.jpg",
       alt: "Dealer and customer discussing VAT on a used car under the UAE profit margin scheme",
